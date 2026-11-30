@@ -1,0 +1,1951 @@
+title: 梅花
+dynasty: 宋
+author: 王安石
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 墙角有几枝梅花，冒着严寒独自盛开。远远看去就知道那不是雪，因为有一阵阵清香飘过来。
+body:
+墙角数[shù]枝梅，
+凌寒独自开。
+遥知不是雪，
+为[wèi]有暗香来。
+---
+title: 小儿垂钓
+dynasty: 唐
+author: 胡令能
+grade: 二年级
+tags: 二年级
+illustration: boat
+explanation: 一个头发蓬松的小男孩坐在河边学钓鱼，侧着身子坐在草丛里。路人向他问路，他远远地摆摆手不敢大声回答，生怕惊跑了鱼儿。
+body:
+蓬头稚子学垂纶，
+侧坐莓苔草映身。
+路人借问遥招手，
+怕得鱼惊不应[yìng]人。
+---
+title: 望庐山瀑布
+dynasty: 唐
+author: 李白
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: tower
+explanation: 太阳照在香炉峰上生出紫色的烟雾，远远望去瀑布像一条大河挂在山前。水从三千尺高的山崖飞流直下，真让人怀疑是银河从天上落下来了。
+body:
+日照香炉生紫烟，
+遥看瀑布挂前川。
+飞流直下三千尺，
+疑是银河落九天。
+---
+title: 江雪
+dynasty: 唐
+author: 柳宗元
+grade: 二年级
+tags: 二年级
+illustration: boat
+explanation: 群山上看不到一只飞鸟，所有小路上也没有人的脚印。孤零零的小船上坐着一位披蓑衣戴斗笠的老爷爷，独自在寒冷的江雪中钓鱼。
+body:
+千山鸟飞绝，
+万径人踪灭。
+孤舟蓑笠翁，
+独钓寒江雪。
+---
+title: 夜宿山寺
+dynasty: 唐
+author: 李白
+grade: 二年级
+tags: 二年级
+illustration: tower
+explanation: 山顶上的寺庙高耸入云，好像一伸手就能摘到天上的星星。在这里不敢大声说话，生怕惊动了天上的神仙。
+body:
+危楼高百尺，
+手可摘星辰。
+不敢高声语，
+恐惊天上人。
+---
+title: 敕勒歌
+dynasty: 北朝
+author: 北朝民歌
+grade: 二年级
+tags: 二年级
+illustration: wind
+explanation: 阴山脚下是一望无际的敕勒川大草原，天空像圆圆的蒙古包一样笼罩着四野。蓝蓝的天空下是茫茫草原，风一吹，草丛里露出了成群的牛羊。
+body:
+敕[chì]勒川，
+阴山下。
+天似[sì]穹庐，
+笼盖四野。
+天苍苍，
+野茫茫，
+风吹草低见[xiàn]牛羊。
+---
+title: 村居
+dynasty: 清
+author: 高鼎
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 早春二月小草生长、黄莺飞翔，河堤上的杨柳像喝醉了一样轻拂春烟。小朋友们放学早早回来，忙着趁着东风放风筝。
+body:
+草长[zhǎng]莺飞二月天，
+拂堤杨柳醉春烟。
+儿童散学归来早，
+忙趁东风放纸鸢。
+---
+title: 咏柳
+dynasty: 唐
+author: 贺知章
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 高高的柳树像碧玉装扮成一样，垂下来千万条绿色的丝带。不知道这细细的叶子是谁裁剪出来的？原来是二月的春风这把剪刀呀！
+body:
+碧玉妆成一树高，
+万条垂下绿丝绦[tāo]。
+不知细叶谁裁出，
+二月春风似[sì]剪刀。
+---
+title: 晓出净慈寺送林子方
+dynasty: 宋
+author: 杨万里
+grade: 二年级
+tags: 二年级
+illustration: lotus
+explanation: 毕竟是西湖的六月天，风光和其他季节大不一样。碧绿的莲叶铺满湖面一直连到天边，阳光下的荷花显得格外红艳。
+body:
+毕竟西湖六月中，
+风光不与四时同。
+接天莲叶无穷碧，
+映日荷花别样红。
+---
+title: 悯农（其一）
+dynasty: 唐
+author: 李绅
+grade: 二年级
+tags: 二年级
+illustration: wheat
+explanation: 春天种下一粒小小的谷子，秋天就能收获万颗粮食。天下没有闲置荒废的农田，可还是有种田的农民挨饿。
+body:
+春种[zhòng]一粒粟，
+秋收万颗子。
+四海无闲田，
+农夫犹饿死。
+---
+title: 舟夜书所见
+dynasty: 清
+author: 查慎行
+grade: 二年级
+tags: 二年级
+illustration: boat
+explanation: 黑夜里孤零零的渔船上亮着一点灯火，像萤火虫一样微弱。微风轻轻吹过水面，那一点灯光散开成满河的星星。
+body:
+月黑见[xiàn]渔灯，
+孤光一点萤。
+微微风簇浪，
+散[sàn]作满河星。
+---
+title: 赋得古原草送别（节选）
+dynasty: 唐
+author: 白居易
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 草原上茂盛的青草，每年秋天枯萎、春天又重新生长。野火也烧不尽它们的根，只要春风一吹，它们又会重新长出来。
+body:
+离离原上草，
+一岁一枯荣。
+野火烧不尽，
+春风吹又生。
+---
+title: 绝句（迟日江山丽）
+dynasty: 唐
+author: 杜甫
+grade: 二年级
+tags: 二年级
+illustration: spring
+explanation: 春天的太阳照耀着美丽的山河，春风吹来花草的香味。泥土融化了，燕子忙着衔泥筑巢，温暖的沙滩上鸳鸯静静地睡着。
+body:
+迟日江山丽，
+春风花草香。
+泥融飞燕[yàn]子，
+沙暖睡鸳鸯。
+---
+title: 早发白帝城
+dynasty: 唐
+author: 李白
+grade: 二年级
+tags: 二年级
+illustration: boat
+explanation: 清晨告别彩云缭绕的白帝城，千里之外的江陵一天就能到达。两岸猿猴的啼声还在耳边回响，轻快的小船已经穿过重重高山。
+body:
+朝[zhāo]辞白帝彩云间，
+千里江陵一日还[huán]。
+两岸猿声啼不住，
+轻舟已过万重[chóng]山。
+---
+title: 所见
+dynasty: 清
+author: 袁枚
+grade: 三年级
+tags: 三年级
+illustration: pine
+explanation: 放牛的小朋友骑在黄牛背上，嘹亮的歌声在树林里回荡。忽然他闭上嘴不再唱歌，原来是想捉住树上正在鸣叫的知了。
+body:
+牧童骑黄牛，
+歌声振林樾[yuè]。
+意欲捕鸣蝉，
+忽然闭口立。
+---
+title: 山行
+dynasty: 唐
+author: 杜牧
+grade: 三年级
+tags: 三年级
+illustration: wind
+explanation: 沿着弯弯曲曲的石头小路上山，白云深处好像有人家。停下车来是因为太喜欢这傍晚的枫林，被霜打过的枫叶比二月的春花还要红艳！
+body:
+远上寒山石径斜[xié]，
+白云生处[chù]有人家。
+停车坐爱枫林晚，
+霜叶红于二月花。
+---
+title: 赠刘景文
+dynasty: 宋
+author: 苏轼
+grade: 三年级
+tags: 三年级
+illustration: lotus
+explanation: 荷花已经凋谢，连遮雨的荷叶也没了；菊花虽然凋零，枝头却还傲然挺立着。你要记住一年中最美好的景色，正是橙子金黄、橘子青绿的秋天！
+body:
+荷尽已无擎[qíng]雨盖，
+菊残犹有傲霜枝。
+一年好[hǎo]景君须记，
+最是橙黄橘绿时。
+---
+title: 夜书所见
+dynasty: 宋
+author: 叶绍翁
+grade: 三年级
+tags: 三年级
+illustration: wind
+explanation: 萧萧秋风吹动梧桐树叶送来寒意，江上的秋风让出门在外的我思念家乡。忽然看见远处篱笆下有一盏灯火，原来是孩子们深夜还在捉蟋蟀呢。
+body:
+萧萧梧叶送寒声，
+江上秋风动客情。
+知有儿童挑[tiǎo]促织，
+夜深篱落一灯明。
+---
+title: 望天门山
+dynasty: 唐
+author: 李白
+grade: 三年级
+tags: 三年级
+illustration: boat
+explanation: 长江像一把利剑把天门山劈成两半，碧绿的江水向东流去到这里回旋。两岸青山相对耸立，一只小船从太阳升起的地方顺流飘来。
+body:
+天门中断楚江开，
+碧水东流至此回。
+两岸青山相对出，
+孤帆一片日边来。
+---
+title: 饮湖上初晴后雨
+dynasty: 宋
+author: 苏轼
+grade: 三年级
+tags: 三年级
+illustration: lotus
+explanation: 晴天时西湖水波荡漾显得格外美好，下雨时远山笼罩在烟雨中也很迷人。如果把西湖比作美丽的西施，不管是浓妆还是淡妆都很相宜。
+body:
+水光潋[liàn]滟[yàn]晴方好，
+山色空蒙雨亦奇。
+欲把西湖比西子，
+淡妆浓抹[mǒ]总相宜。
+---
+title: 望洞庭
+dynasty: 唐
+author: 刘禹锡
+grade: 三年级
+tags: 三年级
+illustration: moon
+explanation: 秋夜的月光和洞庭湖水融为一体，没有风的时候湖面就像一面还没打磨的铜镜。远远望去，洞庭湖水翠绿，湖中的君山就像白银盘里的一颗青螺。
+body:
+湖光秋月两相和[hé]，
+潭面无风镜未磨[mó]。
+遥望洞庭山水翠，
+白银盘里一青螺。
+---
+title: 采莲曲
+dynasty: 唐
+author: 王昌龄
+grade: 三年级
+tags: 三年级
+illustration: lotus
+explanation: 采莲姑娘的绿裙子和荷叶融为一体，红润的脸庞和荷花互相映照。她们混在荷花丛里几乎看不出来，直到听见歌声才知道有人在采莲。
+body:
+荷叶罗裙一色裁，
+芙蓉向脸两边开。
+乱入池中看不见，
+闻歌始觉[jué]有人来。
+---
+title: 元日
+dynasty: 宋
+author: 王安石
+grade: 三年级
+tags: 三年级
+illustration: rooster
+explanation: 阵阵爆竹声中旧的一年过去了，春风送来温暖，大家畅饮屠苏酒。初升的太阳照耀着千家万户，家家都忙着把旧桃符换成新的春联。
+body:
+爆竹声中一岁除，
+春风送暖入屠苏。
+千门万户曈曈[tóng]日，
+总把新桃换旧符。
+---
+title: 清明
+dynasty: 唐
+author: 杜牧
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 清明时节细雨绵绵不停，路上行走的人心里也有些伤感。请问哪里有歇脚的小酒馆？牧童抬起手，远远地指着前面的杏花村。
+body:
+清明时节雨纷纷，
+路上行人欲断魂。
+借问酒家何处[chù]有？
+牧童遥指杏花村。
+---
+title: 九月九日忆山东兄弟
+dynasty: 唐
+author: 王维
+grade: 三年级
+tags: 三年级
+illustration: pine
+explanation: 独自一人在异乡做客，每逢过节就更加思念远方的亲人。遥想今天重阳节，兄弟们登上高处插上茱萸，一定发现唯独少了我一个。
+body:
+独在异乡为[wéi]异客，
+每逢佳节倍思亲。
+遥知兄弟登高处[chù]，
+遍插茱[zhū]萸[yú]少[shǎo]一人。
+---
+title: 滁州西涧
+dynasty: 唐
+author: 韦应物
+grade: 三年级
+tags: 三年级
+illustration: boat
+explanation: 我独自喜欢涧边生长的幽草，听着黄鹂在深密的树荫里鸣叫。春潮带着雨势急急地涨起来，郊外的小渡口没人摆渡，只有小船自己横在水面上。
+body:
+独怜幽草涧边生，
+上有黄鹂深树鸣。
+春潮带雨晚来急，
+野渡无人舟自横[héng]。
+---
+title: 惠崇春江晚景
+dynasty: 宋
+author: 苏轼
+grade: 三年级
+tags: 三年级
+illustration: goose
+explanation: 竹林外有两三枝桃花刚刚开放，鸭子在春天的江水里嬉戏，最先感受到水变暖了。河滩上长满了蒌蒿，芦芽也冒出短短的嫩芽，正是河豚要游回来的时候。
+body:
+竹外桃花三两枝，
+春江水暖鸭先知。
+蒌[lóu]蒿[hāo]满地芦芽短，
+正是河豚欲上时。
+---
+title: 三衢道中
+dynasty: 宋
+author: 曾几
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 梅子黄透的时节天天都是晴朗的好天气，乘小船走到溪水尽头，再改走山路去游玩。山路两旁绿树成荫，树林里传来黄鹂清脆的叫声，并不比来时冷清。
+body:
+梅子黄时日日晴，
+小溪泛尽却山行[xíng]。
+绿阴不减来时路，
+添得黄鹂四五声。
+---
+title: 忆江南
+dynasty: 唐
+author: 白居易
+grade: 三年级
+tags: 三年级
+illustration: lotus
+explanation: 江南真是个好地方，那里的风景我早就非常熟悉。太阳升起时江边的鲜花比火还要红，春天到来时江水像蓝草一样碧绿，怎么能不让人想念江南呢？
+body:
+江南好[hǎo]，
+风景旧曾[céng]谙[ān]。
+日出江花红胜火，
+春来江水绿如蓝。
+能不忆江南？
+---
+title: 大林寺桃花
+dynasty: 唐
+author: 白居易
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 四月的时候山下的百花都已经凋谢了，没想到山寺里的桃花才刚刚盛开。我常惋惜春天走得太快找不到它的踪迹，原来它悄悄躲到这里来啦。
+body:
+人间四月芳菲尽，
+山寺桃花始盛[shèng]开。
+长恨春归无觅处[chù]，
+不知转[zhuǎn]入此中来。
+---
+title: 独坐敬亭山
+dynasty: 唐
+author: 李白
+grade: 四年级
+tags: 四年级
+illustration: tower
+explanation: 天上的鸟儿高高飞走不再回来，孤零零的一片云也慢慢飘走。只有我和眼前的敬亭山互相看着，怎么看都看不够！
+body:
+众鸟高飞尽，
+孤云独去闲。
+相看[kàn]两不厌，
+只有敬亭山。
+---
+title: 芙蓉楼送辛渐
+dynasty: 唐
+author: 王昌龄
+grade: 四年级
+tags: 四年级
+illustration: boat
+explanation: 昨晚秋雨连绵寒意阵阵，清晨在吴地送别好友，看着孤零零的楚山。如果洛阳的亲友问起我，你就告诉他们我的心像玉壶里的冰一样纯洁。
+body:
+寒雨连江夜入吴，
+平明送客楚山孤。
+洛阳亲友如相问，
+一片冰心在玉壶。
+---
+title: 塞下曲（月黑雁飞高）
+dynasty: 唐
+author: 卢纶
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 月黑风高的夜晚大雁受惊高飞，敌军趁着夜色悄悄逃跑。将军正想带领轻骑兵去追赶，大雪纷飞落满了战士们的弓和刀。
+body:
+月黑雁飞高，
+单[chán]于[yú]夜遁逃。
+欲将[jiāng]轻骑[qí]逐，
+大雪满弓刀。
+---
+title: 墨梅
+dynasty: 元
+author: 王冕
+grade: 四年级
+tags: 四年级
+illustration: painting
+explanation: 我家洗砚池边长的梅树，开出的花朵朵都带着淡淡的墨痕。它不需要别人夸赞颜色多么艳丽，只愿留下清新的香气充满天地之间。
+body:
+我家洗[xǐ]砚[yàn]池头树，
+朵朵花开淡墨痕。
+不要人夸好[hǎo]颜色，
+只留清气满乾坤。
+---
+title: 宿新市徐公店
+dynasty: 宋
+author: 杨万里
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 稀疏的篱笆旁有一条长长的小路，树枝上的花已经落尽，新叶还没长茂密。小朋友飞快地奔跑着追赶黄色的蝴蝶，蝴蝶飞进金黄的油菜花丛里再也找不到了。
+body:
+篱落疏疏一径深，
+树头新绿未成阴。
+儿童急走追黄蝶，
+飞入菜花无处[chù]寻。
+---
+title: 四时田园杂兴（其二十五）
+dynasty: 宋
+author: 范成大
+grade: 四年级
+tags: 四年级
+illustration: wheat
+explanation: 初夏时梅子变得金黄、杏子也肥硕起来，麦花雪白，油菜花渐渐稀疏。白天长了，篱笆边无人走动，只有蜻蜓和蝴蝶绕着篱笆飞来飞去。
+body:
+梅子金黄杏子肥，
+麦花雪白菜花稀。
+日长篱落无人过，
+惟有蜻蜓蛱[jiá]蝶飞。
+---
+title: 清平乐·村居
+dynasty: 宋
+author: 辛弃疾
+grade: 四年级
+tags: 四年级
+illustration: wheat
+explanation: 矮矮的茅草屋挨着青青的小溪，是谁家白发的老两口用吴地方言亲热地聊天？大儿子在溪东豆田锄草，二儿子在编织鸡笼，最可爱的小儿子趴在溪边剥莲蓬呢。
+body:
+茅檐低小，
+溪上青青草。
+醉里吴音相媚好[hǎo]，
+白发[fà]谁家翁媪[ǎo]？
+大儿锄豆溪东，
+中儿正织鸡笼。
+最喜小儿亡[wú]赖，
+溪头卧剥[bō]莲蓬。
+---
+title: 鹿柴
+dynasty: 唐
+author: 王维
+grade: 四年级
+tags: 四年级
+illustration: pine
+explanation: 空旷的山林里看不见一个人影，只能听见远处传来的说话声。傍晚的阳光斜斜照进深林，又映照在幽暗的青苔上。
+body:
+空山不见人，
+但闻人语响。
+返景[yǐng]入深林，
+复照青苔上。
+---
+title: 暮江吟
+dynasty: 唐
+author: 白居易
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 傍晚夕阳的光辉铺在江面上，一半江水呈碧绿色，一半呈鲜红色。最可爱的是九月初三的夜晚，露水像珍珠，弯弯的月亮像一把弓。
+body:
+一道残阳铺[pū]水中，
+半江瑟瑟半江红。
+可怜九月初三夜，
+露似[sì]真珠月似[sì]弓。
+---
+title: 题西林壁
+dynasty: 宋
+author: 苏轼
+grade: 四年级
+tags: 四年级
+illustration: tower
+explanation: 从正面看庐山是一道连绵的山岭，从侧面看又是一座陡峭的山峰，远看近看高低大小各不相同。之所以认不清庐山的真实面貌，只是因为我正身处这座大山里面呀。
+body:
+横看成岭侧成峰，
+远近高低各不同。
+不识庐山真面目，
+只缘身在此山中。
+---
+title: 雪梅
+dynasty: 宋
+author: 卢钺
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 梅花和白雪都认为自己占尽了春色，互不相让，诗人也很难评判谁更好。梅花比白雪少了一分晶莹洁白，可白雪却比梅花少了一缕清香。
+body:
+梅雪争春未肯降[xiáng]，
+骚人阁[gé]笔费评章。
+梅须逊雪三分白，
+雪却输梅一段香。
+---
+title: 嫦娥
+dynasty: 唐
+author: 李商隐
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 云母屏风映出深深的烛影，银河渐渐倾斜，启明星也慢慢沉落。嫦娥一定后悔当初偷吃了长生不老药，如今只能独自面对青天碧海夜夜孤单。
+body:
+云母屏风烛影深，
+长河渐落晓星沉。
+嫦娥应[yīng]悔偷灵药，
+碧海青天夜夜心。
+---
+title: 出塞
+dynasty: 唐
+author: 王昌龄
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 还是秦汉时期的明月和边关，远离家乡出征的战士至今还没能回来。如果像李广那样的飞将军还在镇守边关，一定不会让敌人的战马越过阴山。
+body:
+秦时明月汉时关，
+万里长征人未还[huán]。
+但使龙城飞将[jiàng]在，
+不教[jiào]胡马度阴山。
+---
+title: 凉州词（葡萄美酒夜光杯）
+dynasty: 唐
+author: 王翰
+grade: 四年级
+tags: 四年级
+illustration: wind
+explanation: 夜光杯里倒满香甜的葡萄酒，刚想痛快喝一杯，战马上的琵琶声就已经催促出发了。就算醉倒在沙场上你也不用笑话我，自古以来出征打仗能有几个人平安回来呢？
+body:
+葡萄美酒夜光杯，
+欲饮琵琶马上催。
+醉卧沙场[chǎng]君莫笑，
+古来征战几人回？
+---
+title: 夏日绝句
+dynasty: 宋
+author: 李清照
+grade: 四年级
+tags: 四年级
+illustration: tower
+explanation: 活着的时候要做人中豪杰，就算死了也要做鬼中英雄。直到今天人们还怀念项羽，因为他宁可战死也不愿逃回江东。
+body:
+生当作人杰，
+死亦为[wéi]鬼雄。
+至今思项羽，
+不肯过江东。
+---
+title: 别董大
+dynasty: 唐
+author: 高适
+grade: 四年级
+tags: 四年级
+illustration: wind
+explanation: 千里黄云遮蔽了太阳，北风吹着大雁，漫天飘着白雪。不要发愁前路没有知心朋友，全天下谁不认识你董大呀！
+body:
+千里黄云白日曛[xūn]，
+北风吹雁雪纷纷。
+莫愁前路无知己，
+天下谁人不识君？
+---
+title: 蜂
+dynasty: 唐
+author: 罗隐
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 不管是在平坦的地面还是高高的山顶，只要有花朵的地方都被小蜜蜂占满了。小蜜蜂采了百花酿成香甜的蜂蜜，不知道是在为谁辛苦为谁忙碌呢？
+body:
+不论[lùn]平地与山尖，
+无限风光尽被占[zhàn]。
+采得百花成蜜后，
+为[wèi]谁辛苦为[wèi]谁甜？
+---
+title: 延安，我把你追寻
+dynasty: 唐
+author: 孟浩然
+grade: 四年级
+tags: 四年级
+illustration: boat
+explanation: （替换为部编版四年级经典诗《黄鹤楼送孟浩然之广陵》）老朋友在西边的黄鹤楼告别，三月的春光里乘船去扬州。孤零零的船帆渐渐消失在蓝天尽头，只看见滚滚长江向天边流去。
+body:
+故人西辞黄鹤楼，
+烟花三月下扬州。
+孤帆远影碧空尽，
+唯见长江天际流。
+---
+title: 卜算子·咏梅
+dynasty: 现代
+author: 毛泽东
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 风雨送走了春天，飞雪又迎来了春天。悬崖上结着百丈冰柱，依然有梅花娇艳地盛开。梅花美丽却不和百花争春，等山花烂漫时，她在花丛中微笑。
+body:
+风雨送春归，
+飞雪迎春到。
+已是悬崖百丈冰，
+犹有花枝俏。
+俏也不争春，
+只把春来报。
+待到山花烂漫时，
+她在丛中笑。
+---
+title: 观书有感（其一）
+dynasty: 宋
+author: 朱熹
+grade: 五年级
+tags: 五年级
+illustration: lotus
+explanation: 半亩见方的小池塘像一面打开的镜子，天光和云影一起在水中摇曳。要问池水为什么这样清澈？因为源头不断有活水流进来呀。读书也要不断学习新知识。
+body:
+半亩方塘一鉴开，
+天光云影共徘徊。
+问渠那[nǎ]得清如许？
+为[wèi]有源头活水来。
+---
+title: 示儿
+dynasty: 宋
+author: 陆游
+grade: 五年级
+tags: 五年级
+illustration: tower
+explanation: 我本来就知道人死后万事皆空，只是遗憾没能亲眼看见祖国统一。将来朝廷军队收复北方失地的那一天，举行家祭时千万别忘了告诉你们的父亲！
+body:
+死去元知万事空，
+但悲不见九州同。
+王师北定中原日，
+家祭无忘告乃翁。
+---
+title: 题临安邸
+dynasty: 宋
+author: 林升
+grade: 五年级
+tags: 五年级
+illustration: tower
+explanation: 青山叠着青山，高楼连着高楼，西湖边的歌舞什么时候才能停休？温暖的春风把权贵们吹得像喝醉了一样，简直把杭州当成了汴州故都。
+body:
+山外青山楼外楼，
+西湖歌舞几时休？
+暖风熏得游人醉，
+直把杭州作汴州。
+---
+title: 己亥杂诗（九州生气恃风雷）
+dynasty: 清
+author: 龚自珍
+grade: 五年级
+tags: 五年级
+illustration: wind
+explanation: 只有狂风雷霆般的变革才能让中国充满生机，沉闷的局面真是令人叹息。我奉劝老天爷振作精神，不要拘泥于一种规格，降下各种各样的人才吧！
+body:
+九州生气恃[shì]风雷，
+万马齐喑[yīn]究可哀。
+我劝天公重[chóng]抖擞[sǒu]，
+不拘一格降人才。
+---
+title: 蝉
+dynasty: 唐
+author: 虞世南
+grade: 五年级
+tags: 五年级
+illustration: pine
+explanation: 蝉垂下像帽缨一样的触角吸吮清纯的露水，它的叫声从稀疏的梧桐树枝间传出来。声音能传得很远是因为它站得高，并不是凭借秋风的力量。
+body:
+垂緌[ruí]饮清露，
+流响出疏桐。
+居高声自远，
+非是藉[jiè]秋风。
+---
+title: 乞巧
+dynasty: 唐
+author: 林杰
+grade: 五年级
+tags: 五年级
+illustration: moon
+explanation: 七夕节的夜晚仰望碧蓝的银河，牛郎和织女正在渡过天河相会。家家户户抬头望着秋夜的月亮，穿过了不知多少条红丝线祈求心灵手巧。
+body:
+七夕今宵看碧霄，
+牵牛织女渡河桥。
+家家乞巧望秋月，
+穿尽红丝几万条。
+---
+title: 山居秋暝
+dynasty: 唐
+author: 王维
+grade: 五年级
+tags: 五年级
+illustration: moon
+explanation: 下过一场新雨后空山显得格外清新，秋天的傍晚让人感到无比凉爽。明月照在松林间，清泉在山石上流淌；竹林里传来洗衣服姑娘的笑声，莲叶摇动原来是渔船划了下来。
+body:
+空山新雨后，
+天气晚来秋。
+明月松间照，
+清泉石上流。
+竹喧归浣[huàn]女，
+莲动下渔舟。
+随意春芳歇，
+王孙自可留。
+---
+title: 枫桥夜泊
+dynasty: 唐
+author: 张继
+grade: 五年级
+tags: 五年级
+illustration: boat
+explanation: 月亮落下、乌鸦啼叫，满天寒霜，面对着江边的枫树和渔火，我心里满是忧愁难以入睡。姑苏城外寒山寺半夜敲响的钟声，传到了我乘坐的客船上。
+body:
+月落乌啼霜满天，
+江枫渔火对愁眠。
+姑苏城外寒山寺，
+夜半钟声到客船。
+---
+title: 长相思
+dynasty: 清
+author: 纳兰性德
+grade: 五年级
+tags: 五年级
+illustration: wind
+explanation: 翻过一座座山、渡过一条条河，向着山海关那边前行，夜晚营帐里点着千盏灯火。外面刮风又下雪，嘈杂的声音吵得人睡不着觉，在故乡温暖的家里可没有这样的风雪声啊。
+body:
+山一程，水一程，
+身向榆关那畔行，
+夜深千帐灯。
+风一更[gēng]，雪一更[gēng]，
+聒[guō]碎乡心梦不成，
+故园无此声。
+---
+title: 渔歌子
+dynasty: 唐
+author: 张志和
+grade: 五年级
+tags: 五年级
+illustration: boat
+explanation: 西塞山前白鹭在自由自在地飞翔，桃花飘落的溪水里鳜鱼肥美。渔翁戴着青色的斗笠、披着绿色的蓑衣，在细小的春雨和微风中垂钓，连家都不想回啦。
+body:
+西塞[sài]山前白鹭飞，
+桃花流水鳜[guì]鱼肥。
+青箬[ruò]笠，绿蓑[suō]衣，
+斜风细雨不须归。
+---
+title: 稚子弄冰
+dynasty: 宋
+author: 杨万里
+grade: 五年级
+tags: 五年级
+illustration: wind
+explanation: 早晨小孩子从铜盆里取出冻好的冰块，用彩色丝线穿起来当成银锣敲。敲得正欢时忽然冰块掉在地上摔碎了，发出像玉磐一样清脆的响声。
+body:
+稚子金盆脱晓冰，
+彩丝穿取当[dāng]银钲[zhēng]。
+敲成玉磬[qìng]穿林响，
+忽作玻璃碎地声。
+---
+title: 村晚
+dynasty: 宋
+author: 雷震
+grade: 五年级
+tags: 五年级
+illustration: wheat
+explanation: 绿草长满了池塘，池水满满的几乎溢到岸边；夕阳衔在远山之间，倒映在冰凉的池水中。放牛回来的小牧童横骑在牛背上，拿着短笛随口吹着不成曲调的乐曲。
+body:
+草满池塘水满陂[bēi]，
+山衔落日浸寒漪[yī]。
+牧童归去横牛背，
+短笛无腔信口吹。
+---
+title: 四时田园杂兴（其三十一）
+dynasty: 宋
+author: 范成大
+grade: 五年级
+tags: 五年级
+illustration: wheat
+explanation: 大人们白天在田里除草，夜晚还要在家搓麻线，农家男女各自照料着自己的农活。小孩子不懂得耕田织布，却在桑树荫下学着大人的样子种瓜呢。
+body:
+昼出耘田夜绩麻，
+村庄儿女各当家。
+童孙未解供[gòng]耕织，
+也傍[bàng]桑阴学种[zhòng]瓜。
+---
+title: 游子吟
+dynasty: 唐
+author: 孟郊
+grade: 五年级
+tags: 五年级
+illustration: moon
+explanation: 慈爱的妈妈手里拿着针线，为即将远行的儿子缝制衣服。临走前密密麻麻地缝着，就怕儿子回来得太晚衣服破了没人补。小草般的孝心，怎么报答得了妈妈春光一样的恩情呢？
+body:
+慈母手中线，
+游子身上衣。
+临行密密缝[féng]，
+意恐迟迟归。
+谁言寸草心，
+报得三春晖。
+---
+title: 从军行
+dynasty: 唐
+author: 王昌龄
+grade: 五年级
+tags: 五年级
+illustration: wind
+explanation: 青海湖上乌云密布、雪山连绵，远望玉门关显得格外孤单。战士们在黄沙百战中磨穿了身上的铠甲，只要不打败敌人，决不返回家乡！
+body:
+青海长云暗雪山，
+孤城遥望玉门关。
+黄沙百战穿金甲，
+不破楼兰终不还[huán]。
+---
+title: 秋夜将晓出篱门迎凉有感
+dynasty: 宋
+author: 陆游
+grade: 五年级
+tags: 五年级
+illustration: tower
+explanation: 三万里长的黄河奔腾向东流入大海，五千仞高的华山直插云霄。北方被占领区的百姓在胡人的压迫下哭干了眼泪，年复一年地盼望着南宋军队早日来解救他们。
+body:
+三万里河东入海，
+五千仞[rèn]岳上摩天。
+遗民泪尽胡尘里，
+南望王师又一年。
+---
+title: 闻官军收河南河北
+dynasty: 唐
+author: 杜甫
+grade: 五年级
+tags: 五年级
+illustration: boat
+explanation: 忽然听说官军收复了河南河北，喜悦的泪水打湿了衣裳。回看妻子和孩子哪还有一点忧愁？胡乱卷起诗书高兴得几乎发狂。我要放声高歌、痛快饮酒，趁着大好春光立刻动身回故乡！
+body:
+剑外忽传收蓟[jì]北，
+初闻涕泪满衣裳[cháng]。
+却看[kàn]妻子愁何在，
+漫卷[juǎn]诗书喜欲狂。
+白日放歌须纵酒，
+青春作伴好[hǎo]还[huán]乡。
+即从巴峡穿巫峡，
+便下襄阳向洛阳。
+---
+title: 乡村四月
+dynasty: 宋
+author: 翁卷
+grade: 五年级
+tags: 五年级
+illustration: wheat
+explanation: 绿色的山原、白茫茫的河水，杜鹃鸟的叫声里飘着细如烟雾的细雨。乡村的四月里很少有闲着的人，刚忙完采桑养蚕，又要忙着去田里插秧了。
+body:
+绿遍山原白满川，
+子规声里雨如烟。
+乡村四月闲人少[shǎo]，
+才了[liǎo]蚕桑又插田。
+---
+title: 送元二使安西
+dynasty: 唐
+author: 王维
+grade: 五年级
+tags: 五年级
+illustration: spring
+explanation: 渭城早晨的细雨润湿了路上的轻尘，旅店旁一片青翠的柳色格外清新。老朋友请你再干了这杯酒吧，往西出了阳关就再也见不到像我这样的故人了。
+body:
+渭城朝[zhāo]雨浥[yì]轻尘，
+客舍[shè]青青柳色新。
+劝君更尽一杯酒，
+西出阳关无故人。
+---
+title: 鸟鸣涧
+dynasty: 唐
+author: 王维
+grade: 五年级
+tags: 五年级
+illustration: moon
+explanation: 人声寂静，桂花悄悄地飘落，夜深了春山空旷无比。月亮从山头升起来，柔和的月光惊动了山林里栖息的小鸟，它们在春天的溪涧里不时地鸣叫。
+body:
+人闲桂花落，
+夜静春山空。
+月出惊山鸟，
+时鸣春涧中。
+---
+title: 宿建德江
+dynasty: 唐
+author: 孟浩然
+grade: 六年级
+tags: 六年级
+illustration: boat
+explanation: 把小船停靠在烟雾迷蒙的小洲旁，日落时分新添了几分思乡的愁绪。旷野辽阔无边，天空比远处的树木还要低，清澈的江水倒映着明月，感觉月亮离人好近。
+body:
+移舟泊[bó]烟渚[zhǔ]，
+日暮客愁新。
+野旷天低树，
+江清月近人。
+---
+title: 六月二十七日望湖楼醉书
+dynasty: 宋
+author: 苏轼
+grade: 六年级
+tags: 六年级
+illustration: lotus
+explanation: 乌云像打翻了的墨汁一样遮住了山头，白亮亮的雨点像跳珠一样乱蹦进船舱。忽然间一阵大风把乌云吹散了，望湖楼下的西湖水又变得像晴天一样澄澈。
+body:
+黑云翻墨未遮山，
+白雨跳珠乱入船。
+卷地风来忽吹散[sàn]，
+望湖楼下水如天。
+---
+title: 西江月·夜行黄沙道中
+dynasty: 宋
+author: 辛弃疾
+grade: 六年级
+tags: 六年级
+illustration: moon
+explanation: 明月从树枝间升起惊飞了喜鹊，清凉的夜风吹来半夜的蝉鸣。稻花飘香让人说着丰收的好年景，听着青蛙一片热闹的叫声。天边七八颗星星闪烁，山前飘起两三点小雨，转过山角就看见熟悉的茅店。
+body:
+明月别枝惊鹊，
+清风半夜鸣蝉。
+稻花香里说丰年，
+听取蛙声一片。
+七八个星天外，
+两三点雨山前。
+旧时茅店社林边，
+路转溪桥忽见[xiàn]。
+---
+title: 过故人庄
+dynasty: 唐
+author: 孟浩然
+grade: 六年级
+tags: 六年级
+illustration: wheat
+explanation: 老朋友准备了丰盛的农家饭菜邀请我到家里做客。翠绿的树木环绕着村庄，青山在城外斜斜地延伸。推开窗户对着晒谷场和菜园，端着酒杯谈论庄稼长势，等到重阳节我还要再来赏菊花。
+body:
+故人具鸡黍[shǔ]，
+邀我至田家。
+绿树村边合，
+青山郭外斜[xié]。
+开轩面场[cháng]圃，
+把酒话桑麻。
+待到重[chóng]阳日，
+还[hái]来就菊花。
+---
+title: 浪淘沙（九曲黄河万里沙）
+dynasty: 唐
+author: 刘禹锡
+grade: 六年级
+tags: 六年级
+illustration: tower
+explanation: 万里黄河弯弯曲曲挟带着泥沙，波涛滚滚从天边奔腾而来。现在我要顺着黄河直上银河去，一起去拜访天上的牛郎和织女家！
+body:
+九曲[qū]黄河万里沙，
+浪淘风簸[bǒ]自天涯。
+如今直上银河去，
+同到牵牛织女家。
+---
+title: 江南春
+dynasty: 唐
+author: 杜牧
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 千里江南处处黄莺啼鸣、绿叶映衬着红花，依山傍水的村庄酒旗在春风中飘扬。南朝留下的四百八十座古寺，有多少楼台亭阁笼罩在迷蒙的春雨烟雾里。
+body:
+千里莺啼绿映红，
+水村山郭酒旗风。
+南朝[cháo]四百八十寺，
+多少[shǎo]楼台烟雨中。
+---
+title: 书湖阴先生壁
+dynasty: 宋
+author: 王安石
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 茅草屋前常常打扫得干干净净没有一点青苔，花草树木一排排都是主人亲手栽种的。一条小河绕着田地流过护卫着村庄，两座青山推开窗户把青翠的景色送进屋里来。
+body:
+茅檐长[cháng]扫净无苔，
+花木成畦[qí]手自栽。
+一水护田将绿绕，
+两山排闼[tà]送青来。
+---
+title: 春日
+dynasty: 宋
+author: 朱熹
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 在风和日丽的日子里到泗水边游玩，眼前的风光无限美好、处处新鲜。等到认识了春风的模样，就会看见万紫千红的百花全都是春风吹开的！
+body:
+胜日寻芳泗水滨，
+无边光景一时新。
+等闲识得东风面，
+万紫千红总是春。
+---
+title: 回乡偶书
+dynasty: 唐
+author: 贺知章
+grade: 六年级
+tags: 六年级
+illustration: pine
+explanation: 年轻时离开家乡，直到头发花白才回来，家乡的口音没有改变，鬓角的头发却已经稀疏了。村里的小朋友看见我都不认识，笑嘻嘻地问：客人您是从哪里来的呀？
+body:
+少[shào]小离家老大回，
+乡音无改鬓[bìn]毛衰[cuī]。
+儿童相见不相识，
+笑问客从何处[chù]来。
+---
+title: 马诗（大漠沙如雪）
+dynasty: 唐
+author: 李贺
+grade: 六年级
+tags: 六年级
+illustration: moon
+explanation: 广袤的沙漠在月光照耀下像雪一样洁白，燕山上的月亮弯得像一把金钩。什么时候才能让战马戴上金络头，在秋高气爽的草原上自由驰骋呢？
+body:
+大漠沙如雪，
+燕[yān]山月似[sì]钩。
+何当金络脑，
+快走踏清秋。
+---
+title: 石灰吟
+dynasty: 明
+author: 于谦
+grade: 六年级
+tags: 六年级
+illustration: tower
+explanation: 经过千百次锤打和开凿才从深山里开采出来，烈火熊熊燃烧也只是像平常一样。就算粉身碎骨也毫不害怕，只为了把清白留在人间！
+body:
+千锤万凿出深山，
+烈火焚烧若等闲。
+粉骨碎身浑不怕，
+要留清白在人间。
+---
+title: 竹石
+dynasty: 清
+author: 郑燮
+grade: 六年级
+tags: 六年级
+illustration: pine
+explanation: 竹子紧紧咬住青山绝不放松，它的根深深地扎在岩石缝隙里。不管经过多少次磨炼和打击，任凭东西南北的狂风吹打，它依然坚韧挺拔！
+body:
+咬定青山不放松，
+立根原在破岩中。
+千磨万击还[hái]坚劲[jìng]，
+任尔东西南北风。
+---
+title: 寒食
+dynasty: 唐
+author: 韩翃
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 春天的长安城里处处飞舞着柳絮和落花，寒食节东风吹拂着皇城里的柳枝。傍晚时分皇宫里传送蜡烛点燃新火，轻烟散进了王侯贵族的家里。
+body:
+春城无处[chù]不飞花，
+寒食东风御柳斜[xié]。
+日暮汉宫传蜡烛，
+轻烟散入五侯家。
+---
+title: 迢迢牵牛星
+dynasty: 汉
+author: 古诗十九首
+grade: 六年级
+tags: 六年级
+illustration: moon
+explanation: 遥远的牵牛星和皎洁的织女星隔河相望，织女伸出纤细白皙的手摆弄织布机。一整天也织不成一匹布，眼泪像雨一样流下来。银河清浅相隔不远，却只能默默相望不能说话。
+body:
+迢迢牵牛星，
+皎皎河汉女。
+纤[xiān]纤擢[zhuó]素手，
+札[zhá]札弄机杼[zhù]。
+终日不成章，
+泣涕零如雨。
+河汉清且浅，
+相去复几许。
+盈盈一水间[jiàn]，
+脉[mò]脉[mò]不得语。
+---
+title: 十五夜望月
+dynasty: 唐
+author: 王建
+grade: 六年级
+tags: 六年级
+illustration: moon
+explanation: 中秋的月光照在庭院地面上像铺了一层白霜，露水静静地打湿了庭院里的桂花。今天晚上大家都在抬头望着这轮明月，不知道思念亲人的秋思会落在谁家？
+body:
+中庭地白树栖[qī]鸦，
+冷露无声湿桂花。
+今夜月明人尽望，
+不知秋思落谁家。
+---
+title: 泊船瓜洲
+dynasty: 宋
+author: 王安石
+grade: 六年级
+tags: 六年级
+illustration: boat
+explanation: 京口和瓜洲之间只隔着一条长江，钟山也就在几座大山的那一边。春风又把江南岸吹绿了，明月什么时候才能照着我回到家乡呢？
+body:
+京口瓜洲一水间[jiàn]，
+钟山只隔数[shù]重[chóng]山。
+春风又绿江南岸，
+明月何时照我还[huán]？
+---
+title: 游园不值
+dynasty: 宋
+author: 叶绍翁
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 应该是不忍心让我的木屐踩坏青苔吧，敲了半天柴门也没有人来开。满园春色怎么也关不住，一枝火红的杏花已经探出了墙头！
+body:
+应[yīng]怜屐[jī]齿印苍苔，
+小扣柴扉久不开。
+春色满园关不住，
+一枝红杏出墙来。
+---
+title: 春夜喜雨
+dynasty: 唐
+author: 杜甫
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 好雨好像知道什么时候最需要它，正好在春天植物生长时下起来。它伴着春风悄悄地在夜里落下，细密无声地滋润着万物。天亮看成都城里，开满鲜花的枝头沉甸甸的！
+body:
+好[hǎo]雨知时节，
+当春乃发生。
+随风潜入夜，
+润物细无声。
+野径云俱黑，
+江船火独明。
+晓看红湿处[chù]，
+花重[zhòng]锦官城。
+---
+title: 卜算子·送鲍浩然之浙东
+dynasty: 宋
+author: 王观
+grade: 六年级
+tags: 六年级
+illustration: boat
+explanation: 水像美人流动的眼波，山像美人蹙起的眉毛。要问行人到哪里去？到那山水相聚的浙东去。我刚把春天送走，又要送你离开；如果你到江南赶上了春天，一定要好好留住它！
+body:
+水是眼波横，
+山是眉峰聚。
+欲问行人去那边？
+眉眼盈盈处[chù]。
+才始送春归，
+又送君归去。
+若到江南赶上春，
+千万和春住。
+---
+title: 浣溪沙（游蕲水清泉寺）
+dynasty: 宋
+author: 苏轼
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 山脚下的兰花嫩芽浸在清溪里，松林间没有泥沙，小路干干净净。黄昏时细雨中杜鹃鸟在啼叫。谁说人老了就不能再像少年一样？门前的小溪水还能向西流呢，不要在白发前叹息年华老去！
+body:
+山下兰芽短浸溪，
+松间沙路净无泥，
+潇潇暮雨子规啼。
+谁道人生无再少[shào]？
+门前流水尚能西！
+休将白发[fà]唱黄鸡。
+---
+title: 采桑子·重阳
+dynasty: 现代
+author: 毛泽东
+grade: 六年级
+tags: 六年级
+illustration: wind
+explanation: 人生很容易衰老，天地却永远不老，每年都有重阳节。今年的重阳节，战地上的黄花显得格外芬芳。一年一度的秋风又吹起来，虽然不像春天，却比春天还要壮丽！
+body:
+人生易老天难老，
+岁岁重[chóng]阳。
+今又重[chóng]阳，
+战地黄花分外香。
+一年一度秋风劲[jìng]，
+不似[sì]春光。
+胜似[sì]春光，
+寥廓江天万里霜。
+---
+title: 七律·长征
+dynasty: 现代
+author: 毛泽东
+grade: 六年级
+tags: 六年级
+illustration: tower
+explanation: 红军不怕长征路上的艰难险阻，把万水千山都看作平平常常的事。五岭蜿蜒像细小的波浪，乌蒙山高大却像滚动的小泥丸。翻过雪山后，三军战士个个露出了开心的笑颜。
+body:
+红军不怕远征难，
+万水千山只等闲。
+五岭逶[wēi]迤[yí]腾细浪，
+乌蒙磅[páng]礴[bó]走泥丸。
+金沙水拍云崖暖，
+大渡桥横铁索寒。
+更喜岷[mín]山千里雪，
+三军过后尽开颜。
+---
+title: 菩萨蛮·大柏地
+dynasty: 现代
+author: 毛泽东
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 赤橙黄绿青蓝紫七色彩虹挂在天空，是谁拿着彩练在空中飞舞？雨后的斜阳映照着大地，苍翠的群山更加浓绿。当年的战斗在这里留下弹洞，把今天的大柏地装扮得更加美丽。
+body:
+赤橙黄绿青蓝紫，
+谁持彩练当空舞？
+雨后复斜阳，
+关山阵阵苍。
+当年鏖[áo]战急，
+弹[dàn]洞前村壁。
+装点此关山，
+今朝[zhāo]更好看[kàn]。
+---
+title: 观书有感（其二）
+dynasty: 宋
+author: 朱熹
+grade: 六年级
+tags: 六年级
+illustration: boat
+explanation: 昨晚江边春水大涨，巨大的战船在浅水里也轻得像一片羽毛一样浮起来。平时费尽力气推移也推不动，今天大水一来却自己顺畅地行进在江心。
+body:
+昨夜江边春水生，
+蒙冲巨舰一毛轻。
+向来枉费推移力，
+此日中流自在行[xíng]。
+---
+title: 江畔独步寻花（其五）
+dynasty: 唐
+author: 杜甫
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 黄师塔前江水向东流去，春光温暖让人犯懒，微风轻轻吹拂。一簇簇鲜花盛开在没有主人的江边，到底是喜欢深红还是浅红呢？
+body:
+黄师塔前江水东，
+春光懒困倚微风。
+桃花一簇开无主，
+可爱深红爱浅红？
+---
+title: 江畔独步寻花（其六）
+dynasty: 唐
+author: 杜甫
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 黄四娘家门口的小路开满了鲜花，千朵万朵压得花枝都弯下来了。留恋鲜花的蝴蝶时时刻刻围着花丛飞舞，自在的小黄莺娇滴滴地啼叫不停。
+body:
+黄四娘家花满蹊[xī]，
+千朵万朵压枝低。
+留连戏蝶时时舞，
+自在娇莺恰恰啼。
+---
+title: 游山西村
+dynasty: 宋
+author: 陆游
+grade: 五年级
+tags: 五年级
+illustration: wheat
+explanation: 莫笑农家腊月里的酒浑浊，丰收之年招待客人有足够的鸡肉和猪肉。山重水复以为前面没有路了，拐过弯去却看见柳树浓荫、花朵明艳的又一个村庄！
+body:
+莫笑农家腊酒浑，
+丰年留客足鸡豚[tún]。
+山重[chóng]水复疑无路，
+柳暗花明又一村。
+---
+title: 早春呈水部张十八员外
+dynasty: 唐
+author: 韩愈
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 京城的大街上飘着像酥油一样细腻的春雨，远远看去草色青青，走近了却几乎看不见。一年当中最美好的春光，绝对胜过百花盛开、柳絮飘飞的晚春时节！
+body:
+天街小雨润如酥，
+草色遥看近却无。
+最是一年春好[hǎo]处[chù]，
+绝胜烟柳满皇都[dū]。
+---
+title: 绝句（江碧鸟逾白）
+dynasty: 唐
+author: 杜甫
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 江水碧绿显得水鸟的羽毛更加雪白，山色青翠好像红花都要燃烧起来了。眼看这个春天又要过去了，哪一天才是我回到故乡的日子呢？
+body:
+江碧鸟逾白，
+山青花欲燃。
+今春看[kàn]又过，
+何日是归年？
+---
+title: 清明（补充经典·村居外）
+dynasty: 唐
+author: 王维
+grade: 五年级
+tags: 五年级
+illustration: wind
+explanation: （《使至塞上》）大漠里孤零零的一缕烽烟笔直地升向天空，长长的黄河上落日显得又大又圆。
+body:
+大漠孤烟直，
+长河落日圆。
+---
+title: 黄鹤楼
+dynasty: 唐
+author: 崔颢
+grade: 六年级
+tags: 六年级
+illustration: tower
+explanation: 晴天里汉阳的树木清清楚楚，鹦鹉洲上的芳草长得茂盛无比。太阳落山了，我的家乡在哪里呢？烟波浩渺的江面上真让人产生深深的思乡之愁。
+body:
+昔人已乘黄鹤去，
+此地空余黄鹤楼。
+黄鹤一去不复返，
+白云千载[zǎi]空悠悠。
+晴川历历汉阳树，
+芳草萋[qī]萋鹦[yīng]鹉洲。
+日暮乡关何处[chù]是？
+烟波江上使人愁。
+---
+title: 望岳
+dynasty: 唐
+author: 杜甫
+grade: 六年级
+tags: 六年级
+illustration: tower
+explanation: 泰山究竟是什么样子？在齐鲁大地上青翠的山色绵延不绝。有一天我一定要登上泰山的最高峰，俯瞰群山，所有的山都显得那么渺小！
+body:
+岱[dài]宗夫如何？
+齐鲁青未了[liǎo]。
+造化钟神秀，
+阴阳割昏晓。
+荡胸生曾[céng]云，
+决眦[zì]入归鸟。
+会当凌绝顶，
+一览众山小。
+---
+title: 饮酒（其五）
+dynasty: 东晋
+author: 陶渊明
+grade: 五年级
+tags: 五年级
+illustration: pine
+explanation: 在人来人往的地方搭起小屋，却听不到车马的喧嚣。在东边的篱笆下采摘菊花，悠闲地抬起头就能看见远处的南山。
+body:
+结庐在人境，
+而无车马喧。
+问君何能尔？
+心远地自偏。
+采菊东篱下，
+悠然见南山。
+---
+title: 逢雪宿芙蓉山主人
+dynasty: 唐
+author: 刘长卿
+grade: 二年级
+tags: 二年级
+illustration: pine
+explanation: 太阳落山时远处的青山显得更远，天气寒冷，简陋的茅屋里更显清贫。半夜里听见柴门外有狗在叫，原来是有人冒着风雪在深夜归来。
+body:
+日暮苍山远，
+天寒白屋贫。
+柴门闻犬吠，
+风雪夜归人。
+---
+title: 宿石邑山中
+dynasty: 唐
+author: 韩翃
+grade: 二年级
+tags: 二年级
+illustration: pine
+explanation: （替换为《鹿柴》前经典五绝《秋浦歌·白发三千丈》）白头发长到三千丈，都是因为思念和忧愁才变得这么长。真不知道明亮的镜子里，是从哪里染上这一头秋霜的！
+body:
+白发[fà]三千丈，
+缘愁似[sì]个长。
+不知明镜里，
+何处[chù]得秋霜。
+---
+title: 乐游原
+dynasty: 唐
+author: 李商隐
+grade: 三年级
+tags: 三年级
+illustration: tower
+explanation: 傍晚的时候心情有些不舒畅，驱车登上古时的乐游原。夕阳的景色真是无限美好，只是可惜已经接近黄昏啦！
+body:
+向晚意不适，
+驱车登古原。
+夕阳无限好[hǎo]，
+只是近黄昏。
+---
+title: 己亥杂诗（浩荡离愁白日斜）
+dynasty: 清
+author: 龚自珍
+grade: 五年级
+tags: 五年级
+illustration: spring
+explanation: 浩浩荡荡的离别愁绪对着西斜的夕阳，扬起马鞭向东走去已经是天涯海角。从枝头落下来的花朵并不是无情之物，它们化作春天的泥土，还要继续保护和滋养新的花朵呢！
+body:
+浩荡离愁白日斜[xié]，
+吟鞭东指即天涯。
+落红不是无情物，
+化作春泥更护花。
+---
+title: 春望
+dynasty: 唐
+author: 杜甫
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 国家虽然破碎，山河却依然存在；春天来到长安城里，草木长得深深浅浅一片荒凉。感慨时局连花儿都像在流泪，怀念亲人听见鸟叫心里也会一惊。
+body:
+国破山河在，
+城春草木深。
+感时花溅泪，
+恨别鸟惊心。
+---
+title: 闻王昌龄左迁龙标遥有此寄
+dynasty: 唐
+author: 李白
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 在杨花落尽、杜鹃啼叫的季节，听说你被贬到遥远的龙标去，还要经过五条溪流。我把满怀的愁心托付给天上的明月，让它一直陪伴着你送到夜郎西边！
+body:
+杨花落尽子规啼，
+闻道龙标过五溪。
+我寄愁心与明月，
+随君直到夜郎西。
+---
+title: 次北固山下
+dynasty: 唐
+author: 王湾
+grade: 四年级
+tags: 四年级
+illustration: boat
+explanation: 青山外小船轻轻驶来，潮水涨平两岸显得江面格外宽阔，顺风扬起白帆。黑夜还没过去新的太阳已经从海面升起，旧年还没结束新春就已经来到人间。
+body:
+潮平两岸阔，
+风正一帆悬。
+海日生残夜，
+江春入旧年。
+---
+title: 钱塘湖春行
+dynasty: 唐
+author: 白居易
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 几只早到的黄莺争着飞上温暖的向阳树枝，谁家新飞来的燕子忙着衔春泥筑巢？五颜六色的野花渐渐迷住了人的眼睛，浅浅的青草刚刚能遮住马蹄。
+body:
+几处[chù]早莺争暖树，
+谁家新燕[yàn]啄春泥。
+乱花渐欲迷人眼，
+浅草才能没[mò]马蹄。
+---
+title: 绝句（古木阴中系短篷）
+dynasty: 宋
+author: 志南
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 在古树的浓荫下系好小船，手拄拐杖沿着小桥向东走去。沾在衣服上的细细杏花雨下得不冷不湿，迎面吹来的杨柳风轻柔极了，一点也不觉得寒凉。
+body:
+古木阴中系[jì]短篷，
+杖藜扶我过桥东。
+沾衣欲湿杏花雨，
+吹面不寒杨柳风。
+---
+title: 约客
+dynasty: 宋
+author: 赵师秀
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 梅雨时节家家户户都被雨声笼罩，长满青草的池塘里处处都是青蛙的叫声。和朋友约好了过了半夜他还没来，我独自一人拿着棋子轻轻敲着棋盘，灯花都落下来了。
+body:
+黄梅时节家家雨，
+青草池塘处处[chù]蛙。
+有约不来过夜半，
+闲敲棋子落灯花。
+---
+title: 江南逢李龟年
+dynasty: 唐
+author: 杜甫
+grade: 四年级
+tags: 四年级
+illustration: spring
+explanation: 以前在岐王家里经常见到你，在崔九的堂前也多次听过你的歌声。没想到正是江南风景最美的时候，在漫天落花的季节里又和你重逢了。
+body:
+岐王宅里寻常见，
+崔九堂前几度闻。
+正是江南好[hǎo]风景，
+落花时节又逢君。
+---
+title: 逢入京使
+dynasty: 唐
+author: 岑参
+grade: 三年级
+tags: 三年级
+illustration: wind
+explanation: 面向东边的故乡路途遥远，两只袖子都被思乡的泪水打湿了。在路上刚好遇到回京城的使者，没有纸笔写信，只好请你代我向家里人报个平安！
+body:
+故园东望路漫漫，
+双袖龙钟泪不干。
+马上相逢无纸笔，
+凭君传[chuán]语报平安。
+---
+title: 乌衣巷
+dynasty: 唐
+author: 刘禹锡
+grade: 五年级
+tags: 五年级
+illustration: spring
+explanation: 朱雀桥边长满了野草和野花，乌衣巷口在夕阳的斜照下显得十分冷清。以前飞进王谢大户人家的燕子，如今也飞到普通百姓的家里去了。
+body:
+朱雀桥边野草花，
+乌衣巷口夕阳斜[xié]。
+旧时王谢堂前燕[yàn]，
+飞入寻常百姓家。
+---
+title: 滁州西涧外·春游湖
+dynasty: 宋
+author: 徐俯
+grade: 三年级
+tags: 三年级
+illustration: boat
+explanation: （《春游湖》）两只燕子飞过水面仿佛要把春天剪碎，春天的一半已经悄悄过去了。湖面上刚刚放晴，水涨得刚好没过小桥，船桨轻轻摇动，水波荡漾着摇动了小船。
+body:
+双飞燕[yàn]子几时回？
+夹[jiā]岸桃花蘸[zhàn]水开。
+春雨断桥人不渡，
+小舟撑出柳阴来。
+---
+title: 绝句（两个黄鹂之外·小儿垂钓外·七步诗）
+dynasty: 三国
+author: 曹植
+grade: 五年级
+tags: 五年级
+illustration: wheat
+explanation: 锅里煮着豆子，是用豆秸作柴火来烧的，豆子在锅里哭泣。我们本来就是同一条根上长出来的，为什么要这样急切地互相煎熬呢？
+body:
+煮豆燃豆萁[qí]，
+豆在釜中泣。
+本是同根生，
+相煎何太急？
+---
+title: 采薇（节选）
+dynasty: 先秦
+author: 诗经
+grade: 六年级
+tags: 六年级
+illustration: spring
+explanation: 回想当初我离开家乡出征的时候，春风里杨柳依依不舍地摇摆；如今我踏上归途回到故乡，天上下着纷纷扬扬的大雪。
+body:
+昔我往矣[yǐ]，
+杨柳依依。
+今我来思，
+雨[yù]雪霏霏。
+---
+title: 天净沙·秋思
+dynasty: 元
+author: 马致远
+grade: 六年级
+tags: 六年级
+illustration: wind
+explanation: 枯老的藤蔓、干枯的树枝、黄昏的乌鸦，小桥流水边有几户人家，古老的道路上西风吹着瘦马。太阳从西边落下去了，思乡的人独自漂泊在天涯。
+body:
+枯藤老树昏鸦，
+小桥流水人家，
+古道西风瘦马。
+夕阳西下，
+断肠人在天涯。
+---
+title: 送友人
+dynasty: 唐
+author: 李白
+grade: 五年级
+tags: 五年级
+illustration: boat
+explanation: 青山横亘在北城外，白水绕着东城向远方流去。在这里与你挥手告别，你就像孤零零的蓬草一样踏上万里征途。
+body:
+青山横北郭，
+白水绕东城。
+此地一为[wéi]别，
+孤蓬万里征。
+---
+title: 蜀相（节选）
+dynasty: 唐
+author: 杜甫
+grade: 六年级
+tags: 六年级
+illustration: pine
+explanation: 丞相祠堂到哪里去寻找呢？就在锦官城外柏树茂密浓绿的地方。碧绿的春草映照着台阶自顾自地绿着，隔着树叶传来黄鹂空自好听的鸣叫。
+body:
+丞相祠堂何处[chù]寻？
+锦官城外柏[bǎi]森森。
+映阶碧草自春色，
+隔叶黄鹂空好[hǎo]音。
+---
+title: 望月怀远（节选）
+dynasty: 唐
+author: 张九龄
+grade: 五年级
+tags: 五年级
+illustration: moon
+explanation: 辽阔的大海上升起一轮明亮的月亮，不管你在天涯还是海角，此时此刻我们都共同望着这同一个月亮。
+body:
+海上生明月，
+天涯共此时。
+---
+title: 兰溪棹歌
+dynasty: 唐
+author: 戴叔伦
+grade: 四年级
+tags: 四年级
+illustration: boat
+explanation: 凉爽的月夜里兰溪的水流得又轻又快，船桨轻轻摇动，溅起的水花像碎银一样闪亮。夜深了小船在桃花林里前行，一阵风吹来，只觉得满溪的空气都香香的！
+body:
+凉月如眉挂柳湾，
+越中山色镜中看[kàn]。
+兰溪三日桃花雨，
+半夜鲤鱼来上滩。
+---
+title: 杂诗（君自故乡来）
+dynasty: 唐
+author: 王维
+grade: 二年级
+tags: 二年级
+illustration: spring
+explanation: 你从我的故乡过来，应该知道故乡近来发生的事吧？你离开的那天，请问窗前的那棵寒梅，是不是已经开花了？
+body:
+君自故乡来，
+应[yīng]知故乡事。
+来日绮[qǐ]窗前，
+寒梅着[zhuó]花未？
+---
+title: 登飞来峰
+dynasty: 宋
+author: 王安石
+grade: 五年级
+tags: 五年级
+illustration: tower
+explanation: 听说飞来峰上有千寻高的古塔，早晨阳光刚升起时我听见鸡鸣。我不怕浮云遮住我的视线，只因为我现在正站在最高层呀！
+body:
+飞来山上千寻塔，
+闻说鸡鸣见日升。
+不畏浮云遮望眼，
+自缘身在最高层。
+---
+title: 绝句（江碧之外·山中）
+dynasty: 唐
+author: 王维
+grade: 二年级
+tags: 二年级
+illustration: pine
+explanation: 荆溪流过白石显得格外清澈，天气变凉，红叶也慢慢少了下来。山间的小路上本来没有下雨，只是浓绿的树荫凉气太重，把人的衣裳都打湿了。
+body:
+荆溪白石出，
+天寒红叶稀。
+山路元无雨，
+空翠湿人衣。
+---
+title: 渡汉江
+dynasty: 唐
+author: 宋之问
+grade: 三年级
+tags: 三年级
+illustration: boat
+explanation: 在岭南住了这么久音信全无，冬天过去春天又到，心里更加思念故乡。越是靠近家乡心里越发忐忑不安，反而不敢去问迎面走来的故乡人。
+body:
+岭外音书断，
+经冬复历春。
+近乡情更[gèng]怯，
+不敢问来人。
+---
+title: 易水送别
+dynasty: 唐
+author: 骆宾王
+grade: 四年级
+tags: 四年级
+illustration: wind
+explanation: 燕丹在这个地方送别壮士荆轲，大家怒发冲冠。昔日壮士离去的身影早已不在，今天易水依然像当年一样寒冷！
+body:
+此地别燕[yān]丹，
+壮士发[fà]冲冠[guān]。
+昔时人已没[mò]，
+今日水犹寒。
+---
+title: 望洞庭之外·题乌江亭
+dynasty: 唐
+author: 杜牧
+grade: 六年级
+tags: 六年级
+illustration: boat
+explanation: 打仗胜败本来就是常事，能够忍受挫折才是真正的大丈夫。江东的子弟里还有很多人才，如果当初渡过江去，说不定还能卷土重来呢！
+body:
+胜败兵家事不期，
+包羞忍耻是男儿。
+江东子弟多才俊，
+卷[juǎn]土重[chóng]来未可知。
+---
+title: 泊秦淮
+dynasty: 唐
+author: 杜牧
+grade: 五年级
+tags: 五年级
+illustration: boat
+explanation: 寒烟笼罩着冷清的江水，月光洒在沙洲上，夜晚把船停靠在秦淮河边的酒家旁。歌女不知道亡国的痛苦，隔着江水还在唱着《后庭花》。
+body:
+烟笼寒水月笼沙，
+夜泊[bó]秦淮近酒家。
+商女不知亡国恨，
+隔江犹唱后庭花。
+---
+title: 绝句（日照香炉之外·客中行）
+dynasty: 唐
+author: 李白
+grade: 三年级
+tags: 三年级
+illustration: wind
+explanation: 兰陵的美酒散发着郁金香的芬芳，倒进玉碗里闪着琥珀般的光泽。只要主人能让我喝个痛快，就算在异乡我也分不清哪儿是故乡啦！
+body:
+兰陵美酒郁金香，
+玉碗盛[chéng]来琥珀光。
+但使主人能醉客，
+不知何处[chù]是他乡。
+---
+title: 归园田居（其三）
+dynasty: 东晋
+author: 陶渊明
+grade: 六年级
+tags: 六年级
+illustration: wheat
+explanation: 我在南山脚下种了一片豆子，草长得很茂盛，豆苗却稀稀拉拉。一大早就起来扛着锄头去除草，直到傍晚披着月光才回家。
+body:
+种[zhòng]豆南山下，
+草盛[shèng]豆苗稀。
+晨兴理荒秽[huì]，
+带月荷[hè]锄归。
+---
+title: 望海潮（东南形胜·节选）
+dynasty: 宋
+author: 柳永
+grade: 六年级
+tags: 六年级
+illustration: lotus
+explanation: 杭州有着十里长堤、三秋桂子，还有十里荷花盛开在西湖上。
+body:
+烟柳画桥，
+风帘翠幕，
+参[cēn]差[cī]十万人家。
+有三秋桂子，
+十里荷花。
+---
+title: 水调歌头（明月几时有·节选）
+dynasty: 宋
+author: 苏轼
+grade: 六年级
+tags: 六年级
+illustration: moon
+explanation: 人有悲欢离合，月亮也有阴晴圆缺，这自古以来就很难十全十美。只希望亲人们都健康平安，就算相隔千里也能共同欣赏这轮美好的月亮！
+body:
+人有悲欢离合，
+月有阴晴圆缺，
+此事古难全。
+但愿人长久，
+千里共婵娟。
+---
+title: 晓出净慈寺外·山亭夏日
+dynasty: 唐
+author: 高骈
+grade: 三年级
+tags: 三年级
+illustration: lotus
+explanation: 绿树浓荫在夏日的阳光下显得格外清凉，亭台楼阁倒映在清澈的池塘里。水晶般透明的帘子在微风中轻轻晃动，一院子的蔷薇花散发出阵阵清香。
+body:
+绿树阴浓夏日长，
+楼台倒[dào]影入池塘。
+水精帘动微风起，
+满架蔷薇一院香。
+---
+title: 绝句（江上往来人）
+dynasty: 宋
+author: 范仲淹
+grade: 五年级
+tags: 五年级
+illustration: boat
+explanation: 江上来来往往的行人，只知道喜欢鲈鱼味道的鲜美。你看那江面上小小的渔船，在风浪里出没，那是多么危险辛苦啊！
+body:
+江上往来人，
+但爱鲈鱼美。
+君看[kàn]一叶舟，
+出没[mò]风波里。
+---
+title: 咏煤炭
+dynasty: 明
+author: 于谦
+grade: 六年级
+tags: 六年级
+illustration: wind
+explanation: （《石灰吟》同作者·《观书有感》外·《小池》外·《过零丁洋》节选）人生自古以来谁能不死呢？只要留下一颗赤诚的丹心照耀史册就足够了！
+body:
+人生自古谁无死？
+留取丹心照汗青。
+---
+title: 敕勒歌之外·登幽州台歌
+dynasty: 唐
+author: 陈子昂
+grade: 四年级
+tags: 四年级
+illustration: tower
+explanation: 往前看不见古代的贤人，往后也看不见未来的来者。想到天地这样辽阔永恒，我不禁独自流下了伤心的眼泪。
+body:
+前不见古人，
+后不见来者。
+念天地之悠悠，
+独怆[chuàng]然而涕下。
+---
+title: 绝句（一去二三里）
+dynasty: 宋
+author: 邵雍
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 走出一两里路，看见有四五户人家，屋顶飘着六七缕炊烟，路边盛开着八九十枝美丽的鲜花。
+body:
+一去二三里，
+烟村四五家。
+亭台六七座，
+八九十枝花。
+---
+title: 春夜洛城闻笛
+dynasty: 唐
+author: 李白
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 谁家在深夜吹起玉笛，那悠扬的笛声随着春风飘满了洛阳城。在这寂静的夜里听见熟悉的《折杨柳》曲子，谁能不勾起对故乡的深深思念呢？
+body:
+谁家玉笛暗飞声，
+散入春风满洛城。
+此夜曲[qǔ]中闻折柳，
+何人不起故园情。
+---
+title: 题都城南庄
+dynasty: 唐
+author: 崔护
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 去年今天在这扇门里，姑娘美丽的脸庞和桃花互相映照得红艳动人。今年再来却不知姑娘去哪儿了，只有桃花依然在春风里笑着盛开。
+body:
+去年今日此门中，
+人面桃花相映红。
+人面不知何处[chù]去，
+桃花依然笑春风。
+---
+title: 望岳之外·清明即事·秋夕
+dynasty: 唐
+author: 杜牧
+grade: 四年级
+tags: 四年级
+illustration: moon
+explanation: 银色的蜡烛发出冷清的光照在画屏上，拿着小扇子轻轻扑打飞舞的萤火虫。天阶上的夜色像水一样冰凉，坐着看天上的牵牛星和织女星。
+body:
+银烛秋光冷画屏，
+轻罗小扇[shàn]扑流萤。
+天阶夜色凉如水，
+卧看牵牛织女星。
+---
+title: 池上之外·悯农之外·画眉鸟
+dynasty: 宋
+author: 欧阳修
+grade: 三年级
+tags: 三年级
+illustration: spring
+explanation: 百鸟在树林里自由自在地啼叫，它们在千枝万叶之间来回飞翔。刚飞进林子里时声音清脆婉转，哪像关在金笼子里那样不自由啊！
+body:
+百啭[zhuàn]千声随意移，
+山花红紫树高低。
+始知锁向金笼听，
+不及林间自在啼。
+---
+title: 绝句（梅子留酸软齿牙）
+dynasty: 宋
+author: 杨万里
+grade: 四年级
+tags: 四年级
+illustration: lotus
+explanation: 梅子酸酸的味道还留在牙齿间，芭蕉在夏日里把绿荫送进纱窗。午睡醒来正是白天最长的时候，没有事情可做，静静地看着小孩捉柳花玩耍。
+body:
+梅子留酸软齿牙，
+芭蕉分绿与窗纱。
+日长睡起无情思，
+闲看儿童捉柳花。
+---
+title: 绝句（竹枝词·杨柳青青江水平）
+dynasty: 唐
+author: 刘禹锡
+grade: 四年级
+tags: 四年级
+illustration: boat
+explanation: 杨柳青青、江水像镜面一样平，听见江上船里传来你唱歌的声音。东边太阳高照、西边却下着小雨，就像你说“无晴（无情）”其实却“有晴（有情）”呀！
+body:
+杨柳青青江水平，
+闻郎江上踏歌声。
+东边日出西边雨，
+道是无晴却有晴。
