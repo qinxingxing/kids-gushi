@@ -29,6 +29,7 @@ jobs:
           mkdir -p android/app/src/main/assets/www
           cp index.html styles.css poems.json poems-fallback.js android/app/src/main/assets/www/
           cp -r js android/app/src/main/assets/www/
+          if [ -d assets ]; then cp -r assets android/app/src/main/assets/www/; fi
 
       - name: Build Debug APK
         working-directory: android

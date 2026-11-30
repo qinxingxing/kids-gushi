@@ -1,8 +1,13 @@
 /**
- * 离线语音朗读与逐字同步高亮引擎
- * - 优先使用浏览器本地 Web Speech API（zh-CN 女声/自然音色）
- * - 内置本地 MP3 音频替换接口（registerLocalAudio），可无缝切换为真人录音
- * - 双轨逐字时间轴同步：优先响应 onboundary 事件，若系统 TTS 不支持则自动启用加权时间轴调度
+ * 离线音频播放与逐字时间轴同步引擎
+ * 优先级：
+ *   1. 离线预生成 AI 拟真音频（poem.audioFile + poem.timestamps，rAF 高频同步）
+ *   2. 家长自定义录制音频（poem.customAudioDataUrl）
+ *   3. 安卓原生 TextToSpeech（window.AndroidTTS）
+ *   4. 浏览器 Web Speech API（window.speechSynthesis）
+ *   5. 纯视觉时间轴兜底（确保任何环境不报错、不卡死）
+ *
+ * 单字点读优先播放 assets/audio/chars/{字}_{拼音}.mp3，未命中则自动降级为本地 TTS。
  */
 (function (global) {
   "use strict";
@@ -17,7 +22,10 @@
     lineIdx: 0,
     runToken: 0,
     timers: [],
-    currentAudio: null
+    rafId: null,
+    currentAudio: null,
+    isTimestampAudio: false,
+    lineRanges: [] // [{ start: number, end: number }]
   };
 
   var callbacks = {
@@ -28,6 +36,32 @@
     onStateChange: function () {}
   };
 
+  var TONE_REVERSE = {
+    "ā": ["a", 1], "á": ["a", 2], "ǎ": ["a", 3], "à": ["a", 4],
+    "ō": ["o", 1], "ó": ["o", 2], "ǒ": ["o", 3], "ò": ["o", 4],
+    "ē": ["e", 1], "é": ["e", 2], "ě": ["e", 3], "è": ["e", 4],
+    "ī": ["i", 1], "í": ["i", 2], "ǐ": ["i", 3], "ì": ["i", 4],
+    "ū": ["u", 1], "ú": ["u", 2], "ǔ": ["u", 3], "ù": ["u", 4],
+    "ǖ": ["v", 1], "ǘ": ["v", 2], "ǚ": ["v", 3], "ǜ": ["v", 4],
+    "ü": ["v", 0]
+  };
+
+  function pinyinToAsciiTone(py) {
+    var tone = 5;
+    var out = "";
+    var s = String(py || "").trim().toLowerCase();
+    for (var i = 0; i < s.length; i++) {
+      var ch = s[i];
+      if (TONE_REVERSE[ch]) {
+        out += TONE_REVERSE[ch][0];
+        if (TONE_REVERSE[ch][1]) tone = TONE_REVERSE[ch][1];
+      } else {
+        out += ch;
+      }
+    }
+    return out ? out + tone : "unknown";
+  }
+
   function setCallbacks(cbs) {
     if (!cbs) return;
     Object.keys(cbs).forEach(function (k) {
@@ -37,8 +71,6 @@
 
   /**
    * 预留本地 MP3 音频替换接口
-   * @param {string} poemId
-   * @param {object} config { lineUrls?: string[], fullUrl?: string, timings?: number[][] }
    */
   function registerLocalAudio(poemId, config) {
     if (poemId && config) {
@@ -51,15 +83,23 @@
       clearTimeout(activeState.timers[i]);
     }
     activeState.timers = [];
+    if (activeState.rafId !== null) {
+      cancelAnimationFrame(activeState.rafId);
+      activeState.rafId = null;
+    }
   }
 
   function stop() {
     activeState.runToken += 1;
     activeState.playing = false;
     activeState.paused = false;
+    activeState.isTimestampAudio = false;
     clearTimers();
+
     if (activeState.currentAudio) {
       try {
+        activeState.currentAudio.onended = null;
+        activeState.currentAudio.onerror = null;
         activeState.currentAudio.pause();
         activeState.currentAudio.currentTime = 0;
       } catch (e) {}
@@ -93,12 +133,201 @@
     return true;
   }
 
-  function getRate() {
+  function getAudioPlaybackRate() {
+    return activeState.speed === "slow" ? 0.8 : 1.0;
+  }
+
+  function getTtsRate() {
     if (hasAndroidTTS()) {
-      // 安卓/鸿蒙系统 TTS 语速普遍偏快，慢速调至 0.38 才适合 3-6 岁幼儿跟读
       return activeState.speed === "slow" ? 0.38 : 0.85;
     }
     return activeState.speed === "slow" ? 0.58 : 0.90;
+  }
+
+  function computeLineRanges(poem) {
+    var ranges = [];
+    var ts = poem.timestamps || [];
+    for (var l = 0; l < poem.lines.length; l++) {
+      var minStart = Infinity;
+      var maxEnd = 0;
+      for (var i = 0; i < ts.length; i++) {
+        if (ts[i].lineIndex === l) {
+          if (ts[i].start < minStart) minStart = ts[i].start;
+          if (ts[i].end > maxEnd) maxEnd = ts[i].end;
+        }
+      }
+      if (minStart === Infinity) minStart = 0;
+      ranges.push({ start: minStart, end: maxEnd });
+    }
+    return ranges;
+  }
+
+  /**
+   * 使用预生成整首 MP3 + timestamps + requestAnimationFrame 精准高亮
+   */
+  function startTimestampAudio(poem, startLineIdx, token) {
+    var audio = new Audio(poem.audioFile);
+    audio.playbackRate = getAudioPlaybackRate();
+    activeState.currentAudio = audio;
+    activeState.isTimestampAudio = true;
+    activeState.lineRanges = computeLineRanges(poem);
+    activeState.lineIdx = startLineIdx;
+
+    var ts = poem.timestamps;
+    var lastHighlightKey = "";
+    var fallbackTriggered = false;
+
+    function fallbackToTts() {
+      if (fallbackTriggered || token !== activeState.runToken) return;
+      fallbackTriggered = true;
+      activeState.isTimestampAudio = false;
+      activeState.currentAudio = null;
+      clearTimers();
+      playLineWithTtsOrLocal(poem, activeState.lineIdx, token);
+    }
+
+    function startRafLoop() {
+      if (activeState.rafId !== null) {
+        cancelAnimationFrame(activeState.rafId);
+      }
+      function tick() {
+        if (token !== activeState.runToken || activeState.paused || !activeState.currentAudio) {
+          return;
+        }
+        var t = audio.currentTime;
+
+        // 一句一跟读模式：到达当前句最后一个字的 end 时间点自动精准暂停
+        if (activeState.mode === "follow") {
+          var range = activeState.lineRanges[activeState.lineIdx];
+          if (range && range.end > 0 && t >= range.end + 0.06) {
+            audio.pause();
+            activeState.paused = true;
+            callbacks.onHighlight(-1, -1);
+            callbacks.onStateChange({ playing: true, paused: true, lineIdx: activeState.lineIdx });
+            callbacks.onLinePause(activeState.lineIdx, activeState.lineIdx >= poem.lines.length - 1);
+            return;
+          }
+        }
+
+        // 查找当前时间命中的单字
+        var matched = null;
+        for (var i = 0; i < ts.length; i++) {
+          var item = ts[i];
+          if (t >= item.start && t <= item.end + 0.05) {
+            matched = item;
+            break;
+          }
+        }
+        if (matched) {
+          var key = matched.lineIndex + ":" + matched.charIndex;
+          if (key !== lastHighlightKey) {
+            lastHighlightKey = key;
+            activeState.lineIdx = matched.lineIndex;
+            callbacks.onHighlight(matched.lineIndex, matched.charIndex);
+          }
+        }
+
+        activeState.rafId = requestAnimationFrame(tick);
+      }
+      activeState.rafId = requestAnimationFrame(tick);
+    }
+
+    audio._startRafLoop = startRafLoop;
+
+    audio.onerror = fallbackToTts;
+    audio.onended = function () {
+      if (token !== activeState.runToken || fallbackTriggered) return;
+      clearTimers();
+      activeState.playing = false;
+      activeState.paused = false;
+      activeState.isTimestampAudio = false;
+      activeState.currentAudio = null;
+      callbacks.onHighlight(-1, -1);
+      callbacks.onStateChange({ playing: false, paused: false });
+      callbacks.onComplete(poem);
+    };
+
+    var startAt = 0;
+    if (startLineIdx > 0 && activeState.lineRanges[startLineIdx]) {
+      startAt = Math.max(0, activeState.lineRanges[startLineIdx].start - 0.05);
+    }
+
+    var beginPlay = function () {
+      if (token !== activeState.runToken || fallbackTriggered) return;
+      if (startAt > 0) {
+        try {
+          audio.currentTime = startAt;
+        } catch (e) {}
+      }
+      audio.playbackRate = getAudioPlaybackRate();
+      audio.play().then(function () {
+        if (token !== activeState.runToken) return;
+        callbacks.onStateChange({ playing: true, paused: false, lineIdx: activeState.lineIdx });
+        startRafLoop();
+      }).catch(fallbackToTts);
+    };
+
+    if (audio.readyState >= 1) {
+      beginPlay();
+    } else {
+      audio.onloadedmetadata = beginPlay;
+      audio.load();
+    }
+  }
+
+  /**
+   * 播放家长自定义录制的音频（无 timestamps 时按总时长均匀驱动高亮）
+   */
+  function startCustomRecordedAudio(poem, token) {
+    var audio = new Audio(poem.customAudioDataUrl);
+    audio.playbackRate = getAudioPlaybackRate();
+    activeState.currentAudio = audio;
+    activeState.isTimestampAudio = false;
+
+    var charTargets = [];
+    for (var l = 0; l < poem.lines.length; l++) {
+      for (var c = 0; c < poem.lines[l].length; c++) {
+        if (!poem.lines[l][c].isPunctuation) {
+          charTargets.push({ lineIndex: l, charIndex: c });
+        }
+      }
+    }
+
+    function fallbackToTts() {
+      if (token !== activeState.runToken) return;
+      activeState.currentAudio = null;
+      clearTimers();
+      playLineWithTtsOrLocal(poem, 0, token);
+    }
+
+    audio.onerror = fallbackToTts;
+    audio.onended = function () {
+      if (token !== activeState.runToken) return;
+      clearTimers();
+      activeState.playing = false;
+      activeState.paused = false;
+      activeState.currentAudio = null;
+      callbacks.onHighlight(-1, -1);
+      callbacks.onStateChange({ playing: false, paused: false });
+      callbacks.onComplete(poem);
+    };
+
+    function tick() {
+      if (token !== activeState.runToken || activeState.paused || !activeState.currentAudio) return;
+      if (audio.duration && isFinite(audio.duration) && charTargets.length > 0) {
+        var ratio = Math.min(0.999, Math.max(0, audio.currentTime / audio.duration));
+        var idx = Math.floor(ratio * charTargets.length);
+        var target = charTargets[idx];
+        callbacks.onHighlight(target.lineIndex, target.charIndex);
+      }
+      activeState.rafId = requestAnimationFrame(tick);
+    }
+
+    audio.play().then(function () {
+      if (token !== activeState.runToken) return;
+      callbacks.onStateChange({ playing: true, paused: false, lineIdx: 0 });
+      activeState.rafId = requestAnimationFrame(tick);
+    }).catch(fallbackToTts);
   }
 
   function pickChineseVoice() {
@@ -109,7 +338,6 @@
     });
     if (zhVoices.length === 0) return null;
 
-    // 优先选择常见的中文女声/自然音色
     var preferredNames = ["xiaoxiao", "tingting", "ting-ting", "huihui", "yaoyao", "meijia", "mei-jia", "sin-ji", "普通话", "chinese"];
     for (var i = 0; i < preferredNames.length; i++) {
       var kw = preferredNames[i];
@@ -122,9 +350,6 @@
     return zhVoices[0];
   }
 
-  /**
-   * 计算一行诗句的逐字时间轴（毫秒）
-   */
   function buildLineTimeline(tokens, rate) {
     var baseCharMs = Math.round(330 / rate);
     var commaPauseMs = Math.round(200 / rate);
@@ -132,7 +357,7 @@
 
     var events = [];
     var text = "";
-    var charToTokenMap = {}; // textIndex -> tokenIndex
+    var charToTokenMap = {};
     var elapsed = 0;
 
     for (var i = 0; i < tokens.length; i++) {
@@ -162,7 +387,7 @@
 
   function speakLineWithAndroidTTS(poem, lineIdx, token) {
     var tokens = poem.lines[lineIdx];
-    var timeline = buildLineTimeline(tokens, getRate());
+    var timeline = buildLineTimeline(tokens, getTtsRate());
     callbacks.onLineStart(lineIdx);
 
     var uttId = "line_" + token + "_" + lineIdx;
@@ -215,7 +440,7 @@
     }, Math.max(timeline.totalMs + 2800, 3500));
     activeState.timers.push(endGuard);
 
-    global.AndroidTTS.speak(timeline.text, getRate(), uttId);
+    global.AndroidTTS.speak(timeline.text, getTtsRate(), uttId);
   }
 
   function speakLineWithWebSpeech(poem, lineIdx, token) {
@@ -224,11 +449,10 @@
       return;
     }
     var tokens = poem.lines[lineIdx];
-    var timeline = buildLineTimeline(tokens, getRate());
+    var timeline = buildLineTimeline(tokens, getTtsRate());
     callbacks.onLineStart(lineIdx);
 
     if (!global.speechSynthesis || typeof global.SpeechSynthesisUtterance === "undefined") {
-      // 无 Web Speech API 时的纯时间轴降级演示（保证界面不报错且高亮仍可走完）
       runFallbackTimeline(lineIdx, timeline, token, function () {
         handleLineFinished(poem, lineIdx, token);
       });
@@ -241,7 +465,7 @@
 
     var utter = new global.SpeechSynthesisUtterance(timeline.text);
     utter.lang = "zh-CN";
-    utter.rate = getRate();
+    utter.rate = getTtsRate();
     utter.pitch = 1.05;
     var voice = pickChineseVoice();
     if (voice) utter.voice = voice;
@@ -290,13 +514,11 @@
       if (token !== activeState.runToken || ended) return;
       ended = true;
       clearTimers();
-      // 若语音引擎报错，降级走完本句时间轴，不卡死流程
       runFallbackTimeline(lineIdx, timeline, token, function () {
         handleLineFinished(poem, lineIdx, token);
       });
     };
 
-    // 部分浏览器 onstart 触发较慢，80ms 后兜底启动时间轴
     var safetyTimer = setTimeout(function () {
       if (!timelineStarted && !boundarySupported && !ended && token === activeState.runToken) {
         startScheduledTimeline();
@@ -304,15 +526,13 @@
     }, 80);
     activeState.timers.push(safetyTimer);
 
-    // 防止某些设备 speechSynthesis 卡死不触发 onend 的超时保护
-    var maxWait = Math.max(timeline.totalMs + 2800, 3500);
     var endGuard = setTimeout(function () {
       if (!ended && token === activeState.runToken) {
         ended = true;
         clearTimers();
         handleLineFinished(poem, lineIdx, token);
       }
-    }, maxWait);
+    }, Math.max(timeline.totalMs + 2800, 3500));
     activeState.timers.push(endGuard);
 
     global.speechSynthesis.speak(utter);
@@ -333,15 +553,14 @@
     activeState.timers.push(doneTimer);
   }
 
-  function speakLineWithLocalAudio(poem, lineIdx, audioCfg, token) {
+  function speakLineWithRegisteredAudio(poem, lineIdx, audioCfg, token) {
     var url = audioCfg.lineUrls[lineIdx];
     var tokens = poem.lines[lineIdx];
-    var timeline = buildLineTimeline(tokens, getRate());
     callbacks.onLineStart(lineIdx);
 
     var audio = new Audio(url);
     activeState.currentAudio = audio;
-    audio.playbackRate = activeState.speed === "slow" ? 0.78 : 1.0;
+    audio.playbackRate = getAudioPlaybackRate();
 
     var customTimings = audioCfg.timings && audioCfg.timings[lineIdx];
 
@@ -395,12 +614,11 @@
       return;
     }
 
-    // 整首连读模式
     if (lineIdx + 1 < poem.lines.length) {
       var pauseBetweenLines = activeState.speed === "slow" ? 550 : 380;
       var t = setTimeout(function () {
         if (token !== activeState.runToken) return;
-        playLine(poem, lineIdx + 1, token);
+        playLineWithTtsOrLocal(poem, lineIdx + 1, token);
       }, pauseBetweenLines);
       activeState.timers.push(t);
     } else {
@@ -411,14 +629,14 @@
     }
   }
 
-  function playLine(poem, lineIdx, token) {
+  function playLineWithTtsOrLocal(poem, lineIdx, token) {
     activeState.lineIdx = lineIdx;
     activeState.paused = false;
     callbacks.onStateChange({ playing: true, paused: false, lineIdx: lineIdx });
 
     var audioCfg = localAudioRegistry[poem.id];
     if (audioCfg && audioCfg.lineUrls && audioCfg.lineUrls[lineIdx]) {
-      speakLineWithLocalAudio(poem, lineIdx, audioCfg, token);
+      speakLineWithRegisteredAudio(poem, lineIdx, audioCfg, token);
     } else {
       speakLineWithWebSpeech(poem, lineIdx, token);
     }
@@ -436,17 +654,46 @@
     activeState.paused = false;
 
     var token = activeState.runToken;
-    playLine(poem, activeState.lineIdx, token);
+
+    // 1. 优先使用预生成的整首离线 AI MP3 + 逐字时间戳
+    if (poem.audioFile && Array.isArray(poem.timestamps) && poem.timestamps.length > 0) {
+      startTimestampAudio(poem, activeState.lineIdx, token);
+      return;
+    }
+
+    // 2. 家长录制的本地声音
+    if (poem.customAudioDataUrl) {
+      startCustomRecordedAudio(poem, token);
+      return;
+    }
+
+    // 3. 降级为系统本地 TTS（AndroidTTS / Web Speech API）
+    playLineWithTtsOrLocal(poem, activeState.lineIdx, token);
   }
 
   function replayCurrentLine() {
     if (!activeState.poem) return;
+    if (activeState.isTimestampAudio && activeState.currentAudio) {
+      var range = activeState.lineRanges[activeState.lineIdx];
+      var startAt = range ? Math.max(0, range.start - 0.05) : 0;
+      activeState.paused = false;
+      activeState.currentAudio.currentTime = startAt;
+      activeState.currentAudio.playbackRate = getAudioPlaybackRate();
+      activeState.currentAudio.play().then(function () {
+        callbacks.onStateChange({ playing: true, paused: false, lineIdx: activeState.lineIdx });
+        if (activeState.currentAudio._startRafLoop) {
+          activeState.currentAudio._startRafLoop();
+        }
+      }).catch(function () {});
+      return;
+    }
+
     var poem = activeState.poem;
     var idx = activeState.lineIdx;
     stop();
     activeState.poem = poem;
     activeState.playing = true;
-    playLine(poem, idx, activeState.runToken);
+    playLineWithTtsOrLocal(poem, idx, activeState.runToken);
   }
 
   function nextLine() {
@@ -458,14 +705,36 @@
       callbacks.onComplete(poem);
       return;
     }
+
+    if (activeState.isTimestampAudio && activeState.currentAudio) {
+      activeState.lineIdx = nextIdx;
+      var range = activeState.lineRanges[nextIdx];
+      var startAt = range ? Math.max(0, range.start - 0.05) : activeState.currentAudio.currentTime;
+      activeState.paused = false;
+      activeState.currentAudio.currentTime = startAt;
+      activeState.currentAudio.playbackRate = getAudioPlaybackRate();
+      activeState.currentAudio.play().then(function () {
+        callbacks.onStateChange({ playing: true, paused: false, lineIdx: nextIdx });
+        if (activeState.currentAudio._startRafLoop) {
+          activeState.currentAudio._startRafLoop();
+        }
+      }).catch(function () {});
+      return;
+    }
+
     stop();
     activeState.poem = poem;
     activeState.playing = true;
-    playLine(poem, nextIdx, activeState.runToken);
+    playLineWithTtsOrLocal(poem, nextIdx, activeState.runToken);
   }
 
   function setSpeed(speed) {
     activeState.speed = speed === "normal" ? "normal" : "slow";
+    if (activeState.currentAudio) {
+      try {
+        activeState.currentAudio.playbackRate = getAudioPlaybackRate();
+      } catch (e) {}
+    }
   }
 
   function setMode(mode) {
@@ -473,11 +742,33 @@
   }
 
   /**
-   * 点字发音 / 认字卡朗读 / 语音鼓励
+   * 单字点读：优先播放 assets/audio/chars/{字}_{拼音}.mp3，未命中则降级调用本地 TTS
+   */
+  function speakChar(ch, pinyin) {
+    if (!ch) return;
+    if (!pinyin) {
+      speakText(ch);
+      return;
+    }
+    var asciiPy = pinyinToAsciiTone(pinyin);
+    var url = "assets/audio/chars/" + encodeURIComponent(ch + "_" + asciiPy) + ".mp3";
+    var audio = new Audio(url);
+    var fellBack = false;
+    function fallback() {
+      if (fellBack) return;
+      fellBack = true;
+      speakText(ch);
+    }
+    audio.onerror = fallback;
+    audio.play().catch(fallback);
+  }
+
+  /**
+   * 文本朗读（词组、语音鼓励、单字降级）
    */
   function speakText(text, rateOverride) {
     if (!text) return;
-    var rate = typeof rateOverride === "number" ? rateOverride : getRate();
+    var rate = typeof rateOverride === "number" ? rateOverride : getTtsRate();
     if (hasAndroidTTS()) {
       try {
         global.AndroidTTS.speak(text, rate, "single_" + Date.now());
@@ -499,7 +790,6 @@
     global.speechSynthesis.speak(utter);
   }
 
-  // 预热语音列表
   if (global.speechSynthesis && typeof global.speechSynthesis.onvoiceschanged !== "undefined") {
     global.speechSynthesis.onvoiceschanged = function () {
       pickChineseVoice();
@@ -515,6 +805,7 @@
     nextLine: nextLine,
     setSpeed: setSpeed,
     setMode: setMode,
+    speakChar: speakChar,
     speakText: speakText,
     getState: function () {
       return {

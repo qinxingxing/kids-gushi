@@ -27,8 +27,10 @@
     speed: "slow", // "slow" | "normal"
     gateAnswer: 0,
     draftLines: [],
+    draftAudioDataUrl: "",
     editingPoemId: null,
-    polyTarget: null // { lineIdx, tokenIdx }
+    polyTarget: null, // { lineIdx, tokenIdx }
+    activeCardPinyin: ""
   };
 
   function $(id) {
@@ -284,10 +286,10 @@
         openCharCard(token.char, token.pinyin);
         return;
       }
-      // 点字发音 + 短暂高亮
+      // 点字发音 + 短暂高亮（优先播放单字预生成 MP3，未命中自动降级本地 TTS）
       global.TTSEngine.stop();
       highlightCell(lineIdx, tokenIdx);
-      global.TTSEngine.speakText(token.char);
+      global.TTSEngine.speakChar(token.char, token.pinyin);
       setTimeout(function () {
         if (!global.TTSEngine.getState().playing) {
           highlightCell(-1, -1);
@@ -323,7 +325,7 @@
     $("playBtnIcon").textContent = tts.playing ? "⏹" : "▶";
     $("playBtnLabel").textContent = tts.playing ? "停止朗读" : "开始朗读";
     $("modeBtnLabel").textContent = state.mode === "continuous" ? "模式：整首连读" : "模式：一句一跟读";
-    $("speedBtnLabel").textContent = state.speed === "slow" ? "语速：慢速" : "语速：正常";
+    $("speedBtnLabel").textContent = state.speed === "slow" ? "语速：慢速 (0.8x)" : "语速：正常 (1.0x)";
     $("togglePinyinLabel").textContent = state.showPinyin ? "隐藏拼音" : "显示拼音";
     $("togglePinyinBtn").classList.toggle("active", state.showPinyin);
     $("toggleLearnModeLabel").textContent = state.learnMode ? "认字模式：开" : "认字模式：关";
@@ -333,6 +335,7 @@
   /* ==================== 田字格认字卡 ==================== */
   function openCharCard(ch, pinyin) {
     global.TTSEngine.stop();
+    state.activeCardPinyin = pinyin || "";
     $("cardHanzi").textContent = ch;
     $("cardPinyin").textContent = pinyin || "（暂无注音）";
 
@@ -359,7 +362,7 @@
     }
 
     $("charCardModal").classList.remove("hidden");
-    global.TTSEngine.speakText(ch);
+    global.TTSEngine.speakChar(ch, pinyin);
   }
 
   /* ==================== 家长入口保护 ==================== */
@@ -416,9 +419,17 @@
     renderCustomPoemList();
   }
 
+  function updateVoiceUI() {
+    var hasAudio = !!state.draftAudioDataUrl;
+    $("previewVoiceBtn").classList.toggle("hidden", !hasAudio);
+    $("clearVoiceBtn").classList.toggle("hidden", !hasAudio);
+    $("recordStatusText").textContent = hasAudio ? "已录制家长配音（播放时优先使用）" : "";
+  }
+
   function resetParentForm() {
     state.editingPoemId = null;
     state.draftLines = [];
+    state.draftAudioDataUrl = "";
     $("inputPoemTitle").value = "";
     $("inputPoemDynasty").value = "";
     $("inputPoemAuthor").value = "";
@@ -426,6 +437,7 @@
     $("inputPoemExp").value = "";
     $("pinyinPreviewBox").classList.add("hidden");
     $("cancelEditPoemBtn").classList.add("hidden");
+    updateVoiceUI();
   }
 
   function generateDraftFromBody() {
@@ -543,6 +555,7 @@
       tags: ["我的添加"],
       illustration: "custom",
       explanation: $("inputPoemExp").value.trim(),
+      customAudioDataUrl: state.draftAudioDataUrl || "",
       isCustom: true,
       lines: cleanLines
     };
@@ -617,7 +630,9 @@
       return line.map(function (t) { return t.char; }).join("");
     }).join("\n");
     state.draftLines = JSON.parse(JSON.stringify(p.lines));
+    state.draftAudioDataUrl = p.customAudioDataUrl || "";
     renderDraftPreview();
+    updateVoiceUI();
     $("cancelEditPoemBtn").classList.remove("hidden");
   }
 
@@ -698,7 +713,7 @@
       $("charCardModal").classList.add("hidden");
     });
     $("cardSpeakCharBtn").addEventListener("click", function () {
-      global.TTSEngine.speakText($("cardHanzi").textContent);
+      global.TTSEngine.speakChar($("cardHanzi").textContent, state.activeCardPinyin);
     });
 
     // 星星奖励弹窗
@@ -775,10 +790,77 @@
     });
   }
 
+  function setupVoiceRecorder() {
+    var recBtn = $("recordVoiceBtn");
+    var previewBtn = $("previewVoiceBtn");
+    var clearBtn = $("clearVoiceBtn");
+    var statusEl = $("recordStatusText");
+    var mediaRecorder = null;
+    var chunks = [];
+    var previewAudio = null;
+
+    recBtn.addEventListener("click", function () {
+      if (mediaRecorder && mediaRecorder.state === "recording") {
+        mediaRecorder.stop();
+        recBtn.textContent = "🎙 录制我的声音";
+        statusEl.textContent = "正在保存录音...";
+        return;
+      }
+
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") {
+        alert("当前设备/浏览器不支持麦克风录音，保存后将自动使用系统语音朗读。");
+        return;
+      }
+
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+        chunks = [];
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = function (e) {
+          if (e.data && e.data.size > 0) chunks.push(e.data);
+        };
+        mediaRecorder.onstop = function () {
+          stream.getTracks().forEach(function (t) { t.stop(); });
+          var blob = new Blob(chunks, { type: mediaRecorder.mimeType || "audio/webm" });
+          var reader = new FileReader();
+          reader.onloadend = function () {
+            state.draftAudioDataUrl = reader.result || "";
+            updateVoiceUI();
+          };
+          reader.readAsDataURL(blob);
+        };
+        mediaRecorder.start();
+        recBtn.textContent = "⏹ 停止录音";
+        statusEl.textContent = "正在录音中，请朗读整首古诗...";
+      }).catch(function () {
+        alert("无法访问麦克风，请检查系统录音权限（未录音将自动使用系统语音朗读）。");
+      });
+    });
+
+    previewBtn.addEventListener("click", function () {
+      if (!state.draftAudioDataUrl) return;
+      if (previewAudio) {
+        previewAudio.pause();
+        previewAudio = null;
+      }
+      previewAudio = new Audio(state.draftAudioDataUrl);
+      previewAudio.play().catch(function () {});
+    });
+
+    clearBtn.addEventListener("click", function () {
+      if (previewAudio) {
+        previewAudio.pause();
+        previewAudio = null;
+      }
+      state.draftAudioDataUrl = "";
+      updateVoiceUI();
+    });
+  }
+
   function init() {
     loadLocalData();
     updateStarsBadge();
     setupParentGate();
+    setupVoiceRecorder();
     initToneHelper();
     bindEvents();
 
