@@ -350,6 +350,19 @@ button:focus-visible {
   color: var(--text-main);
 }
 
+.header-char {
+  display: inline-block;
+  padding: 2px 3px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.header-char.highlighted {
+  background: var(--accent-orange-soft);
+  color: #C84B00;
+  transform: scale(1.14);
+}
+
 .poem-stage-author {
   margin: 0;
   font-size: 1.05rem;

@@ -115,7 +115,7 @@
         global.speechSynthesis.cancel();
       } catch (e) {}
     }
-    callbacks.onHighlight(-1, -1);
+    callbacks.onHighlight(-99, -1);
     callbacks.onStateChange({ playing: false, paused: false });
   }
 
@@ -183,7 +183,7 @@
       activeState.isTimestampAudio = false;
       activeState.currentAudio = null;
       clearTimers();
-      playLineWithTtsOrLocal(poem, activeState.lineIdx, token);
+      playLineWithTtsOrLocal(poem, Math.max(0, activeState.lineIdx), token);
     }
 
     function startRafLoop() {
@@ -196,13 +196,13 @@
         }
         var t = audio.currentTime;
 
-        // 一句一跟读模式：到达当前句最后一个字的 end 时间点自动精准暂停
-        if (activeState.mode === "follow") {
+        // 一句一跟读模式：到达当前正文句最后一个字的 end 时间点自动精准暂停
+        if (activeState.mode === "follow" && activeState.lineIdx >= 0) {
           var range = activeState.lineRanges[activeState.lineIdx];
           if (range && range.end > 0 && t >= range.end + 0.06) {
             audio.pause();
             activeState.paused = true;
-            callbacks.onHighlight(-1, -1);
+            callbacks.onHighlight(-99, -1);
             callbacks.onStateChange({ playing: true, paused: true, lineIdx: activeState.lineIdx });
             callbacks.onLinePause(activeState.lineIdx, activeState.lineIdx >= poem.lines.length - 1);
             return;
@@ -242,7 +242,7 @@
       activeState.paused = false;
       activeState.isTimestampAudio = false;
       activeState.currentAudio = null;
-      callbacks.onHighlight(-1, -1);
+      callbacks.onHighlight(-99, -1);
       callbacks.onStateChange({ playing: false, paused: false });
       callbacks.onComplete(poem);
     };
@@ -307,7 +307,7 @@
       activeState.playing = false;
       activeState.paused = false;
       activeState.currentAudio = null;
-      callbacks.onHighlight(-1, -1);
+      callbacks.onHighlight(-99, -1);
       callbacks.onStateChange({ playing: false, paused: false });
       callbacks.onComplete(poem);
     };
@@ -605,7 +605,7 @@
 
   function handleLineFinished(poem, lineIdx, token) {
     if (token !== activeState.runToken) return;
-    callbacks.onHighlight(-1, -1);
+    callbacks.onHighlight(-99, -1);
 
     if (activeState.mode === "follow") {
       activeState.paused = true;

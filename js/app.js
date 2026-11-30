@@ -180,13 +180,26 @@
       .replace(/"/g, "&quot;");
   }
 
+  function renderHeaderChars(el, text, lineIdx) {
+    el.innerHTML = "";
+    for (var i = 0; i < text.length; i++) {
+      var sp = document.createElement("span");
+      sp.className = "header-char";
+      sp.dataset.lineIdx = String(lineIdx);
+      sp.dataset.tokenIdx = String(i);
+      sp.textContent = text[i];
+      el.appendChild(sp);
+    }
+  }
+
   function openPoem(poem) {
     global.TTSEngine.stop();
     state.currentPoem = poem;
     $("homeView").classList.add("hidden");
     $("readerView").classList.remove("hidden");
-    $("readerTitle").textContent = poem.title;
-    $("readerMeta").textContent = (poem.dynasty ? "[" + poem.dynasty + "] " : "") + (poem.author || "佚名");
+    renderHeaderChars($("readerTitle"), poem.title || "", -2);
+    var metaText = (poem.dynasty ? "[" + poem.dynasty + "] " : "") + (poem.author || "佚名");
+    renderHeaderChars($("readerMeta"), metaText, -1);
 
     var expEl = $("poemExplanation");
     if (poem.explanation) {
@@ -292,14 +305,14 @@
       global.TTSEngine.speakChar(token.char, token.pinyin);
       setTimeout(function () {
         if (!global.TTSEngine.getState().playing) {
-          highlightCell(-1, -1);
+          highlightCell(-99, -1);
         }
       }, 750);
     });
   }
 
   function highlightCell(lineIdx, tokenIdx) {
-    var prev = document.querySelectorAll(".char-cell.highlighted");
+    var prev = document.querySelectorAll(".char-cell.highlighted, .header-char.highlighted");
     for (var i = 0; i < prev.length; i++) {
       prev[i].classList.remove("highlighted");
     }
@@ -308,7 +321,17 @@
       prevLines[j].classList.remove("active-line");
     }
 
-    if (lineIdx < 0) return;
+    if (lineIdx < -2) return;
+    if (lineIdx === -2 || lineIdx === -1) {
+      if (tokenIdx >= 0) {
+        var hTarget = document.querySelector(
+          '.header-char[data-line-idx="' + lineIdx + '"][data-token-idx="' + tokenIdx + '"]'
+        );
+        if (hTarget) hTarget.classList.add("highlighted");
+      }
+      return;
+    }
+
     var lineEl = document.querySelector('.poem-line[data-line-idx="' + lineIdx + '"]');
     if (lineEl) lineEl.classList.add("active-line");
 

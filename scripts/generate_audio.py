@@ -85,6 +85,7 @@ def compute_poem_hash(poem: dict) -> str:
         "".join(tk["char"] for tk in line) for line in poem.get("lines", [])
     )
     payload = "|".join([
+        "v2-title-sync",
         VOICE,
         RATE,
         poem.get("title", ""),
@@ -95,49 +96,57 @@ def compute_poem_hash(poem: dict) -> str:
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
 
 
-def build_spoken_text_and_targets(poem: dict) -> tuple[str, str, list[dict]]:
+def build_spoken_text_and_targets(poem: dict) -> tuple[str, list[dict]]:
     """
-    构造「诗名 -> 朝代作者 -> 正文逐句」的朗读文本，并提取正文汉字目标序列。
-    返回: (spoken_text, header_cjk, body_targets)
+    构造「诗名 -> 朝代作者 -> 正文逐句」的朗读文本，并提取全部汉字目标序列：
+      - 题目：lineIndex = -2
+      - 朝代与作者：lineIndex = -1
+      - 正文：lineIndex = 0, 1, 2...
     """
     title = poem.get("title", "").strip()
     dynasty = poem.get("dynasty", "").strip()
-    author = poem.get("author", "").strip()
+    author = (poem.get("author", "") or "佚名").strip()
 
     header_parts = [f"{title}。"]
-    if dynasty and author:
+    if dynasty:
         header_parts.append(f"{dynasty}，{author}。")
-    elif author:
+    else:
         header_parts.append(f"{author}。")
     header_text = "\n".join(header_parts)
-    header_cjk = extract_cjk(header_text)
+
+    all_targets: list[dict] = []
+    for i, ch in enumerate(title):
+        if CJK_RE.match(ch):
+            all_targets.append({"lineIndex": -2, "charIndex": i, "char": ch})
+
+    meta_display = (f"[{dynasty}] " if dynasty else "") + author
+    for i, ch in enumerate(meta_display):
+        if CJK_RE.match(ch):
+            all_targets.append({"lineIndex": -1, "charIndex": i, "char": ch})
 
     body_lines_text = []
-    body_targets = []
     for line_idx, line in enumerate(poem.get("lines", [])):
         line_str = "".join(tk["char"] for tk in line)
         body_lines_text.append(line_str)
         for char_idx, tk in enumerate(line):
             if tk.get("isPunctuation"):
                 continue
-            body_targets.append({
+            all_targets.append({
                 "lineIndex": line_idx,
                 "charIndex": char_idx,
                 "char": tk["char"],
             })
 
     spoken_text = header_text + "\n" + "\n".join(body_lines_text)
-    return spoken_text, header_cjk, body_targets
+    return spoken_text, all_targets
 
 
 def align_boundaries_to_targets(
-    boundaries: list[dict], header_cjk: str, body_targets: list[dict]
+    boundaries: list[dict], all_targets: list[dict]
 ) -> list[dict]:
     """
-    将 edge-tts 的 WordBoundary 事件对齐并均匀拆分为严格一一对应的单字时间戳。
-    解决中文按词返回（如“明月”）及标点跳过问题。
+    将 edge-tts 的 WordBoundary 事件从第一个字（题目）开始对齐并均匀拆分为单字时间戳。
     """
-    # 1. 把所有 WordBoundary 拆成单字时间片（先不区分标题和正文）
     char_slices: list[dict] = []
     for ev in boundaries:
         cjk = extract_cjk(ev.get("text", ""))
@@ -154,38 +163,22 @@ def align_boundaries_to_targets(
                 "end": round(start + (idx + 1) * step, 3),
             })
 
-    # 2. 跳过开头对应的标题/朝代/作者汉字
-    cursor = 0
-    for h_ch in header_cjk:
-        # 在小窗口内向前匹配，防止标点或数字微差导致错位
-        found = False
-        for look in range(cursor, min(cursor + 4, len(char_slices))):
-            if char_slices[look]["char"] == h_ch:
-                cursor = look + 1
-                found = True
-                break
-        if not found and cursor < len(char_slices):
-            cursor += 1
-
-    # 3. 逐字对齐正文汉字
-    body_slices = char_slices[cursor:]
     timestamps: list[dict] = []
     b_idx = 0
-    last_end = body_slices[0]["start"] if body_slices else 0.0
+    last_end = char_slices[0]["start"] if char_slices else 0.0
 
-    for target in body_targets:
+    for target in all_targets:
         matched = None
-        for look in range(b_idx, min(b_idx + 3, len(body_slices))):
-            if body_slices[look]["char"] == target["char"]:
-                matched = body_slices[look]
+        for look in range(b_idx, min(b_idx + 3, len(char_slices))):
+            if char_slices[look]["char"] == target["char"]:
+                matched = char_slices[look]
                 b_idx = look + 1
                 break
         if matched is None:
-            if b_idx < len(body_slices):
-                matched = body_slices[b_idx]
+            if b_idx < len(char_slices):
+                matched = char_slices[b_idx]
                 b_idx += 1
             else:
-                # 极端兜底：保证数组长度与正文汉字严格一致
                 matched = {"start": round(last_end, 3), "end": round(last_end + 0.35, 3)}
 
         start_s = max(last_end, matched["start"])
@@ -245,14 +238,14 @@ async def run_generation(skip_chars: bool, force: bool) -> None:
         rel_audio = f"assets/audio/poems/{poem_id}.mp3"
         out_mp3 = ROOT_DIR / rel_audio
         poem_hash = compute_poem_hash(poem)
-        spoken_text, header_cjk, body_targets = build_spoken_text_and_targets(poem)
+        spoken_text, all_targets = build_spoken_text_and_targets(poem)
 
         is_cached = (
             not force
             and out_mp3.exists()
             and poem.get("audioHash") == poem_hash
             and poem.get("audioFile") == rel_audio
-            and len(poem.get("timestamps", [])) == len(body_targets)
+            and len(poem.get("timestamps", [])) == len(all_targets)
         )
         if is_cached:
             print(f"[{idx}/{len(poems)}] 跳过已缓存: 《{poem['title']}》")
@@ -261,7 +254,7 @@ async def run_generation(skip_chars: bool, force: bool) -> None:
 
         print(f"[{idx}/{len(poems)}] 正在合成整首音频: 《{poem['title']}》...")
         boundaries = await synthesize_with_boundaries(spoken_text, out_mp3)
-        timestamps = align_boundaries_to_targets(boundaries, header_cjk, body_targets)
+        timestamps = align_boundaries_to_targets(boundaries, all_targets)
 
         poem["audioFile"] = rel_audio
         poem["audioHash"] = poem_hash
