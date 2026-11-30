@@ -79,8 +79,26 @@
     callbacks.onStateChange({ playing: false, paused: false });
   }
 
+  function hasAndroidTTS() {
+    if (!global.AndroidTTS || typeof global.AndroidTTS.speak !== "function") {
+      return false;
+    }
+    if (typeof global.AndroidTTS.isReady === "function") {
+      try {
+        return !!global.AndroidTTS.isReady();
+      } catch (e) {
+        return false;
+      }
+    }
+    return true;
+  }
+
   function getRate() {
-    return activeState.speed === "slow" ? 0.62 : 0.90;
+    if (hasAndroidTTS()) {
+      // 安卓/鸿蒙系统 TTS 语速普遍偏快，慢速调至 0.38 才适合 3-6 岁幼儿跟读
+      return activeState.speed === "slow" ? 0.38 : 0.85;
+    }
+    return activeState.speed === "slow" ? 0.58 : 0.90;
   }
 
   function pickChineseVoice() {
@@ -201,7 +219,7 @@
   }
 
   function speakLineWithWebSpeech(poem, lineIdx, token) {
-    if (global.AndroidTTS && typeof global.AndroidTTS.speak === "function") {
+    if (hasAndroidTTS()) {
       speakLineWithAndroidTTS(poem, lineIdx, token);
       return;
     }
@@ -460,11 +478,11 @@
   function speakText(text, rateOverride) {
     if (!text) return;
     var rate = typeof rateOverride === "number" ? rateOverride : getRate();
-    if (global.AndroidTTS && typeof global.AndroidTTS.speak === "function") {
+    if (hasAndroidTTS()) {
       try {
         global.AndroidTTS.speak(text, rate, "single_" + Date.now());
+        return;
       } catch (e) {}
-      return;
     }
     if (!global.speechSynthesis || typeof global.SpeechSynthesisUtterance === "undefined") {
       return;
