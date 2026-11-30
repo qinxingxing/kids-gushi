@@ -790,6 +790,21 @@
     global.speechSynthesis.speak(utter);
   }
 
+  /**
+   * 播放完成鼓励语音：优先使用预生成的 assets/audio/common/praise.mp3，未命中自动降级本地 TTS
+   */
+  function playPraise() {
+    var audio = new Audio("assets/audio/common/praise.mp3");
+    var fellBack = false;
+    function fallback() {
+      if (fellBack) return;
+      fellBack = true;
+      speakText("太棒了！你读完了一首古诗，获得一颗小星星！", 0.95);
+    }
+    audio.onerror = fallback;
+    audio.play().catch(fallback);
+  }
+
   if (global.speechSynthesis && typeof global.speechSynthesis.onvoiceschanged !== "undefined") {
     global.speechSynthesis.onvoiceschanged = function () {
       pickChineseVoice();
@@ -807,6 +822,7 @@
     setMode: setMode,
     speakChar: speakChar,
     speakText: speakText,
+    playPraise: playPraise,
     getState: function () {
       return {
         playing: activeState.playing,

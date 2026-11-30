@@ -807,7 +807,7 @@
         updateStarsBadge();
         $("starModalMsg").textContent = "你完整读完了《" + poem.title + "》，获得 1 颗小星星！";
         $("starModal").classList.remove("hidden");
-        global.TTSEngine.speakText("太棒了！你读完了一首古诗，获得一颗小星星！", 0.95);
+        global.TTSEngine.playPraise();
       },
       onStateChange: updatePlayControls
     });

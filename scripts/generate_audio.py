@@ -45,6 +45,8 @@ POEMS_JSON = ROOT_DIR / "poems.json"
 FALLBACK_JS = ROOT_DIR / "poems-fallback.js"
 POEMS_AUDIO_DIR = ROOT_DIR / "assets" / "audio" / "poems"
 CHARS_AUDIO_DIR = ROOT_DIR / "assets" / "audio" / "chars"
+PRAISE_MP3 = ROOT_DIR / "assets" / "audio" / "common" / "praise.mp3"
+PRAISE_TEXT = "太棒了！你读完了一首古诗，获得一颗小星星！"
 
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 
@@ -287,6 +289,10 @@ async def run_generation(skip_chars: bool, force: bool) -> None:
             print(f"  [{i}/{len(todo)}] 合成单字: {ch} ({py}) -> {out_path.name}")
             # 传入单字句号，保证单字发音饱满不吞音
             await synthesize_with_boundaries(f"{ch}。", out_path)
+
+    if force or not PRAISE_MP3.exists():
+        print("正在合成完成鼓励语音: praise.mp3 ...")
+        await synthesize_with_boundaries(PRAISE_TEXT, PRAISE_MP3)
 
     sync_fallback_js(data)
     print(f"已写回 {POEMS_JSON.name} 并同步更新 {FALLBACK_JS.name}。")
