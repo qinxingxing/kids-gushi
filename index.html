@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>小童诗屋 · 离线古诗背诵与认字</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部栏 -->
+    <header class="top-bar">
+      <div class="brand-box">
+        <div class="brand-logo" aria-hidden="true">📖</div>
+        <div>
+          <h1 class="brand-title">小童诗屋</h1>
+          <p class="brand-sub">3–6岁古诗朗读与认字乐园 · 纯净离线版</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <div class="star-pill" id="totalStarsBadge" title="已完成古诗获得的星星">
+          <span>⭐</span>
+          <span id="totalStarsCount">0</span>
+        </div>
+        <button type="button" class="parent-entry-btn" id="parentEntryBtn" title="长按2秒或点击答题进入家长管理">
+          <span>🔒</span>
+          <span>家长管理</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 选诗首页 -->
+    <main id="homeView">
+      <nav class="grade-tabs" id="gradeTabs" aria-label="古诗分类"></nav>
+      <section class="poem-grid" id="poemGrid" aria-label="古诗列表"></section>
+    </main>
+
+    <!-- 古诗学习/朗读页 -->
+    <main id="readerView" class="hidden">
+      <div class="reader-header">
+        <button type="button" class="big-pill-btn" id="backHomeBtn">
+          <span>⬅</span>
+          <span>返回选诗</span>
+        </button>
+        <div class="reader-tools">
+          <button type="button" class="big-pill-btn active" id="togglePinyinBtn">
+            <span>🔤</span>
+            <span id="togglePinyinLabel">隐藏拼音</span>
+          </button>
+          <button type="button" class="big-pill-btn" id="toggleLearnModeBtn">
+            <span>🔍</span>
+            <span id="toggleLearnModeLabel">认字模式：关</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="poem-stage" id="poemStage">
+        <div class="poem-stage-head">
+          <h2 class="poem-stage-title" id="readerTitle"></h2>
+          <p class="poem-stage-author" id="readerMeta"></p>
+        </div>
+
+        <div class="poem-lines" id="poemLinesContainer"></div>
+
+        <div class="control-dock">
+          <div class="control-row">
+            <button type="button" class="big-pill-btn primary" id="playBtn">
+              <span id="playBtnIcon">▶</span>
+              <span id="playBtnLabel">开始朗读</span>
+            </button>
+            <button type="button" class="big-pill-btn" id="modeBtn">
+              <span>🔁</span>
+              <span id="modeBtnLabel">模式：整首连读</span>
+            </button>
+            <button type="button" class="big-pill-btn" id="speedBtn">
+              <span>🐢</span>
+              <span id="speedBtnLabel">语速：慢速</span>
+            </button>
+          </div>
+
+          <!-- 一句一跟读控制条 -->
+          <div class="follow-bar hidden" id="followBar">
+            <span class="follow-hint" id="followHintText">跟着读一读这一句吧！</span>
+            <button type="button" class="big-pill-btn" id="replayLineBtn">
+              <span>🔊</span>
+              <span>再听一遍</span>
+            </button>
+            <button type="button" class="big-pill-btn green" id="nextLineBtn">
+              <span>➡</span>
+              <span id="nextLineLabel">下一句</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="poem-explanation hidden" id="poemExplanation"></div>
+        <p class="tip-strip">小提示：点击任意汉字听发音；长按汉字（或打开“认字模式”点击）打开田字格认字卡。</p>
+      </section>
+    </main>
+  </div>
+
+  <!-- 田字格认字大卡片弹窗 -->
+  <div class="modal-backdrop hidden" id="charCardModal" role="dialog" aria-modal="true" aria-label="认字大卡片">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeCharCardBtn" aria-label="关闭">✕</button>
+      <div class="char-card-body">
+        <div class="char-card-pinyin" id="cardPinyin"></div>
+        <div class="tianzige">
+          <div class="tianzige-diag"></div>
+          <div class="tianzige-char" id="cardHanzi"></div>
+        </div>
+        <button type="button" class="big-pill-btn primary" id="cardSpeakCharBtn">
+          <span>🔊</span>
+          <span>读一读这个字</span>
+        </button>
+        <div id="cardWordsSection">
+          <p class="brand-sub" style="margin-bottom:8px;">常用词组（点击朗读）：</p>
+          <div class="word-chips" id="cardWordsList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 完成得星星弹窗 -->
+  <div class="modal-backdrop hidden" id="starModal" role="dialog" aria-modal="true" aria-label="完成奖励">
+    <div class="modal-card" style="text-align:center;">
+      <div class="celebration-star">⭐</div>
+      <h2 style="margin:0 0 8px;">太棒啦！</h2>
+      <p id="starModalMsg" style="margin:0 0 18px; color:var(--text-muted); font-size:1.05rem;"></p>
+      <div class="control-row">
+        <button type="button" class="big-pill-btn primary" id="starReplayBtn">再读一遍</button>
+        <button type="button" class="big-pill-btn" id="starCloseBtn">好的</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 家长入口验证弹窗 -->
+  <div class="modal-backdrop hidden" id="parentGateModal" role="dialog" aria-modal="true" aria-label="家长验证">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeGateBtn" aria-label="关闭">✕</button>
+      <h2 style="margin:0 0 8px;">家长验证</h2>
+      <p class="brand-sub" style="margin-bottom:14px;">为防止宝宝误触，请完成下方两位数乘法题（或直接在首页长按“家长管理”2秒进入）。</p>
+      <div class="form-group">
+        <label class="form-label" id="gateQuestionLabel" for="gateAnswerInput"></label>
+        <input type="number" class="form-input" id="gateAnswerInput" placeholder="请输入计算结果" inputmode="numeric">
+      </div>
+      <p id="gateErrorMsg" class="hidden" style="color:#C63B23; font-size:0.9rem; margin:0 0 12px;"></p>
+      <button type="button" class="big-pill-btn primary" id="gateSubmitBtn" style="width:100%;">确认进入</button>
+    </div>
+  </div>
+
+  <!-- 家长管理弹窗（录入 / 校对 / 编辑 / 删除） -->
+  <div class="modal-backdrop hidden" id="parentManagerModal" role="dialog" aria-modal="true" aria-label="家长管理">
+    <div class="modal-card wide">
+      <button type="button" class="modal-close" id="closeParentManagerBtn" aria-label="关闭">✕</button>
+      <h2 style="margin:0 0 4px;">家长管理 · 手动录入古诗词</h2>
+      <p class="brand-sub" style="margin-bottom:16px;">离线自动注音，点击预览中的任意汉字可手动校对多音字读音。</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="inputPoemTitle">诗名 *</label>
+          <input type="text" class="form-input" id="inputPoemTitle" placeholder="例如：村居">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="inputPoemDynasty">朝代</label>
+          <input type="text" class="form-input" id="inputPoemDynasty" placeholder="例如：清">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="inputPoemAuthor">作者</label>
+          <input type="text" class="form-input" id="inputPoemAuthor" placeholder="例如：高鼎">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="inputPoemBody">古诗正文（每行一句，自动分句）*</label>
+        <textarea class="form-textarea" id="inputPoemBody" placeholder="草长莺飞二月天，&#10;拂堤杨柳醉春烟。&#10;儿童散学归来早，&#10;忙趁东风放纸鸢。"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="inputPoemExp">儿童白话小解释（选填）</label>
+        <input type="text" class="form-input" id="inputPoemExp" placeholder="用简单的话给宝宝讲讲这首诗的意思">
+      </div>
+
+      <div class="control-row" style="justify-content:flex-start; margin-bottom:14px;">
+        <button type="button" class="big-pill-btn" id="generatePreviewBtn">🔤 生成/刷新注音预览</button>
+        <button type="button" class="big-pill-btn primary" id="saveCustomPoemBtn">💾 保存到“我的添加”</button>
+        <button type="button" class="big-pill-btn hidden" id="cancelEditPoemBtn">取消编辑</button>
+      </div>
+
+      <div class="preview-box hidden" id="pinyinPreviewBox">
+        <p class="brand-sub" style="margin:0 0 10px;">
+          注音预览（橙框为多音字，红框为生僻字，<strong>点击任意汉字可修改拼音</strong>）：
+        </p>
+        <div id="pinyinPreviewLines"></div>
+      </div>
+
+      <hr style="border:none; border-top:1px solid var(--border-warm); margin:18px 0;">
+      <h3 style="margin:0 0 6px; font-size:1.05rem;">已添加的自定义古诗</h3>
+      <div class="custom-poem-list" id="customPoemList"></div>
+    </div>
+  </div>
+
+  <!-- 多音字手动校对小弹窗 -->
+  <div class="modal-backdrop hidden" id="polyphoneModal" role="dialog" aria-modal="true" aria-label="校对拼音" style="z-index:120;">
+    <div class="modal-card" style="max-width:400px;">
+      <button type="button" class="modal-close" id="closePolyphoneBtn" aria-label="关闭">✕</button>
+      <h3 style="margin:0 0 6px;">校对汉字拼音：<span id="polyCharDisplay" style="font-family:var(--font-kaiti); font-size:1.8rem;"></span></h3>
+      <p class="brand-sub" style="margin-bottom:12px;">点击常用读音，或输入数字声调（如 <code>qu1</code> 自动转为 <code>qū</code>）：</p>
+      <div class="word-chips" id="polyCandidatesList" style="justify-content:flex-start; margin-bottom:12px;"></div>
+      <div class="form-group">
+        <input type="text" class="form-input" id="polyCustomInput" placeholder="输入拼音，如 qū 或 qu1">
+        <div class="tone-helper" id="toneHelperBar"></div>
+      </div>
+      <button type="button" class="big-pill-btn primary" id="polyApplyBtn" style="width:100%;">确定修改</button>
+    </div>
+  </div>
+
+  <script src="poems-fallback.js"></script>
+  <script src="js/pinyin-dict.js"></script>
+  <script src="js/word-dict.js"></script>
+  <script src="js/svg-art.js"></script>
+  <script src="js/tts-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

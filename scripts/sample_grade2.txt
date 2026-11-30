@@ -1,0 +1,25 @@
+title: 村居
+dynasty: 清
+author: 高鼎
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 早春二月，小草长出嫩芽，黄莺在天上飞，河堤上的杨柳像喝醉了一样轻轻摆动。小朋友们放学早早回家，忙着趁着春风放风筝呢！
+body:
+草长[zhǎng]莺飞二月天，
+拂堤杨柳醉春烟。
+儿童散学归来早，
+忙趁东风放纸鸢。
+---
+title: 咏柳
+dynasty: 唐
+author: 贺知章
+grade: 二年级
+tags: 启蒙精选,二年级
+illustration: spring
+explanation: 高高的柳树像碧玉装扮成一样，垂下来千万条绿色的丝带。不知道这细细的叶子是谁裁剪出来的？原来是二月的春风这把剪刀呀！
+body:
+碧玉妆成一树高，
+万条垂下绿丝绦[tāo]。
+不知细叶谁裁出，
+二月春风似[sì]剪刀。
