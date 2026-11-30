@@ -1,4 +1,4 @@
-/* 由 scripts/import_poems.py 自动生成，用于在 file:// 协议下免服务器打开 index.html */
+/* 由 scripts/generate_audio.py 自动同步，用于在 file:// 协议下免服务器打开 index.html */
 window.__POEMS_FALLBACK__ = {
   "version": "1.0.0",
   "schema": "flux-gushi-kids-v1",
@@ -137,133 +137,175 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/yong-e.mp3",
-      "audioHash": "5a36e1e6a24d4538",
+      "audioHash": "b8fab533d0596a7f",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "鹅",
+          "char": "咏",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
-          "charIndex": 2,
+          "lineIndex": -2,
+          "charIndex": 1,
           "char": "鹅",
           "start": 0.35,
           "end": 0.7
         },
         {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "骆",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "宾",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "王",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "鹅",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "鹅",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "鹅",
-          "start": 0.7,
-          "end": 1.05
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "曲",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "项",
-          "start": 1.4,
-          "end": 1.75
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "向",
-          "start": 1.75,
-          "end": 2.1
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "天",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "歌",
-          "start": 2.45,
-          "end": 2.8
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "白",
-          "start": 2.8,
-          "end": 3.15
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "毛",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "浮",
-          "start": 3.5,
-          "end": 3.85
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "绿",
-          "start": 3.85,
-          "end": 4.2
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "水",
-          "start": 4.2,
-          "end": 4.55
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "红",
-          "start": 4.55,
-          "end": 4.9
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "掌",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "拨",
-          "start": 5.25,
-          "end": 5.6
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "清",
-          "start": 5.6,
-          "end": 5.95
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "波",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.05,
+          "end": 8.4
         }
       ]
     },
@@ -390,147 +432,175 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/hua.mp3",
-      "audioHash": "bfcf7cbb01c95ab1",
+      "audioHash": "042c5f927ae1f2f7",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "远",
+          "char": "画",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -1,
           "charIndex": 1,
-          "char": "看",
+          "char": "唐",
           "start": 0.35,
           "end": 0.7
         },
         {
-          "lineIndex": 0,
-          "charIndex": 2,
-          "char": "山",
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
           "start": 0.7,
           "end": 1.05
         },
         {
-          "lineIndex": 0,
-          "charIndex": 3,
-          "char": "有",
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
           "start": 1.05,
           "end": 1.4
         },
         {
           "lineIndex": 0,
-          "charIndex": 4,
-          "char": "色",
+          "charIndex": 0,
+          "char": "远",
           "start": 1.4,
           "end": 1.75
         },
         {
-          "lineIndex": 1,
-          "charIndex": 0,
-          "char": "近",
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "看",
           "start": 1.75,
           "end": 2.1
         },
         {
-          "lineIndex": 1,
-          "charIndex": 1,
-          "char": "听",
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "山",
           "start": 2.1,
           "end": 2.45
         },
         {
-          "lineIndex": 1,
-          "charIndex": 2,
-          "char": "水",
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "有",
           "start": 2.45,
           "end": 2.8
         },
         {
-          "lineIndex": 1,
-          "charIndex": 3,
-          "char": "无",
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "色",
           "start": 2.8,
           "end": 3.15
         },
         {
           "lineIndex": 1,
-          "charIndex": 4,
-          "char": "声",
+          "charIndex": 0,
+          "char": "近",
           "start": 3.15,
           "end": 3.5
         },
         {
-          "lineIndex": 2,
-          "charIndex": 0,
-          "char": "春",
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "听",
           "start": 3.5,
           "end": 3.85
         },
         {
-          "lineIndex": 2,
-          "charIndex": 1,
-          "char": "去",
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "水",
           "start": 3.85,
           "end": 4.2
         },
         {
-          "lineIndex": 2,
-          "charIndex": 2,
-          "char": "花",
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "无",
           "start": 4.2,
           "end": 4.55
         },
         {
-          "lineIndex": 2,
-          "charIndex": 3,
-          "char": "还",
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "声",
           "start": 4.55,
           "end": 4.9
         },
         {
           "lineIndex": 2,
-          "charIndex": 4,
-          "char": "在",
+          "charIndex": 0,
+          "char": "春",
           "start": 4.9,
           "end": 5.25
         },
         {
-          "lineIndex": 3,
-          "charIndex": 0,
-          "char": "人",
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "去",
           "start": 5.25,
           "end": 5.6
         },
         {
-          "lineIndex": 3,
-          "charIndex": 1,
-          "char": "来",
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "花",
           "start": 5.6,
           "end": 5.95
         },
         {
-          "lineIndex": 3,
-          "charIndex": 2,
-          "char": "鸟",
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "还",
           "start": 5.95,
           "end": 6.3
         },
         {
-          "lineIndex": 3,
-          "charIndex": 3,
-          "char": "不",
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "在",
           "start": 6.3,
           "end": 6.65
         },
         {
           "lineIndex": 3,
-          "charIndex": 4,
-          "char": "惊",
+          "charIndex": 0,
+          "char": "人",
           "start": 6.65,
           "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "来",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "鸟",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "不",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "惊",
+          "start": 8.05,
+          "end": 8.4
         }
       ]
     },
@@ -657,147 +727,196 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/min-nong-2.mp3",
-      "audioHash": "cb7a4587193b8031",
+      "audioHash": "2fe2386121342695",
       "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "悯",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "农",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "其",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "二",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "绅",
+          "start": 2.1,
+          "end": 2.45
+        },
         {
           "lineIndex": 0,
           "charIndex": 0,
           "char": "锄",
-          "start": 0.0,
-          "end": 0.35
+          "start": 2.45,
+          "end": 2.8
         },
         {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "禾",
-          "start": 0.35,
-          "end": 0.7
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "日",
-          "start": 0.7,
-          "end": 1.05
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "当",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "午",
-          "start": 1.4,
-          "end": 1.75
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "汗",
-          "start": 1.75,
-          "end": 2.1
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "滴",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "禾",
-          "start": 2.45,
-          "end": 2.8
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "下",
-          "start": 2.8,
-          "end": 3.15
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "土",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "谁",
-          "start": 3.5,
-          "end": 3.85
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "知",
-          "start": 3.85,
-          "end": 4.2
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "盘",
-          "start": 4.2,
-          "end": 4.55
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "中",
-          "start": 4.55,
-          "end": 4.9
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "餐",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "粒",
-          "start": 5.25,
-          "end": 5.6
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "粒",
-          "start": 5.6,
-          "end": 5.95
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "皆",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "辛",
-          "start": 6.3,
-          "end": 6.65
+          "start": 8.75,
+          "end": 9.1
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "苦",
-          "start": 6.65,
-          "end": 7.0
+          "start": 9.1,
+          "end": 9.45
         }
       ]
     },
@@ -923,147 +1042,210 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/gu-lang-yue-xing.mp3",
-      "audioHash": "6e29a916e5d9c656",
+      "audioHash": "c5dbeb23e475d053",
       "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "古",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "朗",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "月",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "行",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "节",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "选",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.8,
+          "end": 3.15
+        },
         {
           "lineIndex": 0,
           "charIndex": 0,
           "char": "小",
-          "start": 0.0,
-          "end": 0.35
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "时",
-          "start": 0.35,
-          "end": 0.7
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "不",
-          "start": 0.7,
-          "end": 1.05
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "识",
-          "start": 1.05,
-          "end": 1.4
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "月",
-          "start": 1.4,
-          "end": 1.75
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "呼",
-          "start": 1.75,
-          "end": 2.1
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "作",
-          "start": 2.1,
-          "end": 2.45
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "白",
-          "start": 2.45,
-          "end": 2.8
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "玉",
-          "start": 2.8,
-          "end": 3.15
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "盘",
-          "start": 3.15,
-          "end": 3.5
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "又",
-          "start": 3.5,
-          "end": 3.85
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "疑",
-          "start": 3.85,
-          "end": 4.2
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "瑶",
-          "start": 4.2,
-          "end": 4.55
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "台",
-          "start": 4.55,
-          "end": 4.9
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "镜",
-          "start": 4.9,
-          "end": 5.25
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "飞",
-          "start": 5.25,
-          "end": 5.6
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "在",
-          "start": 5.6,
-          "end": 5.95
+          "start": 8.75,
+          "end": 9.1
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "青",
-          "start": 5.95,
-          "end": 6.3
+          "start": 9.1,
+          "end": 9.45
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "云",
-          "start": 6.3,
-          "end": 6.65
+          "start": 9.45,
+          "end": 9.8
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "端",
-          "start": 6.65,
-          "end": 7.0
+          "start": 9.8,
+          "end": 10.15
         }
       ]
     },
@@ -1189,147 +1371,175 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/feng.mp3",
-      "audioHash": "1cdb87a16cf4dc20",
+      "audioHash": "6e9a293c64242e29",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "解",
+          "char": "风",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -1,
           "charIndex": 1,
-          "char": "落",
+          "char": "唐",
           "start": 0.35,
           "end": 0.7
         },
         {
-          "lineIndex": 0,
-          "charIndex": 2,
-          "char": "三",
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
           "start": 0.7,
           "end": 1.05
         },
         {
-          "lineIndex": 0,
-          "charIndex": 3,
-          "char": "秋",
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "峤",
           "start": 1.05,
           "end": 1.4
         },
         {
           "lineIndex": 0,
-          "charIndex": 4,
-          "char": "叶",
+          "charIndex": 0,
+          "char": "解",
           "start": 1.4,
           "end": 1.75
         },
         {
-          "lineIndex": 1,
-          "charIndex": 0,
-          "char": "能",
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "落",
           "start": 1.75,
           "end": 2.1
         },
         {
-          "lineIndex": 1,
-          "charIndex": 1,
-          "char": "开",
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "三",
           "start": 2.1,
           "end": 2.45
         },
         {
-          "lineIndex": 1,
-          "charIndex": 2,
-          "char": "二",
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "秋",
           "start": 2.45,
           "end": 2.8
         },
         {
-          "lineIndex": 1,
-          "charIndex": 3,
-          "char": "月",
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "叶",
           "start": 2.8,
           "end": 3.15
         },
         {
           "lineIndex": 1,
-          "charIndex": 4,
-          "char": "花",
+          "charIndex": 0,
+          "char": "能",
           "start": 3.15,
           "end": 3.5
         },
         {
-          "lineIndex": 2,
-          "charIndex": 0,
-          "char": "过",
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "开",
           "start": 3.5,
           "end": 3.85
         },
         {
-          "lineIndex": 2,
-          "charIndex": 1,
-          "char": "江",
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "二",
           "start": 3.85,
           "end": 4.2
         },
         {
-          "lineIndex": 2,
-          "charIndex": 2,
-          "char": "千",
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "月",
           "start": 4.2,
           "end": 4.55
         },
         {
-          "lineIndex": 2,
-          "charIndex": 3,
-          "char": "尺",
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "花",
           "start": 4.55,
           "end": 4.9
         },
         {
           "lineIndex": 2,
-          "charIndex": 4,
-          "char": "浪",
+          "charIndex": 0,
+          "char": "过",
           "start": 4.9,
           "end": 5.25
         },
         {
-          "lineIndex": 3,
-          "charIndex": 0,
-          "char": "入",
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "江",
           "start": 5.25,
           "end": 5.6
         },
         {
-          "lineIndex": 3,
-          "charIndex": 1,
-          "char": "竹",
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "千",
           "start": 5.6,
           "end": 5.95
         },
         {
-          "lineIndex": 3,
-          "charIndex": 2,
-          "char": "万",
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "尺",
           "start": 5.95,
           "end": 6.3
         },
         {
-          "lineIndex": 3,
-          "charIndex": 3,
-          "char": "竿",
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "浪",
           "start": 6.3,
           "end": 6.65
         },
         {
           "lineIndex": 3,
-          "charIndex": 4,
-          "char": "斜",
+          "charIndex": 0,
+          "char": "入",
           "start": 6.65,
           "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "竹",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "万",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "竿",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "斜",
+          "start": 8.05,
+          "end": 8.4
         }
       ]
     },
@@ -1537,252 +1747,294 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/jiang-nan.mp3",
-      "audioHash": "1304807fadbbf067",
+      "audioHash": "2ec15a028592c2d9",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
           "char": "江",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 1,
           "char": "南",
           "start": 0.35,
           "end": 0.7
         },
         {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "汉",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "汉",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "乐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "府",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "江",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "南",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "可",
-          "start": 0.7,
-          "end": 1.05
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "采",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "莲",
-          "start": 1.4,
-          "end": 1.75
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "莲",
-          "start": 1.75,
-          "end": 2.1
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "叶",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "何",
-          "start": 2.45,
-          "end": 2.8
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "田",
-          "start": 2.8,
-          "end": 3.15
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "田",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "鱼",
-          "start": 3.5,
-          "end": 3.85
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "戏",
-          "start": 3.85,
-          "end": 4.2
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "莲",
-          "start": 4.2,
-          "end": 4.55
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "叶",
-          "start": 4.55,
-          "end": 4.9
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "间",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "鱼",
-          "start": 5.25,
-          "end": 5.6
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "戏",
-          "start": 5.6,
-          "end": 5.95
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "莲",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "叶",
-          "start": 6.3,
-          "end": 6.65
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "东",
-          "start": 6.65,
-          "end": 7.0
+          "start": 8.75,
+          "end": 9.1
         },
         {
           "lineIndex": 4,
           "charIndex": 0,
           "char": "鱼",
-          "start": 7.0,
-          "end": 7.35
+          "start": 9.1,
+          "end": 9.45
         },
         {
           "lineIndex": 4,
           "charIndex": 1,
           "char": "戏",
-          "start": 7.35,
-          "end": 7.7
+          "start": 9.45,
+          "end": 9.8
         },
         {
           "lineIndex": 4,
           "charIndex": 2,
           "char": "莲",
-          "start": 7.7,
-          "end": 8.05
+          "start": 9.8,
+          "end": 10.15
         },
         {
           "lineIndex": 4,
           "charIndex": 3,
           "char": "叶",
-          "start": 8.05,
-          "end": 8.4
+          "start": 10.15,
+          "end": 10.5
         },
         {
           "lineIndex": 4,
           "charIndex": 4,
           "char": "西",
-          "start": 8.4,
-          "end": 8.75
+          "start": 10.5,
+          "end": 10.85
         },
         {
           "lineIndex": 5,
           "charIndex": 0,
           "char": "鱼",
-          "start": 8.75,
-          "end": 9.1
+          "start": 10.85,
+          "end": 11.2
         },
         {
           "lineIndex": 5,
           "charIndex": 1,
           "char": "戏",
-          "start": 9.1,
-          "end": 9.45
+          "start": 11.2,
+          "end": 11.55
         },
         {
           "lineIndex": 5,
           "charIndex": 2,
           "char": "莲",
-          "start": 9.45,
-          "end": 9.8
+          "start": 11.55,
+          "end": 11.9
         },
         {
           "lineIndex": 5,
           "charIndex": 3,
           "char": "叶",
-          "start": 9.8,
-          "end": 10.15
+          "start": 11.9,
+          "end": 12.25
         },
         {
           "lineIndex": 5,
           "charIndex": 4,
           "char": "南",
-          "start": 10.15,
-          "end": 10.5
+          "start": 12.25,
+          "end": 12.6
         },
         {
           "lineIndex": 6,
           "charIndex": 0,
           "char": "鱼",
-          "start": 10.5,
-          "end": 10.85
+          "start": 12.6,
+          "end": 12.95
         },
         {
           "lineIndex": 6,
           "charIndex": 1,
           "char": "戏",
-          "start": 10.85,
-          "end": 11.2
+          "start": 12.95,
+          "end": 13.3
         },
         {
           "lineIndex": 6,
           "charIndex": 2,
           "char": "莲",
-          "start": 11.2,
-          "end": 11.55
+          "start": 13.3,
+          "end": 13.65
         },
         {
           "lineIndex": 6,
           "charIndex": 3,
           "char": "叶",
-          "start": 11.55,
-          "end": 11.9
+          "start": 13.65,
+          "end": 14.0
         },
         {
           "lineIndex": 6,
           "charIndex": 4,
           "char": "北",
-          "start": 11.9,
-          "end": 12.25
+          "start": 14.0,
+          "end": 14.35
         }
       ]
     },
@@ -1909,147 +2161,189 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/chun-xiao.mp3",
-      "audioHash": "e4d63dbf8bc78ce2",
+      "audioHash": "4d81c414dfbfd774",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
           "char": "春",
           "start": 0.0,
           "end": 0.35
         },
         {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "晓",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "孟",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "浩",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "然",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "春",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "眠",
-          "start": 0.35,
-          "end": 0.7
+          "start": 2.45,
+          "end": 2.8
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "不",
-          "start": 0.7,
-          "end": 1.05
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "觉",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "晓",
-          "start": 1.4,
-          "end": 1.75
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "处",
-          "start": 1.75,
-          "end": 2.1
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "处",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "闻",
-          "start": 2.45,
-          "end": 2.8
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "啼",
-          "start": 2.8,
-          "end": 3.15
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "鸟",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "夜",
-          "start": 3.5,
-          "end": 3.85
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "来",
-          "start": 3.85,
-          "end": 4.2
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "风",
-          "start": 4.2,
-          "end": 4.55
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "雨",
-          "start": 4.55,
-          "end": 4.9
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "声",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "花",
-          "start": 5.25,
-          "end": 5.6
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "落",
-          "start": 5.6,
-          "end": 5.95
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "知",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "多",
-          "start": 6.3,
-          "end": 6.65
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "少",
-          "start": 6.65,
-          "end": 7.0
+          "start": 8.75,
+          "end": 9.1
         }
       ]
     },
@@ -2207,203 +2501,245 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/zeng-wang-lun.mp3",
-      "audioHash": "2d1d5266c6d0f9d5",
+      "audioHash": "345802da720c8802",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "李",
+          "char": "赠",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 1,
-          "char": "白",
+          "char": "汪",
           "start": 0.35,
           "end": 0.7
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 2,
-          "char": "乘",
+          "char": "伦",
           "start": 0.7,
           "end": 1.05
         },
         {
-          "lineIndex": 0,
-          "charIndex": 3,
-          "char": "舟",
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
           "start": 1.05,
           "end": 1.4
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -1,
           "charIndex": 4,
-          "char": "将",
+          "char": "李",
           "start": 1.4,
           "end": 1.75
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -1,
           "charIndex": 5,
-          "char": "欲",
+          "char": "白",
           "start": 1.75,
           "end": 2.1
         },
         {
           "lineIndex": 0,
-          "charIndex": 6,
-          "char": "行",
+          "charIndex": 0,
+          "char": "李",
           "start": 2.1,
           "end": 2.45
         },
         {
-          "lineIndex": 1,
-          "charIndex": 0,
-          "char": "忽",
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "白",
           "start": 2.45,
           "end": 2.8
         },
         {
-          "lineIndex": 1,
-          "charIndex": 1,
-          "char": "闻",
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "乘",
           "start": 2.8,
           "end": 3.15
         },
         {
-          "lineIndex": 1,
-          "charIndex": 2,
-          "char": "岸",
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "舟",
           "start": 3.15,
           "end": 3.5
         },
         {
-          "lineIndex": 1,
-          "charIndex": 3,
-          "char": "上",
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "将",
           "start": 3.5,
           "end": 3.85
         },
         {
-          "lineIndex": 1,
-          "charIndex": 4,
-          "char": "踏",
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "欲",
           "start": 3.85,
           "end": 4.2
         },
         {
-          "lineIndex": 1,
-          "charIndex": 5,
-          "char": "歌",
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "行",
           "start": 4.2,
           "end": 4.55
         },
         {
           "lineIndex": 1,
-          "charIndex": 6,
-          "char": "声",
+          "charIndex": 0,
+          "char": "忽",
           "start": 4.55,
           "end": 4.9
         },
         {
-          "lineIndex": 2,
-          "charIndex": 0,
-          "char": "桃",
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "闻",
           "start": 4.9,
           "end": 5.25
         },
         {
-          "lineIndex": 2,
-          "charIndex": 1,
-          "char": "花",
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "岸",
           "start": 5.25,
           "end": 5.6
         },
         {
-          "lineIndex": 2,
-          "charIndex": 2,
-          "char": "潭",
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "上",
           "start": 5.6,
           "end": 5.95
         },
         {
-          "lineIndex": 2,
-          "charIndex": 3,
-          "char": "水",
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "踏",
           "start": 5.95,
           "end": 6.3
         },
         {
-          "lineIndex": 2,
-          "charIndex": 4,
-          "char": "深",
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "歌",
           "start": 6.3,
           "end": 6.65
         },
         {
-          "lineIndex": 2,
-          "charIndex": 5,
-          "char": "千",
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "声",
           "start": 6.65,
           "end": 7.0
         },
         {
           "lineIndex": 2,
-          "charIndex": 6,
-          "char": "尺",
+          "charIndex": 0,
+          "char": "桃",
           "start": 7.0,
           "end": 7.35
         },
         {
-          "lineIndex": 3,
-          "charIndex": 0,
-          "char": "不",
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "花",
           "start": 7.35,
           "end": 7.7
         },
         {
-          "lineIndex": 3,
-          "charIndex": 1,
-          "char": "及",
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "潭",
           "start": 7.7,
           "end": 8.05
         },
         {
-          "lineIndex": 3,
-          "charIndex": 2,
-          "char": "汪",
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "水",
           "start": 8.05,
           "end": 8.4
         },
         {
-          "lineIndex": 3,
-          "charIndex": 3,
-          "char": "伦",
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "深",
           "start": 8.4,
           "end": 8.75
         },
         {
-          "lineIndex": 3,
-          "charIndex": 4,
-          "char": "送",
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "千",
           "start": 8.75,
           "end": 9.1
         },
         {
-          "lineIndex": 3,
-          "charIndex": 5,
-          "char": "我",
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "尺",
           "start": 9.1,
           "end": 9.45
         },
         {
           "lineIndex": 3,
-          "charIndex": 6,
-          "char": "情",
+          "charIndex": 0,
+          "char": "不",
           "start": 9.45,
           "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "及",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "汪",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "伦",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "送",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "我",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "情",
+          "start": 11.55,
+          "end": 11.9
         }
       ]
     },
@@ -2530,147 +2866,189 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/jing-ye-si.mp3",
-      "audioHash": "9a7da3c6ebdfa6c9",
+      "audioHash": "0031d1a6fe4cedab",
       "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "静",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "思",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 1.75,
+          "end": 2.1
+        },
         {
           "lineIndex": 0,
           "charIndex": 0,
           "char": "床",
-          "start": 0.0,
-          "end": 0.35
+          "start": 2.1,
+          "end": 2.45
         },
         {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "前",
-          "start": 0.35,
-          "end": 0.7
+          "start": 2.45,
+          "end": 2.8
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "明",
-          "start": 0.7,
-          "end": 1.05
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "月",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "光",
-          "start": 1.4,
-          "end": 1.75
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "疑",
-          "start": 1.75,
-          "end": 2.1
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "是",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "地",
-          "start": 2.45,
-          "end": 2.8
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "上",
-          "start": 2.8,
-          "end": 3.15
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "霜",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "举",
-          "start": 3.5,
-          "end": 3.85
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "头",
-          "start": 3.85,
-          "end": 4.2
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "望",
-          "start": 4.2,
-          "end": 4.55
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "明",
-          "start": 4.55,
-          "end": 4.9
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "月",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "低",
-          "start": 5.25,
-          "end": 5.6
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "头",
-          "start": 5.6,
-          "end": 5.95
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "思",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "故",
-          "start": 6.3,
-          "end": 6.65
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "乡",
-          "start": 6.65,
-          "end": 7.0
+          "start": 8.75,
+          "end": 9.1
         }
       ]
     },
@@ -2796,147 +3174,203 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/xun-yin-zhe-bu-yu.mp3",
-      "audioHash": "ff0689dbbd776c59",
+      "audioHash": "2ed77ac3e7408377",
       "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "寻",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "隐",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "者",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "不",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "遇",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "贾",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "岛",
+          "start": 2.45,
+          "end": 2.8
+        },
         {
           "lineIndex": 0,
           "charIndex": 0,
           "char": "松",
-          "start": 0.0,
-          "end": 0.35
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "下",
-          "start": 0.35,
-          "end": 0.7
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "问",
-          "start": 0.7,
-          "end": 1.05
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "童",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "子",
-          "start": 1.4,
-          "end": 1.75
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "言",
-          "start": 1.75,
-          "end": 2.1
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "师",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "采",
-          "start": 2.45,
-          "end": 2.8
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "药",
-          "start": 2.8,
-          "end": 3.15
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "去",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "只",
-          "start": 3.5,
-          "end": 3.85
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "在",
-          "start": 3.85,
-          "end": 4.2
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "此",
-          "start": 4.2,
-          "end": 4.55
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "山",
-          "start": 4.55,
-          "end": 4.9
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "中",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "云",
-          "start": 5.25,
-          "end": 5.6
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "深",
-          "start": 5.6,
-          "end": 5.95
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "不",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.75,
+          "end": 9.1
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "知",
-          "start": 6.3,
-          "end": 6.65
+          "start": 9.1,
+          "end": 9.45
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "处",
-          "start": 6.65,
-          "end": 7.0
+          "start": 9.45,
+          "end": 9.8
         }
       ]
     },
@@ -3062,147 +3496,189 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/chi-shang.mp3",
-      "audioHash": "2522ef6c2c34b610",
+      "audioHash": "b1d13d37ca12f51f",
       "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "池",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "上",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "白",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "居",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "易",
+          "start": 1.75,
+          "end": 2.1
+        },
         {
           "lineIndex": 0,
           "charIndex": 0,
           "char": "小",
-          "start": 0.0,
-          "end": 0.35
+          "start": 2.1,
+          "end": 2.45
         },
         {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "娃",
-          "start": 0.35,
-          "end": 0.7
+          "start": 2.45,
+          "end": 2.8
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "撑",
-          "start": 0.7,
-          "end": 1.05
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "小",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "艇",
-          "start": 1.4,
-          "end": 1.75
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "偷",
-          "start": 1.75,
-          "end": 2.1
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "采",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "白",
-          "start": 2.45,
-          "end": 2.8
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "莲",
-          "start": 2.8,
-          "end": 3.15
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "回",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "不",
-          "start": 3.5,
-          "end": 3.85
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "解",
-          "start": 3.85,
-          "end": 4.2
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "藏",
-          "start": 4.2,
-          "end": 4.55
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "踪",
-          "start": 4.55,
-          "end": 4.9
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "迹",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "浮",
-          "start": 5.25,
-          "end": 5.6
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "萍",
-          "start": 5.6,
-          "end": 5.95
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "一",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "道",
-          "start": 6.3,
-          "end": 6.65
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "开",
-          "start": 6.65,
-          "end": 7.0
+          "start": 8.75,
+          "end": 9.1
         }
       ]
     },
@@ -3360,203 +3836,245 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/xiao-chi.mp3",
-      "audioHash": "47cb47634dabd132",
+      "audioHash": "2da88a94c4e0ba57",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "泉",
+          "char": "小",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 1,
-          "char": "眼",
+          "char": "池",
           "start": 0.35,
           "end": 0.7
         },
         {
-          "lineIndex": 0,
-          "charIndex": 2,
-          "char": "无",
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
           "start": 0.7,
           "end": 1.05
         },
         {
-          "lineIndex": 0,
-          "charIndex": 3,
-          "char": "声",
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杨",
           "start": 1.05,
           "end": 1.4
         },
         {
-          "lineIndex": 0,
-          "charIndex": 4,
-          "char": "惜",
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "万",
           "start": 1.4,
           "end": 1.75
         },
         {
-          "lineIndex": 0,
-          "charIndex": 5,
-          "char": "细",
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "里",
           "start": 1.75,
           "end": 2.1
         },
         {
           "lineIndex": 0,
-          "charIndex": 6,
-          "char": "流",
+          "charIndex": 0,
+          "char": "泉",
           "start": 2.1,
           "end": 2.45
         },
         {
-          "lineIndex": 1,
-          "charIndex": 0,
-          "char": "树",
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "眼",
           "start": 2.45,
           "end": 2.8
         },
         {
-          "lineIndex": 1,
-          "charIndex": 1,
-          "char": "阴",
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "无",
           "start": 2.8,
           "end": 3.15
         },
         {
-          "lineIndex": 1,
-          "charIndex": 2,
-          "char": "照",
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "声",
           "start": 3.15,
           "end": 3.5
         },
         {
-          "lineIndex": 1,
-          "charIndex": 3,
-          "char": "水",
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "惜",
           "start": 3.5,
           "end": 3.85
         },
         {
-          "lineIndex": 1,
-          "charIndex": 4,
-          "char": "爱",
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "细",
           "start": 3.85,
           "end": 4.2
         },
         {
-          "lineIndex": 1,
-          "charIndex": 5,
-          "char": "晴",
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "流",
           "start": 4.2,
           "end": 4.55
         },
         {
           "lineIndex": 1,
-          "charIndex": 6,
-          "char": "柔",
+          "charIndex": 0,
+          "char": "树",
           "start": 4.55,
           "end": 4.9
         },
         {
-          "lineIndex": 2,
-          "charIndex": 0,
-          "char": "小",
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "阴",
           "start": 4.9,
           "end": 5.25
         },
         {
-          "lineIndex": 2,
-          "charIndex": 1,
-          "char": "荷",
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "照",
           "start": 5.25,
           "end": 5.6
         },
         {
-          "lineIndex": 2,
-          "charIndex": 2,
-          "char": "才",
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "水",
           "start": 5.6,
           "end": 5.95
         },
         {
-          "lineIndex": 2,
-          "charIndex": 3,
-          "char": "露",
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "爱",
           "start": 5.95,
           "end": 6.3
         },
         {
-          "lineIndex": 2,
-          "charIndex": 4,
-          "char": "尖",
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "晴",
           "start": 6.3,
           "end": 6.65
         },
         {
-          "lineIndex": 2,
-          "charIndex": 5,
-          "char": "尖",
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "柔",
           "start": 6.65,
           "end": 7.0
         },
         {
           "lineIndex": 2,
-          "charIndex": 6,
-          "char": "角",
+          "charIndex": 0,
+          "char": "小",
           "start": 7.0,
           "end": 7.35
         },
         {
-          "lineIndex": 3,
-          "charIndex": 0,
-          "char": "早",
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "荷",
           "start": 7.35,
           "end": 7.7
         },
         {
-          "lineIndex": 3,
-          "charIndex": 1,
-          "char": "有",
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "才",
           "start": 7.7,
           "end": 8.05
         },
         {
-          "lineIndex": 3,
-          "charIndex": 2,
-          "char": "蜻",
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "露",
           "start": 8.05,
           "end": 8.4
         },
         {
-          "lineIndex": 3,
-          "charIndex": 3,
-          "char": "蜓",
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "尖",
           "start": 8.4,
           "end": 8.75
         },
         {
-          "lineIndex": 3,
-          "charIndex": 4,
-          "char": "立",
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "尖",
           "start": 8.75,
           "end": 9.1
         },
         {
-          "lineIndex": 3,
-          "charIndex": 5,
-          "char": "上",
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "角",
           "start": 9.1,
           "end": 9.45
         },
         {
           "lineIndex": 3,
-          "charIndex": 6,
-          "char": "头",
+          "charIndex": 0,
+          "char": "早",
           "start": 9.45,
           "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "有",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "蜻",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "蜓",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "立",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "上",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "头",
+          "start": 11.55,
+          "end": 11.9
         }
       ]
     },
@@ -3714,203 +4232,238 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/hua-ji.mp3",
-      "audioHash": "4347a1f967a0b91a",
+      "audioHash": "ce7e2323247715d1",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "头",
+          "char": "画",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 1,
-          "char": "上",
+          "char": "鸡",
           "start": 0.35,
           "end": 0.7
         },
         {
-          "lineIndex": 0,
-          "charIndex": 2,
-          "char": "红",
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "明",
           "start": 0.7,
           "end": 1.05
         },
         {
-          "lineIndex": 0,
-          "charIndex": 3,
-          "char": "冠",
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "唐",
           "start": 1.05,
           "end": 1.4
         },
         {
-          "lineIndex": 0,
-          "charIndex": 4,
-          "char": "不",
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "寅",
           "start": 1.4,
           "end": 1.75
         },
         {
           "lineIndex": 0,
-          "charIndex": 5,
-          "char": "用",
+          "charIndex": 0,
+          "char": "头",
           "start": 1.75,
           "end": 2.1
         },
         {
           "lineIndex": 0,
-          "charIndex": 6,
-          "char": "裁",
+          "charIndex": 1,
+          "char": "上",
           "start": 2.1,
           "end": 2.45
         },
         {
-          "lineIndex": 1,
-          "charIndex": 0,
-          "char": "满",
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "红",
           "start": 2.45,
           "end": 2.8
         },
         {
-          "lineIndex": 1,
-          "charIndex": 1,
-          "char": "身",
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "冠",
           "start": 2.8,
           "end": 3.15
         },
         {
-          "lineIndex": 1,
-          "charIndex": 2,
-          "char": "雪",
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "不",
           "start": 3.15,
           "end": 3.5
         },
         {
-          "lineIndex": 1,
-          "charIndex": 3,
-          "char": "白",
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "用",
           "start": 3.5,
           "end": 3.85
         },
         {
-          "lineIndex": 1,
-          "charIndex": 4,
-          "char": "走",
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "裁",
           "start": 3.85,
           "end": 4.2
         },
         {
           "lineIndex": 1,
-          "charIndex": 5,
-          "char": "将",
+          "charIndex": 0,
+          "char": "满",
           "start": 4.2,
           "end": 4.55
         },
         {
           "lineIndex": 1,
-          "charIndex": 6,
-          "char": "来",
+          "charIndex": 1,
+          "char": "身",
           "start": 4.55,
           "end": 4.9
         },
         {
-          "lineIndex": 2,
-          "charIndex": 0,
-          "char": "平",
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "雪",
           "start": 4.9,
           "end": 5.25
         },
         {
-          "lineIndex": 2,
-          "charIndex": 1,
-          "char": "生",
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "白",
           "start": 5.25,
           "end": 5.6
         },
         {
-          "lineIndex": 2,
-          "charIndex": 2,
-          "char": "不",
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "走",
           "start": 5.6,
           "end": 5.95
         },
         {
-          "lineIndex": 2,
-          "charIndex": 3,
-          "char": "敢",
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "将",
           "start": 5.95,
           "end": 6.3
         },
         {
-          "lineIndex": 2,
-          "charIndex": 4,
-          "char": "轻",
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "来",
           "start": 6.3,
           "end": 6.65
         },
         {
           "lineIndex": 2,
-          "charIndex": 5,
-          "char": "言",
+          "charIndex": 0,
+          "char": "平",
           "start": 6.65,
           "end": 7.0
         },
         {
           "lineIndex": 2,
-          "charIndex": 6,
-          "char": "语",
+          "charIndex": 1,
+          "char": "生",
           "start": 7.0,
           "end": 7.35
         },
         {
-          "lineIndex": 3,
-          "charIndex": 0,
-          "char": "一",
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
           "start": 7.35,
           "end": 7.7
         },
         {
-          "lineIndex": 3,
-          "charIndex": 1,
-          "char": "叫",
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "敢",
           "start": 7.7,
           "end": 8.05
         },
         {
-          "lineIndex": 3,
-          "charIndex": 2,
-          "char": "千",
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "轻",
           "start": 8.05,
           "end": 8.4
         },
         {
-          "lineIndex": 3,
-          "charIndex": 3,
-          "char": "门",
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "言",
           "start": 8.4,
           "end": 8.75
         },
         {
-          "lineIndex": 3,
-          "charIndex": 4,
-          "char": "万",
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "语",
           "start": 8.75,
           "end": 9.1
         },
         {
           "lineIndex": 3,
-          "charIndex": 5,
-          "char": "户",
+          "charIndex": 0,
+          "char": "一",
           "start": 9.1,
           "end": 9.45
         },
         {
           "lineIndex": 3,
-          "charIndex": 6,
-          "char": "开",
+          "charIndex": 1,
+          "char": "叫",
           "start": 9.45,
           "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "千",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "门",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "万",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "户",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "开",
+          "start": 11.2,
+          "end": 11.55
         }
       ]
     },
@@ -4037,147 +4590,203 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/deng-guan-que-lou.mp3",
-      "audioHash": "edff692f39d90fad",
+      "audioHash": "b70f54a0a5085722",
       "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "登",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "鹳",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "雀",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "楼",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "之",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "涣",
+          "start": 2.45,
+          "end": 2.8
+        },
         {
           "lineIndex": 0,
           "charIndex": 0,
           "char": "白",
-          "start": 0.0,
-          "end": 0.35
+          "start": 2.8,
+          "end": 3.15
         },
         {
           "lineIndex": 0,
           "charIndex": 1,
           "char": "日",
-          "start": 0.35,
-          "end": 0.7
+          "start": 3.15,
+          "end": 3.5
         },
         {
           "lineIndex": 0,
           "charIndex": 2,
           "char": "依",
-          "start": 0.7,
-          "end": 1.05
+          "start": 3.5,
+          "end": 3.85
         },
         {
           "lineIndex": 0,
           "charIndex": 3,
           "char": "山",
-          "start": 1.05,
-          "end": 1.4
+          "start": 3.85,
+          "end": 4.2
         },
         {
           "lineIndex": 0,
           "charIndex": 4,
           "char": "尽",
-          "start": 1.4,
-          "end": 1.75
+          "start": 4.2,
+          "end": 4.55
         },
         {
           "lineIndex": 1,
           "charIndex": 0,
           "char": "黄",
-          "start": 1.75,
-          "end": 2.1
+          "start": 4.55,
+          "end": 4.9
         },
         {
           "lineIndex": 1,
           "charIndex": 1,
           "char": "河",
-          "start": 2.1,
-          "end": 2.45
+          "start": 4.9,
+          "end": 5.25
         },
         {
           "lineIndex": 1,
           "charIndex": 2,
           "char": "入",
-          "start": 2.45,
-          "end": 2.8
+          "start": 5.25,
+          "end": 5.6
         },
         {
           "lineIndex": 1,
           "charIndex": 3,
           "char": "海",
-          "start": 2.8,
-          "end": 3.15
+          "start": 5.6,
+          "end": 5.95
         },
         {
           "lineIndex": 1,
           "charIndex": 4,
           "char": "流",
-          "start": 3.15,
-          "end": 3.5
+          "start": 5.95,
+          "end": 6.3
         },
         {
           "lineIndex": 2,
           "charIndex": 0,
           "char": "欲",
-          "start": 3.5,
-          "end": 3.85
+          "start": 6.3,
+          "end": 6.65
         },
         {
           "lineIndex": 2,
           "charIndex": 1,
           "char": "穷",
-          "start": 3.85,
-          "end": 4.2
+          "start": 6.65,
+          "end": 7.0
         },
         {
           "lineIndex": 2,
           "charIndex": 2,
           "char": "千",
-          "start": 4.2,
-          "end": 4.55
+          "start": 7.0,
+          "end": 7.35
         },
         {
           "lineIndex": 2,
           "charIndex": 3,
           "char": "里",
-          "start": 4.55,
-          "end": 4.9
+          "start": 7.35,
+          "end": 7.7
         },
         {
           "lineIndex": 2,
           "charIndex": 4,
           "char": "目",
-          "start": 4.9,
-          "end": 5.25
+          "start": 7.7,
+          "end": 8.05
         },
         {
           "lineIndex": 3,
           "charIndex": 0,
           "char": "更",
-          "start": 5.25,
-          "end": 5.6
+          "start": 8.05,
+          "end": 8.4
         },
         {
           "lineIndex": 3,
           "charIndex": 1,
           "char": "上",
-          "start": 5.6,
-          "end": 5.95
+          "start": 8.4,
+          "end": 8.75
         },
         {
           "lineIndex": 3,
           "charIndex": 2,
           "char": "一",
-          "start": 5.95,
-          "end": 6.3
+          "start": 8.75,
+          "end": 9.1
         },
         {
           "lineIndex": 3,
           "charIndex": 3,
           "char": "层",
-          "start": 6.3,
-          "end": 6.65
+          "start": 9.1,
+          "end": 9.45
         },
         {
           "lineIndex": 3,
           "charIndex": 4,
           "char": "楼",
-          "start": 6.65,
-          "end": 7.0
+          "start": 9.45,
+          "end": 9.8
         }
       ]
     },
@@ -4336,203 +4945,238 @@ window.__POEMS_FALLBACK__ = {
         ]
       ],
       "audioFile": "assets/audio/poems/jue-ju.mp3",
-      "audioHash": "a2b8c7b11b4785ec",
+      "audioHash": "1c31c00865ea255b",
       "timestamps": [
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 0,
-          "char": "两",
+          "char": "绝",
           "start": 0.0,
           "end": 0.35
         },
         {
-          "lineIndex": 0,
+          "lineIndex": -2,
           "charIndex": 1,
-          "char": "个",
+          "char": "句",
           "start": 0.35,
           "end": 0.7
         },
         {
-          "lineIndex": 0,
-          "charIndex": 2,
-          "char": "黄",
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
           "start": 0.7,
           "end": 1.05
         },
         {
-          "lineIndex": 0,
-          "charIndex": 3,
-          "char": "鹂",
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
           "start": 1.05,
           "end": 1.4
         },
         {
-          "lineIndex": 0,
-          "charIndex": 4,
-          "char": "鸣",
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
           "start": 1.4,
           "end": 1.75
         },
         {
           "lineIndex": 0,
-          "charIndex": 5,
-          "char": "翠",
+          "charIndex": 0,
+          "char": "两",
           "start": 1.75,
           "end": 2.1
         },
         {
           "lineIndex": 0,
-          "charIndex": 6,
-          "char": "柳",
+          "charIndex": 1,
+          "char": "个",
           "start": 2.1,
           "end": 2.45
         },
         {
-          "lineIndex": 1,
-          "charIndex": 0,
-          "char": "一",
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "黄",
           "start": 2.45,
           "end": 2.8
         },
         {
-          "lineIndex": 1,
-          "charIndex": 1,
-          "char": "行",
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "鹂",
           "start": 2.8,
           "end": 3.15
         },
         {
-          "lineIndex": 1,
-          "charIndex": 2,
-          "char": "白",
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "鸣",
           "start": 3.15,
           "end": 3.5
         },
         {
-          "lineIndex": 1,
-          "charIndex": 3,
-          "char": "鹭",
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "翠",
           "start": 3.5,
           "end": 3.85
         },
         {
-          "lineIndex": 1,
-          "charIndex": 4,
-          "char": "上",
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "柳",
           "start": 3.85,
           "end": 4.2
         },
         {
           "lineIndex": 1,
-          "charIndex": 5,
-          "char": "青",
+          "charIndex": 0,
+          "char": "一",
           "start": 4.2,
           "end": 4.55
         },
         {
           "lineIndex": 1,
-          "charIndex": 6,
-          "char": "天",
+          "charIndex": 1,
+          "char": "行",
           "start": 4.55,
           "end": 4.9
         },
         {
-          "lineIndex": 2,
-          "charIndex": 0,
-          "char": "窗",
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "白",
           "start": 4.9,
           "end": 5.25
         },
         {
-          "lineIndex": 2,
-          "charIndex": 1,
-          "char": "含",
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "鹭",
           "start": 5.25,
           "end": 5.6
         },
         {
-          "lineIndex": 2,
-          "charIndex": 2,
-          "char": "西",
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "上",
           "start": 5.6,
           "end": 5.95
         },
         {
-          "lineIndex": 2,
-          "charIndex": 3,
-          "char": "岭",
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "青",
           "start": 5.95,
           "end": 6.3
         },
         {
-          "lineIndex": 2,
-          "charIndex": 4,
-          "char": "千",
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "天",
           "start": 6.3,
           "end": 6.65
         },
         {
           "lineIndex": 2,
-          "charIndex": 5,
-          "char": "秋",
+          "charIndex": 0,
+          "char": "窗",
           "start": 6.65,
           "end": 7.0
         },
         {
           "lineIndex": 2,
-          "charIndex": 6,
-          "char": "雪",
+          "charIndex": 1,
+          "char": "含",
           "start": 7.0,
           "end": 7.35
         },
         {
-          "lineIndex": 3,
-          "charIndex": 0,
-          "char": "门",
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "西",
           "start": 7.35,
           "end": 7.7
         },
         {
-          "lineIndex": 3,
-          "charIndex": 1,
-          "char": "泊",
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "岭",
           "start": 7.7,
           "end": 8.05
         },
         {
-          "lineIndex": 3,
-          "charIndex": 2,
-          "char": "东",
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "千",
           "start": 8.05,
           "end": 8.4
         },
         {
-          "lineIndex": 3,
-          "charIndex": 3,
-          "char": "吴",
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "秋",
           "start": 8.4,
           "end": 8.75
         },
         {
-          "lineIndex": 3,
-          "charIndex": 4,
-          "char": "万",
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "雪",
           "start": 8.75,
           "end": 9.1
         },
         {
           "lineIndex": 3,
-          "charIndex": 5,
-          "char": "里",
+          "charIndex": 0,
+          "char": "门",
           "start": 9.1,
           "end": 9.45
         },
         {
           "lineIndex": 3,
-          "charIndex": 6,
-          "char": "船",
+          "charIndex": 1,
+          "char": "泊",
           "start": 9.45,
           "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "东",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "吴",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "万",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "里",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "船",
+          "start": 11.2,
+          "end": 11.55
         }
       ]
     },
@@ -4657,6 +5301,192 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/梅花.mp3",
+      "audioHash": "4ddf8fa67cbe9cb2",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "梅",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "花",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "安",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "石",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "墙",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "角",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "数",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "枝",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "梅",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "凌",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "寒",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "独",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "自",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "开",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "遥",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "知",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "是",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "雪",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "为",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "有",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "暗",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "香",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "来",
+          "start": 8.75,
+          "end": 9.1
+        }
       ]
     },
     {
@@ -4811,6 +5641,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/小儿垂钓.mp3",
+      "audioHash": "f731382416e6a019",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "小",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "儿",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "垂",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "钓",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "胡",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "令",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "能",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "蓬",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "头",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "稚",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "子",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "学",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "垂",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "纶",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "侧",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "坐",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "莓",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "苔",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "草",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "映",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "身",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "路",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "人",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "借",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "问",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "遥",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "招",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "手",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "怕",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "得",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "鱼",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "惊",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "不",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "应",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "人",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -4966,6 +6052,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望庐山瀑布.mp3",
+      "audioHash": "bb9c1c805070567a",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "庐",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "山",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "瀑",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "布",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "日",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "照",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "香",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "炉",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "生",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "紫",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "烟",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "遥",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "看",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "瀑",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "布",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "挂",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "前",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "川",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "飞",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "流",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "直",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "下",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "三",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "千",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "尺",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "疑",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "是",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "银",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "河",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "落",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "九",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "天",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -5088,6 +6430,192 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/江雪.mp3",
+      "audioHash": "d957087a381ab6d9",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "江",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "柳",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "宗",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "元",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "千",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "山",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "鸟",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "飞",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "绝",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "万",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "径",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "人",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "踪",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "灭",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "舟",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "蓑",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "笠",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "翁",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "独",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "钓",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "寒",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "江",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "雪",
+          "start": 8.75,
+          "end": 9.1
+        }
       ]
     },
     {
@@ -5210,6 +6738,199 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/夜宿山寺.mp3",
+      "audioHash": "61606fce9d4232ef",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "宿",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "山",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "寺",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "危",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "楼",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "高",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "百",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "尺",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "手",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "可",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "摘",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "星",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "辰",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "不",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "敢",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "高",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "声",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "语",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "恐",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "惊",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "天",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "上",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "人",
+          "start": 9.1,
+          "end": 9.45
+        }
       ]
     },
     {
@@ -5381,6 +7102,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/敕勒歌.mp3",
+      "audioHash": "61699b5bb1f5f971",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "敕",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "勒",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "歌",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "北",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "朝",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "北",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "朝",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "民",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 8,
+          "char": "歌",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "敕",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "勒",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "川",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "阴",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "山",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "下",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "天",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "似",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "穹",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "庐",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "笼",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "盖",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "四",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "野",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "天",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "苍",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "苍",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "野",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "茫",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "茫",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "风",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "吹",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "草",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "低",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "见",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "牛",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "羊",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -5536,6 +7513,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/村居.mp3",
+      "audioHash": "3acc5e2ced6b9cf3",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "村",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "居",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "高",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "鼎",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "草",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "长",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "莺",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "飞",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "二",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "月",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "天",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "拂",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "堤",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "杨",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "柳",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "醉",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "春",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "烟",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "儿",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "童",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "散",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "学",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "归",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "来",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "早",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "忙",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "趁",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "东",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "风",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "放",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "纸",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "鸢",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -5691,6 +7903,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/咏柳.mp3",
+      "audioHash": "bcdcce5c91669db0",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "咏",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "柳",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "贺",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "知",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "章",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "碧",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "玉",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "妆",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "成",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "一",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "树",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "高",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "万",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "条",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "垂",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "下",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "绿",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "丝",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "绦",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "不",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "知",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "细",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "叶",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "谁",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "裁",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "出",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "二",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "月",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "春",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "风",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "似",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "剪",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "刀",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -5845,6 +8299,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/晓出净慈寺送林子方.mp3",
+      "audioHash": "8b72e18904df6b74",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "晓",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "出",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "净",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "慈",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "寺",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "送",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "林",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "子",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "方",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杨",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "万",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "里",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "毕",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "竟",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "西",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "湖",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "六",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "月",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "中",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "风",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "光",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "不",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "与",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "四",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "时",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "同",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "接",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "天",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "莲",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "叶",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "穷",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "碧",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "映",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "日",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "荷",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "花",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "别",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "样",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "红",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -5967,6 +8712,199 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/悯农-其一.mp3",
+      "audioHash": "3a4638cd231a67e9",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "悯",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "农",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "其",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "一",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "绅",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "春",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "种",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "一",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "粒",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "粟",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "秋",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "收",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "万",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "颗",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "子",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "四",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "海",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "无",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "闲",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "田",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "农",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "夫",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "犹",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "饿",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "死",
+          "start": 9.1,
+          "end": 9.45
+        }
       ]
     },
     {
@@ -6089,6 +9027,213 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/舟夜书所见.mp3",
+      "audioHash": "241de18d70a0b4ee",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "舟",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "书",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "所",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "见",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "查",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "慎",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "行",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "月",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "黑",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "见",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "渔",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "灯",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "光",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "一",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "点",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "萤",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "微",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "微",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "风",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "簇",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "浪",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "散",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "作",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "满",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "河",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "星",
+          "start": 9.8,
+          "end": 10.15
+        }
       ]
     },
     {
@@ -6212,6 +9357,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/赋得古原草送别-节选.mp3",
+      "audioHash": "6a1dbf4e7dc42a21",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "赋",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "得",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "古",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "原",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "草",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "送",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "别",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "节",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "选",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "白",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "居",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "易",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "离",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "离",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "原",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "上",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "草",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "一",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "岁",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "一",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "枯",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "荣",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "野",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "火",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "烧",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "不",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "尽",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "春",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "风",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "吹",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "又",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "生",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -6334,6 +9714,220 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-迟日江山丽.mp3",
+      "audioHash": "11dbc036b1b7811d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "迟",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "日",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "江",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "山",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "丽",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "迟",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "日",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "江",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "山",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "丽",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "春",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "风",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "花",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "草",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "香",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "泥",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "融",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "飞",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "燕",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "子",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "沙",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "暖",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "睡",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "鸳",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "鸯",
+          "start": 10.15,
+          "end": 10.5
+        }
       ]
     },
     {
@@ -6488,6 +10082,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/早发白帝城.mp3",
+      "audioHash": "f1fe17ac39cbb4bf",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "早",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "发",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "白",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "帝",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "城",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "朝",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "辞",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "白",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "帝",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "彩",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "云",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "间",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "千",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "里",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "江",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "陵",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "一",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "日",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "还",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "两",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "岸",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "猿",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "声",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "啼",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "不",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "住",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "轻",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "舟",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "已",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "过",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "万",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "重",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "山",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -6610,6 +10460,185 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/所见.mp3",
+      "audioHash": "55f0b9acd85de2eb",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "所",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "见",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "袁",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "枚",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "牧",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "童",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "骑",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "黄",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "牛",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "歌",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "声",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "振",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "林",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "樾",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "意",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "欲",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "捕",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "鸣",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "蝉",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "忽",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "然",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "闭",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "口",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "立",
+          "start": 8.4,
+          "end": 8.75
+        }
       ]
     },
     {
@@ -6764,6 +10793,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/山行.mp3",
+      "audioHash": "97d717989d502e4d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "山",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "行",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "牧",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "远",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "上",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "寒",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "山",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "石",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "径",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "斜",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "白",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "云",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "生",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "处",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "有",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "人",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "家",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "停",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "车",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "坐",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "爱",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "枫",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "林",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "晚",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "霜",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "叶",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "红",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "于",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "二",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "月",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "花",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -6918,6 +11182,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/赠刘景文.mp3",
+      "audioHash": "b84e95874629ac08",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "赠",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "刘",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "景",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "文",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "荷",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "尽",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "已",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "无",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "擎",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "雨",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "盖",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "菊",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "残",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "犹",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "有",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "傲",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "霜",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "枝",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "一",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "年",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "好",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "景",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "君",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "须",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "记",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "最",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "是",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "橙",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "黄",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "橘",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "绿",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "时",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -7072,6 +11585,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/夜书所见.mp3",
+      "audioHash": "da8c32b453d5828e",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "书",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "所",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "见",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "叶",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "绍",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "翁",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "萧",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "萧",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "梧",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "叶",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "送",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "寒",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "声",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "江",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "上",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "秋",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "风",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "动",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "客",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "情",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "知",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "有",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "儿",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "童",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "挑",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "促",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "织",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "深",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "篱",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "落",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "一",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "灯",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "明",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -7226,6 +11995,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望天门山.mp3",
+      "audioHash": "4e898559f9186946",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "天",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "门",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "山",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "天",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "门",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "中",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "断",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "楚",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "江",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "开",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "碧",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "水",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "东",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "流",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "至",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "此",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "回",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "两",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "岸",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "青",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "山",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "相",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "对",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "出",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "帆",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "一",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "片",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "日",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "边",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -7380,6 +12398,276 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/饮湖上初晴后雨.mp3",
+      "audioHash": "b17bb47c3cf99e7d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "饮",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "湖",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "上",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "初",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "晴",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "后",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "雨",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "水",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "光",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "潋",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "滟",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "晴",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "方",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "好",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "山",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "色",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "空",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "蒙",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "雨",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "亦",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "奇",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "欲",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "把",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "西",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "湖",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "比",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "西",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "子",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "淡",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "妆",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "浓",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "抹",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "总",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "相",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "宜",
+          "start": 12.95,
+          "end": 13.3
+        }
       ]
     },
     {
@@ -7534,6 +12822,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望洞庭.mp3",
+      "audioHash": "437fa33029a427cd",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "洞",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "庭",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "刘",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "禹",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "锡",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "湖",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "光",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "秋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "月",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "两",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "相",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "和",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "潭",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "面",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "无",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "风",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "镜",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "未",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "磨",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "遥",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "望",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "洞",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "庭",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "山",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "水",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "翠",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "白",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "银",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "盘",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "里",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "一",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "青",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "螺",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -7688,6 +13225,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/采莲曲.mp3",
+      "audioHash": "604d82056f3d23c8",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "采",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "莲",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "曲",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "昌",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "龄",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "荷",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "叶",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "罗",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "裙",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "一",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "色",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "裁",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "芙",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "蓉",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "向",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "脸",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "两",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "边",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "开",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "乱",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "入",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "池",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "中",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "看",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "不",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "见",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "闻",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "歌",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "始",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "觉",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "有",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "人",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -7842,6 +13628,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/元日.mp3",
+      "audioHash": "e01e1dd4933ce8c0",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "元",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "日",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "安",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "石",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "爆",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "竹",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "声",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "中",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "一",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "岁",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "除",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "春",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "风",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "送",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "暖",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "入",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "屠",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "苏",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "千",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "门",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "万",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "户",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "曈",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "曈",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "日",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "总",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "把",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "新",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "桃",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "换",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "旧",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "符",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -7996,6 +14024,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/清明.mp3",
+      "audioHash": "fcc10ef6d1aee362",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "清",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "明",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "牧",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "清",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "明",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "时",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "节",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "雨",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "纷",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "纷",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "路",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "上",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "行",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "人",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "欲",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "断",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "魂",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "借",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "问",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "酒",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "家",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "何",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "处",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "有",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "牧",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "童",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "遥",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "指",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "杏",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "花",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "村",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -8150,6 +14413,290 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/九月九日忆山东兄弟.mp3",
+      "audioHash": "0b16bc5a8b0f0ead",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "九",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "月",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "九",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "日",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "忆",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "山",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "东",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "兄",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "弟",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "独",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "在",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "异",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "乡",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "为",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "异",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "客",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "每",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "逢",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "佳",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "节",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "倍",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "思",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "亲",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "遥",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "知",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "兄",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "弟",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "登",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "高",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "处",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "遍",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "插",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "茱",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "萸",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "少",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "一",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "人",
+          "start": 13.65,
+          "end": 14.0
+        }
       ]
     },
     {
@@ -8304,6 +14851,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/滁州西涧.mp3",
+      "audioHash": "64d6c2ec9801e273",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "滁",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "州",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "西",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "涧",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "韦",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "应",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "物",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "独",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "怜",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "幽",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "草",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "涧",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "边",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "生",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "上",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "有",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "鹂",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "深",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "树",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "鸣",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "潮",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "带",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "晚",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "来",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "急",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "野",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "渡",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "无",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "人",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "舟",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "自",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "横",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -8458,6 +15261,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/惠崇春江晚景.mp3",
+      "audioHash": "3ee3e84981576214",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "惠",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "崇",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "春",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "江",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "晚",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "景",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "竹",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "外",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "桃",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "花",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "三",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "两",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "枝",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "春",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "江",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "水",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "暖",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "鸭",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "先",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "知",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "蒌",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "蒿",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "满",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "地",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "芦",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "芽",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "短",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "正",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "是",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "河",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "豚",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "欲",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "上",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "时",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -8612,6 +15678,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/三衢道中.mp3",
+      "audioHash": "a60c4bf16abe17e9",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "三",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "衢",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "道",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "中",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "曾",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "几",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "梅",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "子",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "时",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "日",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "日",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "晴",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "小",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "溪",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "泛",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "尽",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "却",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "山",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "行",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "绿",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "阴",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "减",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "来",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "时",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "路",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "添",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "得",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "鹂",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "四",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "五",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "声",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -8769,6 +16084,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/忆江南.mp3",
+      "audioHash": "b92a4c6a735cf4de",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "忆",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "江",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "南",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "白",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "居",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "易",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "江",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "南",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "好",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "风",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "景",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "旧",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "曾",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "谙",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "日",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "出",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "江",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "花",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "红",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "胜",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "火",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "春",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "来",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "江",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "水",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "绿",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "如",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "蓝",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "能",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "不",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "忆",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "江",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "南",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -8923,6 +16480,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/大林寺桃花.mp3",
+      "audioHash": "b64285769b44ed2a",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "大",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "林",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "寺",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "桃",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "花",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "白",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "居",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "易",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "人",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "间",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "四",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "月",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "芳",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "菲",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "尽",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "山",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "寺",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "桃",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "花",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "始",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "盛",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "开",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "长",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "恨",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "春",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "归",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "觅",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "处",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "知",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "转",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "入",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "此",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "中",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -9045,6 +16865,206 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/独坐敬亭山.mp3",
+      "audioHash": "ef64531227039ab8",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "独",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "坐",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "敬",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "亭",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "山",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "众",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "鸟",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "高",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "飞",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "尽",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "云",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "独",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "去",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "闲",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "相",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "看",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "两",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "不",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "厌",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "只",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "有",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "敬",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "亭",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "山",
+          "start": 9.45,
+          "end": 9.8
+        }
       ]
     },
     {
@@ -9199,6 +17219,276 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/芙蓉楼送辛渐.mp3",
+      "audioHash": "a006ebdeed17ddb7",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "芙",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "蓉",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "楼",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "送",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "辛",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "渐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "昌",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "龄",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "寒",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "雨",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "连",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "江",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "入",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "吴",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "平",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "明",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "送",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "客",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "楚",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "山",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "孤",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "洛",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "阳",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "亲",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "友",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "如",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "相",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "问",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "一",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "片",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "冰",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "心",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "在",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "玉",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "壶",
+          "start": 12.95,
+          "end": 13.3
+        }
       ]
     },
     {
@@ -9321,6 +17611,227 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/塞下曲-月黑雁飞高.mp3",
+      "audioHash": "2fed8044b9d40934",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "塞",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "下",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "曲",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "月",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "黑",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "雁",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "飞",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "高",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "卢",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "纶",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "月",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "黑",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "雁",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "飞",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "高",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "单",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "于",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "夜",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "遁",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "逃",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "欲",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "将",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "轻",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "骑",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "逐",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "大",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "满",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "弓",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "刀",
+          "start": 10.5,
+          "end": 10.85
+        }
       ]
     },
     {
@@ -9475,6 +17986,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/墨梅.mp3",
+      "audioHash": "037d0c00e20c9cc9",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "墨",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "梅",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "元",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "冕",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "我",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "家",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "洗",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "砚",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "池",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "头",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "树",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "朵",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "朵",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "花",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "开",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "淡",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "墨",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "痕",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "不",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "要",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "人",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "夸",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "好",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "颜",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "色",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "只",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "留",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "清",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "气",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "满",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "乾",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "坤",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -9629,6 +18375,276 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/宿新市徐公店.mp3",
+      "audioHash": "d819d30501d91970",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "宿",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "新",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "市",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "徐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "公",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "店",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杨",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "万",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "里",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "篱",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "落",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "疏",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "疏",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "一",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "径",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "深",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "树",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "头",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "新",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "绿",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "未",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "成",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "阴",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "儿",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "童",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "急",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "走",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "追",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "黄",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "蝶",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "飞",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "入",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "菜",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "花",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "无",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "处",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "寻",
+          "start": 12.95,
+          "end": 13.3
+        }
       ]
     },
     {
@@ -9783,6 +18799,304 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/四时田园杂兴-其二十五.mp3",
+      "audioHash": "edb9a313e782365a",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "四",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "时",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "田",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "园",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "杂",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "兴",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "其",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "二",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "十",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "五",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "范",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "成",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "大",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "梅",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "子",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "金",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "黄",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "杏",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "子",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "肥",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "麦",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "花",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "雪",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "白",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "菜",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "花",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "稀",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "日",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "长",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "篱",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "落",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "人",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "过",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "惟",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "有",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "蜻",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "蜓",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "蛱",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "蝶",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "飞",
+          "start": 14.35,
+          "end": 14.7
+        }
       ]
     },
     {
@@ -10037,6 +19351,395 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/清平乐-村居.mp3",
+      "audioHash": "01084f3e688cb50f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "清",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "平",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "乐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "村",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "居",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "辛",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "弃",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "疾",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "茅",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "檐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "低",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "小",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "溪",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "上",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "青",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "青",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "草",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "醉",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "里",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "吴",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "音",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "相",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "媚",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "好",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "白",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "发",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "谁",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "家",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "翁",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "媪",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "大",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "儿",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "锄",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "豆",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "溪",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "东",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "中",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "儿",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "正",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "织",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "鸡",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 5,
+          "char": "笼",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "最",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "喜",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "小",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "儿",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "亡",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "赖",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "溪",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "头",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "卧",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "剥",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "莲",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 5,
+          "char": "蓬",
+          "start": 18.9,
+          "end": 19.25
+        }
       ]
     },
     {
@@ -10159,6 +19862,185 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/鹿柴.mp3",
+      "audioHash": "7247fed4cdbc98ff",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "鹿",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "柴",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "空",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "山",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "不",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "见",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "人",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "但",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "闻",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "人",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "语",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "响",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "返",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "景",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "入",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "深",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "林",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "复",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "照",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "青",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "苔",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "上",
+          "start": 8.4,
+          "end": 8.75
+        }
       ]
     },
     {
@@ -10313,6 +20195,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/暮江吟.mp3",
+      "audioHash": "6e518f3a1b6a4d8e",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "暮",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "江",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "吟",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "白",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "居",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "易",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "一",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "道",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "残",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "阳",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "铺",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "水",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "中",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "半",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "江",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "瑟",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "瑟",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "半",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "江",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "红",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "可",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "怜",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "九",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "月",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "初",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "三",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "夜",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "露",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "似",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "真",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "珠",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "月",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "似",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "弓",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -10467,6 +20598,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/题西林壁.mp3",
+      "audioHash": "3cdddc1d2c62d9e8",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "题",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "西",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "林",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "壁",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "横",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "看",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "成",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "岭",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "侧",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "成",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "峰",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "远",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "近",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "高",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "低",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "各",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "不",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "同",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "不",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "识",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "庐",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "山",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "真",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "面",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "目",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "只",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "缘",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "身",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "在",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "此",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "山",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "中",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -10621,6 +21001,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/雪梅.mp3",
+      "audioHash": "a92a114c6712943f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "雪",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "梅",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "卢",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "钺",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "梅",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "争",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "春",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "未",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "肯",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "降",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "骚",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "人",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "阁",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "笔",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "费",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "评",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "章",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "梅",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "须",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "逊",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "雪",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "三",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "分",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "白",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "雪",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "却",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "输",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "梅",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "一",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "段",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "香",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -10775,6 +21390,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/嫦娥.mp3",
+      "audioHash": "ae281b99f7b1a7d8",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "嫦",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "娥",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "商",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "隐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "云",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "母",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "屏",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "风",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "烛",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "影",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "深",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "长",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "河",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "渐",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "落",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "晓",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "星",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "沉",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "嫦",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "娥",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "应",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "悔",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "偷",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "灵",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "药",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "碧",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "海",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "青",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "天",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "夜",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "心",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -10929,6 +21786,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/出塞.mp3",
+      "audioHash": "23b39a36800518bf",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "出",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "塞",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "昌",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "龄",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "秦",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "时",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "明",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "月",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "汉",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "时",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "关",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "万",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "里",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "长",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "征",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "人",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "未",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "还",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "但",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "使",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "龙",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "城",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "飞",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "将",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "在",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "教",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "胡",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "马",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "度",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "阴",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "山",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -11083,6 +22182,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/凉州词-葡萄美酒夜光杯.mp3",
+      "audioHash": "21021d51c3ac2b33",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "凉",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "州",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "词",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "葡",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "萄",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "美",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "酒",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "夜",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "光",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "杯",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "翰",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "葡",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "萄",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "美",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "酒",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "光",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "杯",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "欲",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "饮",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "琵",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "琶",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "马",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "上",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "催",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "醉",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "卧",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "沙",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "场",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "君",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "莫",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "笑",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "古",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "来",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "征",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "战",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "几",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "人",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "回",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -11205,6 +22595,206 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/夏日绝句.mp3",
+      "audioHash": "161e10f21940ecea",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "夏",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "日",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "绝",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "句",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "清",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "照",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "生",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "当",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "作",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "人",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "杰",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "死",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "亦",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "为",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "鬼",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "雄",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "至",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "今",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "思",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "项",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "羽",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "肯",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "过",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "江",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "东",
+          "start": 9.45,
+          "end": 9.8
+        }
       ]
     },
     {
@@ -11359,6 +22949,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/别董大.mp3",
+      "audioHash": "514fa3784838e616",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "别",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "董",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "大",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "高",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "适",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "千",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "里",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "云",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "白",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "日",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "曛",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "北",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "风",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "吹",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "雁",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "雪",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "纷",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "纷",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "莫",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "愁",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "前",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "路",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "知",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "己",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "天",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "下",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "谁",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "人",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "不",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "识",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "君",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -11513,6 +23345,234 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/蜂.mp3",
+      "audioHash": "86998ca1748d9dc0",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "蜂",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "罗",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "隐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "不",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "论",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "平",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "地",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "与",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "山",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "尖",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "无",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "限",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "风",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "光",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "尽",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "被",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "占",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "采",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "得",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "百",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "花",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "成",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "蜜",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "后",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "为",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "谁",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "辛",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "苦",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "为",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "谁",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "甜",
+          "start": 10.85,
+          "end": 11.2
+        }
       ]
     },
     {
@@ -11667,6 +23727,283 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/延安-我把你追寻.mp3",
+      "audioHash": "679baeae2e05a8ae",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "延",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "安",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "我",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "把",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "你",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "追",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "寻",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "孟",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "浩",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "然",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "故",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "人",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "西",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "辞",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "黄",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "鹤",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "楼",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "烟",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "花",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "三",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "月",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "下",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "扬",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "州",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "帆",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "远",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "影",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "碧",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "空",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "尽",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "唯",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "见",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "长",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "江",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "天",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "际",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "流",
+          "start": 13.3,
+          "end": 13.65
+        }
       ]
     },
     {
@@ -11913,6 +24250,388 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/卜算子-咏梅.mp3",
+      "audioHash": "d778cf8d72c1ed07",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "卜",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "算",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "子",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "咏",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "梅",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "现",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "代",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "毛",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "泽",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "东",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "风",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "雨",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "送",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "春",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "归",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "飞",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "迎",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "春",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "到",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "已",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "是",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "悬",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "崖",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "百",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "丈",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "冰",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "犹",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "有",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "花",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "枝",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "俏",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "俏",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "也",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "不",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "争",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "春",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "只",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "把",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "春",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "来",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "报",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "待",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "到",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "山",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "花",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "烂",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "漫",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "时",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "她",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "在",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "丛",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "中",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "笑",
+          "start": 18.55,
+          "end": 18.9
+        }
       ]
     },
     {
@@ -12067,6 +24786,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/观书有感-其一.mp3",
+      "audioHash": "3f3b49531ced6382",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "观",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "书",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "有",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "感",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "其",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "一",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "朱",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "熹",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "半",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "亩",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "方",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "塘",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "一",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "鉴",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "开",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "天",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "光",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "云",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "影",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "共",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "徘",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "徊",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "问",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "渠",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "那",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "得",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "清",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "如",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "许",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "为",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "有",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "源",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "头",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "活",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "水",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -12221,6 +25203,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/示儿.mp3",
+      "audioHash": "66045093ec62a76b",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "示",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "儿",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "陆",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "游",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "死",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "去",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "元",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "知",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "万",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "事",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "空",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "但",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "悲",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "不",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "见",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "九",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "州",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "同",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "王",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "师",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "北",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "定",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "中",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "原",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "日",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "家",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "祭",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "无",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "忘",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "告",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "乃",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "翁",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -12375,6 +25592,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/题临安邸.mp3",
+      "audioHash": "56a2d151daf7778d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "题",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "临",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "安",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "邸",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "林",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "升",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "山",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "外",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "青",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "山",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "楼",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "外",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "楼",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "西",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "湖",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "歌",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "舞",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "几",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "时",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "休",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "暖",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "风",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "熏",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "得",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "游",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "人",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "醉",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "直",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "把",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "杭",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "州",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "作",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "汴",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "州",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -12529,6 +25995,311 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/己亥杂诗-九州生气恃风雷.mp3",
+      "audioHash": "f70ab8beb5cae350",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "己",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "亥",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "杂",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "诗",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "九",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "州",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "生",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "气",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "恃",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "风",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "雷",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "龚",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "自",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "珍",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "九",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "州",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "生",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "气",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "恃",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "风",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "雷",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "万",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "马",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "齐",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "喑",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "究",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "可",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "哀",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "我",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "劝",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "天",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "公",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "重",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "抖",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "擞",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "拘",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "一",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "格",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "降",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "人",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "才",
+          "start": 14.7,
+          "end": 15.05
+        }
       ]
     },
     {
@@ -12651,6 +26422,185 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/蝉.mp3",
+      "audioHash": "785d24e141306e1b",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "蝉",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "虞",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "世",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "南",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "垂",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "緌",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "饮",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "清",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "露",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "流",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "响",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "出",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "疏",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "桐",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "居",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "高",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "声",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "自",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "远",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "非",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "是",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "藉",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "秋",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "风",
+          "start": 8.4,
+          "end": 8.75
+        }
       ]
     },
     {
@@ -12805,6 +26755,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/乞巧.mp3",
+      "audioHash": "ad4f08f9cdef9aca",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "乞",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "巧",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "林",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "杰",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "七",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "夕",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "今",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "宵",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "看",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "碧",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "霄",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "牵",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "牛",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "织",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "女",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "渡",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "河",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "桥",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "家",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "家",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "乞",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "巧",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "望",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "秋",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "月",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "穿",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "尽",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "红",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "丝",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "几",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "万",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "条",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -13035,6 +27220,339 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/山居秋暝.mp3",
+      "audioHash": "6bfb12b7a34210b6",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "山",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "居",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "秋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "暝",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "空",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "山",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "新",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "后",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "天",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "气",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "晚",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "来",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "秋",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "明",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "月",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "松",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "间",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "照",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "清",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "泉",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "石",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "上",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "流",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "竹",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "喧",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "归",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "浣",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "女",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "莲",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "动",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "下",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "渔",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "舟",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "随",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "意",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "春",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "芳",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "歇",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "王",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "孙",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "自",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "可",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "留",
+          "start": 16.1,
+          "end": 16.45
+        }
       ]
     },
     {
@@ -13189,6 +27707,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/枫桥夜泊.mp3",
+      "audioHash": "0ed5306d3d658cb1",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "枫",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "桥",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "夜",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "泊",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "张",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "继",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "月",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "落",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "乌",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "啼",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "霜",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "满",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "天",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "江",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "枫",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "渔",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "火",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "对",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "愁",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "眠",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "姑",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "苏",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "城",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "外",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "寒",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "山",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "寺",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "半",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "钟",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "声",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "到",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "客",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "船",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -13399,6 +28166,318 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/长相思.mp3",
+      "audioHash": "3f568cd8316ceb23",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "长",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "相",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "思",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "纳",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "兰",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "性",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "德",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "山",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "一",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "程",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "水",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "一",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "程",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "身",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "向",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "榆",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "关",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "那",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "畔",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "行",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "深",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "千",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "帐",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "灯",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "风",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "一",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "更",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "雪",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "一",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "更",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "聒",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "碎",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "乡",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "心",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "梦",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "不",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 6,
+          "char": "成",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "故",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "园",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "无",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "此",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "声",
+          "start": 15.05,
+          "end": 15.4
+        }
       ]
     },
     {
@@ -13554,6 +28633,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/渔歌子.mp3",
+      "audioHash": "b9d43e7d412ebcff",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "渔",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "歌",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "子",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "张",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "志",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "和",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "西",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "塞",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "山",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "前",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "白",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "鹭",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "飞",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "桃",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "花",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "流",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "水",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "鳜",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "鱼",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "肥",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "青",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "箬",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "笠",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "绿",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "蓑",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "衣",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "斜",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "风",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "细",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "不",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "须",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "归",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -13708,6 +29029,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/稚子弄冰.mp3",
+      "audioHash": "04fed0725ae2de15",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "稚",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "子",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "弄",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "冰",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杨",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "万",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "里",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "稚",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "子",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "金",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "盆",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "脱",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "晓",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "冰",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "彩",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "丝",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "穿",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "取",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "当",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "银",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "钲",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "敲",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "成",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "玉",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "磬",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "穿",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "林",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "响",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "忽",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "作",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "玻",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "璃",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "碎",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "地",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "声",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -13862,6 +29439,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/村晚.mp3",
+      "audioHash": "69c4b6f218ff8b59",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "村",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "晚",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "雷",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "震",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "草",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "满",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "池",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "塘",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "水",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "满",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "陂",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "山",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "衔",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "落",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "日",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "浸",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "寒",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "漪",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "牧",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "童",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "归",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "去",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "横",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "牛",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "背",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "短",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "笛",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "无",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "腔",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "信",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "口",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "吹",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -14016,6 +29828,304 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/四时田园杂兴-其三十一.mp3",
+      "audioHash": "74eb9f5933a07584",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "四",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "时",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "田",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "园",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "杂",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "兴",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "其",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "三",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "十",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "一",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "范",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "成",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "大",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "昼",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "出",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "耘",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "田",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "绩",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "麻",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "村",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "庄",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "儿",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "女",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "各",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "当",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "家",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "童",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "孙",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "未",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "解",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "供",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "耕",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "织",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "也",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "傍",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "桑",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "阴",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "学",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "种",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "瓜",
+          "start": 14.35,
+          "end": 14.7
+        }
       ]
     },
     {
@@ -14192,6 +30302,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/游子吟.mp3",
+      "audioHash": "45e696bc4eb79518",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "游",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "子",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "吟",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "孟",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "郊",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "慈",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "母",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "手",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "中",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "线",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "游",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "子",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "身",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "上",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "衣",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "临",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "行",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "密",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "密",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "缝",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "意",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "恐",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "迟",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "迟",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "归",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "谁",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "言",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "寸",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "草",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "心",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "报",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "得",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "三",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "春",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "晖",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -14346,6 +30712,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/从军行.mp3",
+      "audioHash": "b26ee6db769f1c79",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "从",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "军",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "行",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "昌",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "龄",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "青",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "海",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "长",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "云",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "暗",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "雪",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "山",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "城",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "遥",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "望",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "玉",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "门",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "关",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "黄",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "沙",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "百",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "战",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "穿",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "金",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "甲",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "破",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "楼",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "兰",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "终",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "不",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "还",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -14500,6 +31115,304 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/秋夜将晓出篱门迎凉有感.mp3",
+      "audioHash": "d7dff8b56773ab70",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "秋",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "将",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "晓",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "出",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "篱",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "门",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "迎",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "凉",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "有",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "感",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "陆",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "游",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "三",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "万",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "里",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "河",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "东",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "入",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "海",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "五",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "千",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "仞",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "岳",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "上",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "摩",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "天",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "遗",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "民",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "泪",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "尽",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "胡",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "尘",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "里",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "南",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "望",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "王",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "师",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "又",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "一",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "年",
+          "start": 14.35,
+          "end": 14.7
+        }
       ]
     },
     {
@@ -14794,6 +31707,479 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/闻官军收河南河北.mp3",
+      "audioHash": "748291c51c00a720",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "闻",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "官",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "军",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "收",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "河",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "南",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "河",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "北",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "剑",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "外",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "忽",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "传",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "收",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "蓟",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "北",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "初",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "闻",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "涕",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "泪",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "满",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "衣",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "裳",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "却",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "看",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "妻",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "子",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "愁",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "何",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "在",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "漫",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "卷",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "诗",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "书",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "喜",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "欲",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "狂",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "白",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "日",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "放",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "歌",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "须",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "纵",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 6,
+          "char": "酒",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "青",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "春",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "作",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "伴",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "好",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 5,
+          "char": "还",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 6,
+          "char": "乡",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "即",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "从",
+          "start": 18.9,
+          "end": 19.25
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "巴",
+          "start": 19.25,
+          "end": 19.6
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "峡",
+          "start": 19.6,
+          "end": 19.95
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "穿",
+          "start": 19.95,
+          "end": 20.3
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "巫",
+          "start": 20.3,
+          "end": 20.65
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "峡",
+          "start": 20.65,
+          "end": 21.0
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "便",
+          "start": 21.0,
+          "end": 21.35
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "下",
+          "start": 21.35,
+          "end": 21.7
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "襄",
+          "start": 21.7,
+          "end": 22.05
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "阳",
+          "start": 22.05,
+          "end": 22.4
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "向",
+          "start": 22.4,
+          "end": 22.75
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 5,
+          "char": "洛",
+          "start": 22.75,
+          "end": 23.1
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 6,
+          "char": "阳",
+          "start": 23.1,
+          "end": 23.45
+        }
       ]
     },
     {
@@ -14948,6 +32334,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/乡村四月.mp3",
+      "audioHash": "80d05116188aaa9d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "乡",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "村",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "四",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "月",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "翁",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "卷",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "绿",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "遍",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "山",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "原",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "白",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "满",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "川",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "子",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "规",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "声",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "里",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "雨",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "如",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "烟",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "乡",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "村",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "四",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "月",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "闲",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "人",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "少",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "才",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "了",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "蚕",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "桑",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "又",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "插",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "田",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -15102,6 +32737,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/送元二使安西.mp3",
+      "audioHash": "cbd1295c19c7bf38",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "送",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "元",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "二",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "使",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "安",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "西",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "渭",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "城",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "朝",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "浥",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "轻",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "尘",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "客",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "舍",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "青",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "青",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "柳",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "色",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "新",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "劝",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "君",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "更",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "尽",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "一",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "杯",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "酒",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "西",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "出",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "阳",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "关",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "无",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "故",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "人",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -15224,6 +33122,192 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/鸟鸣涧.mp3",
+      "audioHash": "d56f95112a7ff978",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "鸟",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "鸣",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "涧",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "人",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "闲",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "桂",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "花",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "落",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "静",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "春",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "山",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "空",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "月",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "出",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "惊",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "山",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "鸟",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "时",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "鸣",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "春",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "涧",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "中",
+          "start": 8.75,
+          "end": 9.1
+        }
       ]
     },
     {
@@ -15346,6 +33430,206 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/宿建德江.mp3",
+      "audioHash": "ac3602bf2c7bea61",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "宿",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "建",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "德",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "江",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "孟",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "浩",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "然",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "移",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "舟",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "泊",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "烟",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "渚",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "日",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "暮",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "客",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "愁",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "新",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "野",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "旷",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "天",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "低",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "树",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "江",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "清",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "月",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "近",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "人",
+          "start": 9.45,
+          "end": 9.8
+        }
       ]
     },
     {
@@ -15500,6 +33784,304 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/六月二十七日望湖楼醉书.mp3",
+      "audioHash": "5668ea21d13fd282",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "六",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "月",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "二",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "十",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "七",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "日",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "望",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "湖",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "楼",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "醉",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "书",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "黑",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "云",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "翻",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "墨",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "未",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "遮",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "山",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "白",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "雨",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "跳",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "珠",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "乱",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "入",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "船",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "卷",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "地",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "风",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "来",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "忽",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "吹",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "散",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "望",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "湖",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "楼",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "下",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "水",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "如",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "天",
+          "start": 14.35,
+          "end": 14.7
+        }
       ]
     },
     {
@@ -15770,6 +34352,451 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/西江月-夜行黄沙道中.mp3",
+      "audioHash": "d7103ebc9f0e0aa3",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "西",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "江",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "月",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "行",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "黄",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "沙",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "道",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "中",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "辛",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "弃",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "疾",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "明",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "月",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "别",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "枝",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "惊",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "鹊",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "清",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "风",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "半",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "夜",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "鸣",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "蝉",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "稻",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "花",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "香",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "里",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "说",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "丰",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "年",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "听",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "取",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "蛙",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "声",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "一",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "片",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "七",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "八",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "个",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "星",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "天",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "外",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "两",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "三",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "点",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "山",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 5,
+          "char": "前",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "旧",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "时",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "茅",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "店",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "社",
+          "start": 18.9,
+          "end": 19.25
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "林",
+          "start": 19.25,
+          "end": 19.6
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "边",
+          "start": 19.6,
+          "end": 19.95
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "路",
+          "start": 19.95,
+          "end": 20.3
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "转",
+          "start": 20.3,
+          "end": 20.65
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "溪",
+          "start": 20.65,
+          "end": 21.0
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "桥",
+          "start": 21.0,
+          "end": 21.35
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "忽",
+          "start": 21.35,
+          "end": 21.7
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 5,
+          "char": "见",
+          "start": 21.7,
+          "end": 22.05
+        }
       ]
     },
     {
@@ -16000,6 +35027,346 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/过故人庄.mp3",
+      "audioHash": "8e9d3d3624501436",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "过",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "故",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "人",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "庄",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "孟",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "浩",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "然",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "故",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "人",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "具",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "鸡",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "黍",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "邀",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "我",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "至",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "田",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "家",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "绿",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "树",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "村",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "边",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "合",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "青",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "山",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "郭",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "外",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "斜",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "开",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "轩",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "面",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "场",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "圃",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "把",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "酒",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "话",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "桑",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "麻",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "待",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "到",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "重",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "阳",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "日",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "还",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "来",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "就",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "菊",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "花",
+          "start": 16.45,
+          "end": 16.8
+        }
       ]
     },
     {
@@ -16154,6 +35521,304 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/浪淘沙-九曲黄河万里沙.mp3",
+      "audioHash": "bc6c38daebf29dd6",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "浪",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "淘",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "沙",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "九",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "曲",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "黄",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "河",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "万",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "里",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "沙",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "刘",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "禹",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "锡",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "九",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "曲",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "河",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "万",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "里",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "沙",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "浪",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "淘",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "风",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "簸",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "自",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "天",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "涯",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "如",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "今",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "直",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "上",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "银",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "河",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "去",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "同",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "到",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "牵",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "牛",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "织",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "女",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "家",
+          "start": 14.35,
+          "end": 14.7
+        }
       ]
     },
     {
@@ -16308,6 +35973,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/江南春.mp3",
+      "audioHash": "661b99fa92318c63",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "江",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "南",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "春",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "牧",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "千",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "里",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "莺",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "啼",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "绿",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "映",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "红",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "水",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "村",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "山",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "郭",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "酒",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "旗",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "风",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "南",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "朝",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "四",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "百",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "八",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "十",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "寺",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "多",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "少",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "楼",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "台",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "烟",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "雨",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "中",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -16462,6 +36369,276 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/书湖阴先生壁.mp3",
+      "audioHash": "47ab216af667d7e4",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "书",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "湖",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "阴",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "先",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "生",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "壁",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "安",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "石",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "茅",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "檐",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "长",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "扫",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "净",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "无",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "苔",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "花",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "木",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "成",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "畦",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "手",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "自",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "栽",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "一",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "水",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "护",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "田",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "将",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "绿",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "绕",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "两",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "山",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "排",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "闼",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "送",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "青",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 12.95,
+          "end": 13.3
+        }
       ]
     },
     {
@@ -16616,6 +36793,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/春日.mp3",
+      "audioHash": "bc59d546d648874e",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "日",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "朱",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "熹",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "胜",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "日",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "寻",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "芳",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "泗",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "水",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "滨",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "无",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "边",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "光",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "景",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "一",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "时",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "新",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "等",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "闲",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "识",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "得",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "东",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "风",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "面",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "万",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "紫",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "千",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "红",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "总",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "是",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "春",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -16770,6 +37182,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/回乡偶书.mp3",
+      "audioHash": "0348de6f544f4bf5",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "回",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "乡",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "偶",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "书",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "贺",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "知",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "章",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "少",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "小",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "离",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "家",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "老",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "大",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "回",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "乡",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "音",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "无",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "改",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "鬓",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "毛",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "衰",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "儿",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "童",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "相",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "见",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "不",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "相",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "识",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "笑",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "问",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "客",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "从",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "何",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "处",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -16892,6 +37560,220 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/马诗-大漠沙如雪.mp3",
+      "audioHash": "185ec30dcea46be0",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "马",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "诗",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "大",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "漠",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "沙",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "如",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "雪",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "贺",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "大",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "漠",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "沙",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "如",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "雪",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "燕",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "山",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "月",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "似",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "钩",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "何",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "当",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "金",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "络",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "脑",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "快",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "走",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "踏",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "清",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "秋",
+          "start": 10.15,
+          "end": 10.5
+        }
       ]
     },
     {
@@ -17046,6 +37928,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/石灰吟.mp3",
+      "audioHash": "ea2ce53c4276f431",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "石",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "灰",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "吟",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "明",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "于",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "谦",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "千",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "锤",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "万",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "凿",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "出",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "深",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "山",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "烈",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "火",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "焚",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "烧",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "若",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "等",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "闲",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "粉",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "骨",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "碎",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "身",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "浑",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "不",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "怕",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "要",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "留",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "清",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "白",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "在",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "人",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "间",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -17200,6 +38324,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/竹石.mp3",
+      "audioHash": "b436609221ac683a",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "竹",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "石",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "郑",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "燮",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "咬",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "定",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "青",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "山",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "不",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "放",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "松",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "立",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "根",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "原",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "在",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "破",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "岩",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "中",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "千",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "磨",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "万",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "击",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "还",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "坚",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "劲",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "任",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "尔",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "东",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "西",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "南",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "北",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "风",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -17354,6 +38713,241 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/寒食.mp3",
+      "audioHash": "9194f93030a13bc4",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "寒",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "食",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "韩",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "翃",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "春",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "城",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "无",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "处",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "不",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "飞",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "花",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "寒",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "食",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "东",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "风",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "御",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "柳",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "斜",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "日",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "暮",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "汉",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "宫",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "传",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "蜡",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "烛",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "轻",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "烟",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "散",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "入",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "五",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "侯",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "家",
+          "start": 11.2,
+          "end": 11.55
+        }
       ]
     },
     {
@@ -17638,6 +39232,437 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/迢迢牵牛星.mp3",
+      "audioHash": "3eaf0e6ae94df83f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "迢",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "迢",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "牵",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "牛",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "星",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "汉",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "古",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "诗",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "十",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "九",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 8,
+          "char": "首",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "迢",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "迢",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "牵",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "牛",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "星",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "皎",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "皎",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "河",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "汉",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "女",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "纤",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "纤",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "擢",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "素",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "手",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "札",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "札",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "弄",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "机",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "杼",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "终",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "日",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "不",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "成",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "章",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "泣",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "涕",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "零",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "如",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "雨",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "河",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "汉",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "清",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "且",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "浅",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "相",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "去",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "复",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "几",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "许",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 8,
+          "charIndex": 0,
+          "char": "盈",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 8,
+          "charIndex": 1,
+          "char": "盈",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 8,
+          "charIndex": 2,
+          "char": "一",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 8,
+          "charIndex": 3,
+          "char": "水",
+          "start": 18.9,
+          "end": 19.25
+        },
+        {
+          "lineIndex": 8,
+          "charIndex": 4,
+          "char": "间",
+          "start": 19.25,
+          "end": 19.6
+        },
+        {
+          "lineIndex": 9,
+          "charIndex": 0,
+          "char": "脉",
+          "start": 19.6,
+          "end": 19.95
+        },
+        {
+          "lineIndex": 9,
+          "charIndex": 1,
+          "char": "脉",
+          "start": 19.95,
+          "end": 20.3
+        },
+        {
+          "lineIndex": 9,
+          "charIndex": 2,
+          "char": "不",
+          "start": 20.3,
+          "end": 20.65
+        },
+        {
+          "lineIndex": 9,
+          "charIndex": 3,
+          "char": "得",
+          "start": 20.65,
+          "end": 21.0
+        },
+        {
+          "lineIndex": 9,
+          "charIndex": 4,
+          "char": "语",
+          "start": 21.0,
+          "end": 21.35
+        }
       ]
     },
     {
@@ -17792,6 +39817,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/十五夜望月.mp3",
+      "audioHash": "a8c0db39b23807b7",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "十",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "五",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "夜",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "望",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "月",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "建",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "中",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "庭",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "地",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "白",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "树",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "栖",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "鸦",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "冷",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "露",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "无",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "声",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "湿",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "桂",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "花",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "今",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "月",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "明",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "人",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "尽",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "望",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "知",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "秋",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "思",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "落",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "谁",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "家",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -17946,6 +40227,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/泊船瓜洲.mp3",
+      "audioHash": "62ae7738a03bdd8d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "泊",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "船",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "瓜",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "洲",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "安",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "石",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "京",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "口",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "瓜",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "洲",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "一",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "水",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "间",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "钟",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "山",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "只",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "隔",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "数",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "重",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "山",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "风",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "又",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "绿",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "江",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "南",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "岸",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "明",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "月",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "何",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "时",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "照",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "我",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "还",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -18100,6 +40637,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/游园不值.mp3",
+      "audioHash": "34c492585fb7c696",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "游",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "园",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "值",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "叶",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "绍",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "翁",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "应",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "怜",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "屐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "齿",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "印",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "苍",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "苔",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "小",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "扣",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "柴",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "扉",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "久",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "不",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "开",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "色",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "满",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "园",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "关",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "不",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "住",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "一",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "枝",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "红",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "杏",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "出",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "墙",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -18330,6 +41123,339 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/春夜喜雨.mp3",
+      "audioHash": "06df95520408fd57",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "喜",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "好",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "雨",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "知",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "时",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "节",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "当",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "春",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "乃",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "发",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "生",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "随",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "风",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "潜",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "入",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "润",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "物",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "细",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "无",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "声",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "野",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "径",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "云",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "俱",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "黑",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "江",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "船",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "火",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "独",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "明",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "晓",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "看",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "红",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "湿",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "处",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "花",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "重",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "锦",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "官",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "城",
+          "start": 16.1,
+          "end": 16.45
+        }
       ]
     },
     {
@@ -18576,6 +41702,409 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/卜算子-送鲍浩然之浙东.mp3",
+      "audioHash": "827b359e3a413c41",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "卜",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "算",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "子",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "送",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "鲍",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "浩",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "然",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "之",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "浙",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "东",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "观",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "水",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "是",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "眼",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "波",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "横",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "山",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "是",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "眉",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "峰",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "聚",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "欲",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "问",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "行",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "人",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "去",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "那",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "边",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "眉",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "眼",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "盈",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "盈",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "处",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "才",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "始",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "送",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "春",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "归",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "又",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "送",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "君",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "归",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "去",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "若",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "到",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "江",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "南",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "赶",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "上",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "春",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "千",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "万",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "和",
+          "start": 18.9,
+          "end": 19.25
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "春",
+          "start": 19.25,
+          "end": 19.6
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "住",
+          "start": 19.6,
+          "end": 19.95
+        }
       ]
     },
     {
@@ -18800,6 +42329,388 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/浣溪沙-游蕲水清泉寺.mp3",
+      "audioHash": "187915cfb260e32e",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "浣",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "溪",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "沙",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "游",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "蕲",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "水",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "清",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "泉",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "寺",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "山",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "下",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "兰",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "芽",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "短",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "浸",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "溪",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "松",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "间",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "沙",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "路",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "净",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "无",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "泥",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "潇",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "潇",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "暮",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "子",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "规",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "啼",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "谁",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "道",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "人",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "生",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "无",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "再",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "少",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "门",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "前",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "流",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "水",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "尚",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "能",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 6,
+          "char": "西",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "休",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "将",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "白",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "发",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "唱",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 5,
+          "char": "黄",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 6,
+          "char": "鸡",
+          "start": 18.55,
+          "end": 18.9
+        }
       ]
     },
     {
@@ -19046,6 +42957,388 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/采桑子-重阳.mp3",
+      "audioHash": "04833c517c7bd6fa",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "采",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "桑",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "子",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "重",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "阳",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "现",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "代",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "毛",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "泽",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "东",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "人",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "生",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "易",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "老",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "天",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "难",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "老",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "岁",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "岁",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "重",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "阳",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "今",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "又",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "重",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "阳",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "战",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "地",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "花",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "分",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "外",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "香",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "一",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "年",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "一",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "度",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "秋",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "风",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 6,
+          "char": "劲",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "不",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "似",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "春",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "光",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "胜",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "似",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "春",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "光",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "寥",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "廓",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "江",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "天",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "万",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 5,
+          "char": "里",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 6,
+          "char": "霜",
+          "start": 18.55,
+          "end": 18.9
+        }
       ]
     },
     {
@@ -19340,6 +43633,465 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/七律-长征.mp3",
+      "audioHash": "d1b4b92f44acba8b",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "七",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "律",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "长",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "征",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "现",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "代",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "毛",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "泽",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "东",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "红",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "军",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "不",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "怕",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "远",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "征",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "难",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "万",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "水",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "千",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "山",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "只",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "等",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "闲",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "五",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "岭",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "逶",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "迤",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "腾",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "细",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "浪",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "乌",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "蒙",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "磅",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "礴",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "走",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "泥",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "丸",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "金",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "沙",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "水",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "拍",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "云",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "崖",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 6,
+          "char": "暖",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "大",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "渡",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "桥",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "横",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "铁",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 5,
+          "char": "索",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 6,
+          "char": "寒",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "更",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "喜",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "岷",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "山",
+          "start": 18.9,
+          "end": 19.25
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "千",
+          "start": 19.25,
+          "end": 19.6
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "里",
+          "start": 19.6,
+          "end": 19.95
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "雪",
+          "start": 19.95,
+          "end": 20.3
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "三",
+          "start": 20.3,
+          "end": 20.65
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "军",
+          "start": 20.65,
+          "end": 21.0
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "过",
+          "start": 21.0,
+          "end": 21.35
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "后",
+          "start": 21.35,
+          "end": 21.7
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "尽",
+          "start": 21.7,
+          "end": 22.05
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 5,
+          "char": "开",
+          "start": 22.05,
+          "end": 22.4
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 6,
+          "char": "颜",
+          "start": 22.4,
+          "end": 22.75
+        }
       ]
     },
     {
@@ -19586,6 +44338,395 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/菩萨蛮-大柏地.mp3",
+      "audioHash": "517ece5642666471",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "菩",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "萨",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "蛮",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "大",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "柏",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "地",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "现",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "代",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "毛",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "泽",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "东",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "赤",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "橙",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "绿",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "青",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "蓝",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "紫",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "谁",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "持",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "彩",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "练",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "当",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "空",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "舞",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "雨",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "后",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "复",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "斜",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "阳",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "关",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "山",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "阵",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "阵",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "苍",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "当",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "年",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "鏖",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "战",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "急",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "弹",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "洞",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "前",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "村",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "壁",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "装",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "点",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "此",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "关",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "山",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "今",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "朝",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "更",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "好",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "看",
+          "start": 18.9,
+          "end": 19.25
+        }
       ]
     },
     {
@@ -19740,6 +44881,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/观书有感-其二.mp3",
+      "audioHash": "78b2e11274c165be",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "观",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "书",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "有",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "感",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "其",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "二",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "朱",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "熹",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "昨",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "江",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "边",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "春",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "水",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "生",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "蒙",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "冲",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "巨",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "舰",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "一",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "毛",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "轻",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "向",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "来",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "枉",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "费",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "推",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "移",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "力",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "此",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "日",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "中",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "流",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "自",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "在",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "行",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -19894,6 +45298,283 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/江畔独步寻花-其五.mp3",
+      "audioHash": "06a2e030e094aaf2",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "江",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "畔",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "独",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "步",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "寻",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "花",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "其",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "五",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "黄",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "师",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "塔",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "前",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "江",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "水",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "东",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "春",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "光",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "懒",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "困",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "倚",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "微",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "风",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "桃",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "花",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "一",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "簇",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "开",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "无",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "主",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "可",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "爱",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "深",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "红",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "爱",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "浅",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "红",
+          "start": 13.3,
+          "end": 13.65
+        }
       ]
     },
     {
@@ -20048,6 +45729,283 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/江畔独步寻花-其六.mp3",
+      "audioHash": "626e1ac101122472",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "江",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "畔",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "独",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "步",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "寻",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "花",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "其",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "六",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "黄",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "四",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "娘",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "家",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "花",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "满",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "蹊",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "千",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "朵",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "万",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "朵",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "压",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "枝",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "低",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "留",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "连",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "戏",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "蝶",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "时",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "时",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "舞",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "自",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "在",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "娇",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "莺",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "恰",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "恰",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "啼",
+          "start": 13.3,
+          "end": 13.65
+        }
       ]
     },
     {
@@ -20202,6 +46160,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/游山西村.mp3",
+      "audioHash": "3569fb6706b7496d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "游",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "山",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "西",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "村",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "陆",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "游",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "莫",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "笑",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "农",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "家",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "腊",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "酒",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "浑",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "丰",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "年",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "留",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "客",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "足",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "鸡",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "豚",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "山",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "重",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "水",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "复",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "疑",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "无",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "路",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "柳",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "暗",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "花",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "明",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "又",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "一",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "村",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -20356,6 +46563,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/早春呈水部张十八员外.mp3",
+      "audioHash": "941e4a5c273d958b",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "早",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "春",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "呈",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "水",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "部",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "张",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "十",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "八",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "员",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "外",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "韩",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "愈",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "天",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "街",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "小",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "雨",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "润",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "如",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "酥",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "草",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "色",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "遥",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "看",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "近",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "却",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "无",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "最",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "是",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "一",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "年",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "春",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "好",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "处",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "胜",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "烟",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "柳",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "满",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "皇",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "都",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -20478,6 +46976,220 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-江碧鸟逾白.mp3",
+      "audioHash": "d236da56bbef7b5d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "江",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "碧",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "鸟",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "逾",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "白",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "江",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "碧",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "鸟",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "逾",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "白",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "山",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "青",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "花",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "欲",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "燃",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "今",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "春",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "看",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "又",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "过",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "何",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "日",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "是",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "归",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "年",
+          "start": 10.15,
+          "end": 10.5
+        }
       ]
     },
     {
@@ -20546,6 +47258,164 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/清明-补充经典-村居外.mp3",
+      "audioHash": "393ffc78d4dd5bb7",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "清",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "明",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "补",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "充",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "经",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "典",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "村",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "居",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "外",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "大",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "漠",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "孤",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "烟",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "直",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "长",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "河",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "落",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "日",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "圆",
+          "start": 7.35,
+          "end": 7.7
+        }
       ]
     },
     {
@@ -20840,6 +47710,444 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/黄鹤楼.mp3",
+      "audioHash": "004a8886d33d03f7",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "黄",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "鹤",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "楼",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "崔",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "颢",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "昔",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "人",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "已",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "乘",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "黄",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "鹤",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "去",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "此",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "地",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "空",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "余",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "黄",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "鹤",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "楼",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "黄",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "鹤",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "一",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "去",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "不",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "复",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "返",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "白",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "云",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "千",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "载",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "空",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "悠",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "悠",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "晴",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "川",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "历",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "历",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "汉",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "阳",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 6,
+          "char": "树",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "芳",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "草",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "萋",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "萋",
+          "start": 15.4,
+          "end": 15.75
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "鹦",
+          "start": 15.75,
+          "end": 16.1
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 5,
+          "char": "鹉",
+          "start": 16.1,
+          "end": 16.45
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 6,
+          "char": "洲",
+          "start": 16.45,
+          "end": 16.8
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "日",
+          "start": 16.8,
+          "end": 17.15
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "暮",
+          "start": 17.15,
+          "end": 17.5
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "乡",
+          "start": 17.5,
+          "end": 17.85
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "关",
+          "start": 17.85,
+          "end": 18.2
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "何",
+          "start": 18.2,
+          "end": 18.55
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 5,
+          "char": "处",
+          "start": 18.55,
+          "end": 18.9
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 6,
+          "char": "是",
+          "start": 18.9,
+          "end": 19.25
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "烟",
+          "start": 19.25,
+          "end": 19.6
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "波",
+          "start": 19.6,
+          "end": 19.95
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "江",
+          "start": 19.95,
+          "end": 20.3
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "上",
+          "start": 20.3,
+          "end": 20.65
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "使",
+          "start": 20.65,
+          "end": 21.0
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 5,
+          "char": "人",
+          "start": 21.0,
+          "end": 21.35
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 6,
+          "char": "愁",
+          "start": 21.35,
+          "end": 21.7
+        }
       ]
     },
     {
@@ -21070,6 +48378,325 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望岳.mp3",
+      "audioHash": "0f01438d3a2927af",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "岳",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "岱",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "宗",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "夫",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "如",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "何",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "齐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "鲁",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "青",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "未",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "了",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "造",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "化",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "钟",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "神",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "秀",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "阴",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "阳",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "割",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "昏",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "晓",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "荡",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "胸",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "生",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "曾",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "云",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "决",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "眦",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "入",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "归",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "鸟",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 0,
+          "char": "会",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 1,
+          "char": "当",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 2,
+          "char": "凌",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 3,
+          "char": "绝",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 6,
+          "charIndex": 4,
+          "char": "顶",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 0,
+          "char": "一",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 1,
+          "char": "览",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 2,
+          "char": "众",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 3,
+          "char": "山",
+          "start": 15.05,
+          "end": 15.4
+        },
+        {
+          "lineIndex": 7,
+          "charIndex": 4,
+          "char": "小",
+          "start": 15.4,
+          "end": 15.75
+        }
       ]
     },
     {
@@ -21246,6 +48873,283 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/饮酒-其五.mp3",
+      "audioHash": "9e6aba1e4f33ca8c",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "饮",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "酒",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "其",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "五",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "东",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "晋",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "陶",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "渊",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "明",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "结",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "庐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "在",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "人",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "境",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "而",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "无",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "车",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "马",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "喧",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "问",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "君",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "何",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "能",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "尔",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "心",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "远",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "地",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "自",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "偏",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "采",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "菊",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "东",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "篱",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "下",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 0,
+          "char": "悠",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 1,
+          "char": "然",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 2,
+          "char": "见",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 3,
+          "char": "南",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 5,
+          "charIndex": 4,
+          "char": "山",
+          "start": 13.3,
+          "end": 13.65
+        }
       ]
     },
     {
@@ -21368,6 +49272,234 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/逢雪宿芙蓉山主人.mp3",
+      "audioHash": "78b5eb8515f4da87",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "逢",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "宿",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "芙",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "蓉",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "山",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "主",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "人",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "刘",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "长",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "卿",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "日",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "暮",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "苍",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "山",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "远",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "天",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "寒",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "白",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "屋",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "贫",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "柴",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "门",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "闻",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "犬",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "吠",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "风",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "夜",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "归",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "人",
+          "start": 10.85,
+          "end": 11.2
+        }
       ]
     },
     {
@@ -21490,6 +49622,206 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/宿石邑山中.mp3",
+      "audioHash": "cb9589649f768293",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "宿",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "石",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "邑",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "山",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "中",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "韩",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "翃",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "白",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "发",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "三",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "千",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "丈",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "缘",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "愁",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "似",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "个",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "长",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "不",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "知",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "明",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "镜",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "里",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "何",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "处",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "得",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "秋",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "霜",
+          "start": 9.45,
+          "end": 9.8
+        }
       ]
     },
     {
@@ -21612,6 +49944,199 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/乐游原.mp3",
+      "audioHash": "db20b70ed8ce303d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "乐",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "游",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "原",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "商",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "隐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "向",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "晚",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "意",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "不",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "适",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "驱",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "车",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "登",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "古",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "原",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "夕",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "阳",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "无",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "限",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "好",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "只",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "是",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "近",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "黄",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "昏",
+          "start": 9.1,
+          "end": 9.45
+        }
       ]
     },
     {
@@ -21766,6 +50291,311 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/己亥杂诗-浩荡离愁白日斜.mp3",
+      "audioHash": "3e6d745b53c277ec",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "己",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "亥",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "杂",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "诗",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "浩",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "荡",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "离",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "愁",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "白",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "日",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "斜",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "清",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "龚",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "自",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "珍",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "浩",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "荡",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "离",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "愁",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "白",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "日",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "斜",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "吟",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "鞭",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "东",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "指",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "即",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "天",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "涯",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "落",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "红",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "是",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "情",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "物",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "化",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "作",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "春",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "泥",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "更",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "护",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "花",
+          "start": 14.7,
+          "end": 15.05
+        }
       ]
     },
     {
@@ -21888,6 +50718,185 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/春望.mp3",
+      "audioHash": "8624a58c42fe0068",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "望",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "国",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "破",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "山",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "河",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "在",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "城",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "春",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "草",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "木",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "深",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "感",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "时",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "花",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "溅",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "泪",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "恨",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "别",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "鸟",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "惊",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "心",
+          "start": 8.4,
+          "end": 8.75
+        }
       ]
     },
     {
@@ -22042,6 +51051,311 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/闻王昌龄左迁龙标遥有此寄.mp3",
+      "audioHash": "fbb4879055efa3d7",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "闻",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "王",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "昌",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "龄",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "左",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "迁",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "龙",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "标",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "遥",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "有",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "此",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "寄",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "杨",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "花",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "落",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "尽",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "子",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "规",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "啼",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "闻",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "道",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "龙",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "标",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "过",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "五",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "溪",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "我",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "寄",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "愁",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "心",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "与",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "明",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "月",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "随",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "君",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "直",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "到",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "郎",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "西",
+          "start": 14.7,
+          "end": 15.05
+        }
       ]
     },
     {
@@ -22164,6 +51478,206 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/次北固山下.mp3",
+      "audioHash": "00651b662f922227",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "次",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "北",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "固",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "山",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "下",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "湾",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "潮",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "平",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "两",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "岸",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "阔",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "风",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "正",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "一",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "帆",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "悬",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "海",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "日",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "生",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "残",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "夜",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "江",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "春",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "入",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "旧",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "年",
+          "start": 9.45,
+          "end": 9.8
+        }
       ]
     },
     {
@@ -22318,6 +51832,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/钱塘湖春行.mp3",
+      "audioHash": "83fcd814bfbd2d35",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "钱",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "塘",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "湖",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "春",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "行",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "白",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "居",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "易",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "几",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "处",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "早",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "莺",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "争",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "暖",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "树",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "谁",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "家",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "新",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "燕",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "啄",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "春",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "泥",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "乱",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "花",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "渐",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "欲",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "迷",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "人",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "眼",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "浅",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "草",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "才",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "能",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "没",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "马",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "蹄",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -22472,6 +52249,290 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-古木阴中系短篷.mp3",
+      "audioHash": "9d4cc20ab40ca01e",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "古",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "木",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "阴",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "中",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "系",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "短",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "篷",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "志",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "南",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "古",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "木",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "阴",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "中",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "系",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "短",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "篷",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "杖",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "藜",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "扶",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "我",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "过",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "桥",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "东",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "沾",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "衣",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "欲",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "湿",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "杏",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "花",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "雨",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "吹",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "面",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "不",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "寒",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "杨",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "柳",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "风",
+          "start": 13.65,
+          "end": 14.0
+        }
       ]
     },
     {
@@ -22626,6 +52687,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/约客.mp3",
+      "audioHash": "4ea524bf8b6963ad",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "约",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "客",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "赵",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "师",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "秀",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "黄",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "梅",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "时",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "节",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "家",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "家",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "雨",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "青",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "草",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "池",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "塘",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "处",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "处",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "蛙",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "有",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "约",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "来",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "过",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "夜",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "半",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "闲",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "敲",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "棋",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "子",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "落",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "灯",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "花",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -22780,6 +53083,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/江南逢李龟年.mp3",
+      "audioHash": "202e4bcd322fa72f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "江",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "南",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "逢",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "李",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "龟",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "年",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "岐",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "王",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "宅",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "里",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "寻",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "常",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "见",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "崔",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "九",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "堂",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "前",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "几",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "度",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "闻",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "正",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "是",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "江",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "南",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "好",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "风",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "景",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "落",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "花",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "时",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "节",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "又",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "逢",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "君",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -22934,6 +53500,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/逢入京使.mp3",
+      "audioHash": "329a9c30bb41acde",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "逢",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "入",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "京",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "使",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "岑",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "参",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "故",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "园",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "东",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "望",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "路",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "漫",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "漫",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "双",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "袖",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "龙",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "钟",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "泪",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "不",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "干",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "马",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "上",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "相",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "逢",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "纸",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "笔",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "凭",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "君",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "传",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "语",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "报",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "平",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "安",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -23088,6 +53903,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/乌衣巷.mp3",
+      "audioHash": "d5391791f1acffad",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "乌",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "衣",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "巷",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "刘",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "禹",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "锡",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "朱",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "雀",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "桥",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "边",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "野",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "草",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "花",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "乌",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "衣",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "巷",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "口",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "夕",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "阳",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "斜",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "旧",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "时",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "王",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "谢",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "堂",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "前",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "燕",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "飞",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "入",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "寻",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "常",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "百",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "姓",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "家",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -23242,6 +54306,283 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/滁州西涧外-春游湖.mp3",
+      "audioHash": "05fa336782f8443d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "滁",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "州",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "西",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "涧",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "外",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "春",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "游",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "湖",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "徐",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "俯",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "双",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "飞",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "燕",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "子",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "几",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "时",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "回",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "夹",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "岸",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "桃",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "花",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "蘸",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "水",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "开",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "雨",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "断",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "桥",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "人",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "不",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "渡",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "小",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "舟",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "撑",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "出",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "柳",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "阴",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "来",
+          "start": 13.3,
+          "end": 13.65
+        }
       ]
     },
     {
@@ -23364,6 +54705,290 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-两个黄鹂之外-小儿垂钓外-七步诗.mp3",
+      "audioHash": "0ef4b7acee90bc70",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "两",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "个",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "黄",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "鹂",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "之",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "外",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "小",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "儿",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 12,
+          "char": "垂",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 13,
+          "char": "钓",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 14,
+          "char": "外",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 16,
+          "char": "七",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 17,
+          "char": "步",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 18,
+          "char": "诗",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "三",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "国",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "曹",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "植",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "煮",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "豆",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "燃",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "豆",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "萁",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "豆",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "在",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "釜",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "中",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "泣",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "本",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "是",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "同",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "根",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "生",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "相",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "煎",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "何",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "太",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "急",
+          "start": 13.65,
+          "end": 14.0
+        }
       ]
     },
     {
@@ -23470,6 +55095,178 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/采薇-节选.mp3",
+      "audioHash": "5ec9673c9014dc02",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "采",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "薇",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "节",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "选",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "先",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "秦",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "诗",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "经",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "昔",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "我",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "往",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "矣",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "杨",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "柳",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "依",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "依",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "今",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "我",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "来",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "思",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "雨",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "雪",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "霏",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "霏",
+          "start": 8.05,
+          "end": 8.4
+        }
       ]
     },
     {
@@ -23631,6 +55428,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/天净沙-秋思.mp3",
+      "audioHash": "ca4f30ed2e92dc46",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "天",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "净",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "沙",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "秋",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "思",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "元",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "马",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "致",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "远",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "枯",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "藤",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "老",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "树",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "昏",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "鸦",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "小",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "桥",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "流",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "水",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "人",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "家",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "古",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "道",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "西",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "风",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "瘦",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "马",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "夕",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "阳",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "西",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "下",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "断",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "肠",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "人",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "在",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "天",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 5,
+          "char": "涯",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -23753,6 +55813,192 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/送友人.mp3",
+      "audioHash": "2f7a39c5cfb90822",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "送",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "友",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "人",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "青",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "山",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "横",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "北",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "郭",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "白",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "水",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "绕",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "东",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "城",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "此",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "地",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "一",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "为",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "别",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "孤",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "蓬",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "万",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "里",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "征",
+          "start": 8.75,
+          "end": 9.1
+        }
       ]
     },
     {
@@ -23907,6 +56153,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/蜀相-节选.mp3",
+      "audioHash": "6911055d3435526f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "蜀",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "相",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "节",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "选",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "甫",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "丞",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "相",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "祠",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "堂",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "何",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "处",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "寻",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "锦",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "官",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "城",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "外",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "柏",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "森",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "森",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "映",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "阶",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "碧",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "草",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "自",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "春",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "色",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "隔",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "叶",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "黄",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "鹂",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "空",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "好",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "音",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -23975,6 +56470,150 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望月怀远-节选.mp3",
+      "audioHash": "1eab208072ea9d76",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "月",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "怀",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "远",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "节",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "选",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "张",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "九",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "龄",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "海",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "上",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "生",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "明",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "月",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "天",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "涯",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "共",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "此",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "时",
+          "start": 6.65,
+          "end": 7.0
+        }
       ]
     },
     {
@@ -24129,6 +56768,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/兰溪棹歌.mp3",
+      "audioHash": "2c5cc1c916068e87",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "兰",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "溪",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "棹",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "歌",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "戴",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "叔",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "伦",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "凉",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "月",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "如",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "眉",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "挂",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "柳",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "湾",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "越",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "中",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "山",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "色",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "镜",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "中",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "看",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "兰",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "溪",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "三",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "日",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "桃",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "花",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "雨",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "半",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "鲤",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "鱼",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "来",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "上",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "滩",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -24251,6 +57146,220 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/杂诗-君自故乡来.mp3",
+      "audioHash": "6f34ccf18e3a2ada",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "杂",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "诗",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "君",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "自",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "故",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "乡",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "来",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "君",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "自",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "故",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "乡",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "来",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "应",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "知",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "故",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "乡",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "事",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "来",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "日",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "绮",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "窗",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "前",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "寒",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "梅",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "着",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "花",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "未",
+          "start": 10.15,
+          "end": 10.5
+        }
       ]
     },
     {
@@ -24405,6 +57514,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/登飞来峰.mp3",
+      "audioHash": "3bf44cb283918a96",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "登",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "飞",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "来",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "峰",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "安",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "石",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "飞",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "来",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "山",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "上",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "千",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "寻",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "塔",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "闻",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "说",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "鸡",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "鸣",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "见",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "日",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "升",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "不",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "畏",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "浮",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "云",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "遮",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "望",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "眼",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "自",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "缘",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "身",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "在",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "最",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "高",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "层",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -24527,6 +57892,227 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-江碧之外-山中.mp3",
+      "audioHash": "842bcd2badbfaee7",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "江",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "碧",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "之",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "外",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "山",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "中",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "王",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "维",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "荆",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "溪",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "白",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "石",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "出",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "天",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "寒",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "红",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "叶",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "稀",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "山",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "路",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "元",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "无",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "雨",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "空",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "翠",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "湿",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "人",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "衣",
+          "start": 10.5,
+          "end": 10.85
+        }
       ]
     },
     {
@@ -24649,6 +58235,199 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/渡汉江.mp3",
+      "audioHash": "643fb5d4d6405ff2",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "渡",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "汉",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "江",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "宋",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "之",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "问",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "岭",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "外",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "音",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "书",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "断",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "经",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "冬",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "复",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "历",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "春",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "近",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "乡",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "情",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "更",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "怯",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "敢",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "问",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "来",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "人",
+          "start": 9.1,
+          "end": 9.45
+        }
       ]
     },
     {
@@ -24771,6 +58550,206 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/易水送别.mp3",
+      "audioHash": "6a0fb322ba97f8ba",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "易",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "水",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "送",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "别",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "骆",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "宾",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "王",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "此",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "地",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "别",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "燕",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "丹",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "壮",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "士",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "发",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "冲",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "冠",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "昔",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "时",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "人",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "已",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "没",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "今",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "日",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "水",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "犹",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "寒",
+          "start": 9.45,
+          "end": 9.8
+        }
       ]
     },
     {
@@ -24925,6 +58904,290 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望洞庭之外-题乌江亭.mp3",
+      "audioHash": "b2ba774248229eda",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "洞",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "庭",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "之",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "外",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "题",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "乌",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "江",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "亭",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "牧",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "胜",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "败",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "兵",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "家",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "事",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "不",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "期",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "包",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "羞",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "忍",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "耻",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "是",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "男",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "儿",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "江",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "东",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "子",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "弟",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "多",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "才",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "俊",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "卷",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "土",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "重",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "来",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "未",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "可",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "知",
+          "start": 13.65,
+          "end": 14.0
+        }
       ]
     },
     {
@@ -25079,6 +59342,248 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/泊秦淮.mp3",
+      "audioHash": "ebc7eac806d95a0d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "泊",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "秦",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "淮",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "牧",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "烟",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "笼",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "寒",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "水",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "月",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "笼",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "沙",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "夜",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "泊",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "秦",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "淮",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "近",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "酒",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "家",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "商",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "女",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "知",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "亡",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "国",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "恨",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "隔",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "江",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "犹",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "唱",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "后",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "庭",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "花",
+          "start": 11.55,
+          "end": 11.9
+        }
       ]
     },
     {
@@ -25233,6 +59738,304 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-日照香炉之外-客中行.mp3",
+      "audioHash": "68ecf52130fec1bd",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "日",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "照",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "香",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "炉",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "之",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "外",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "客",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "中",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 12,
+          "char": "行",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "兰",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "陵",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "美",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "酒",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "郁",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "金",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "香",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "玉",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "碗",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "盛",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "来",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "琥",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "珀",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "光",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "但",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "使",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "主",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "人",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "能",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "醉",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "客",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "知",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "何",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "处",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "是",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "他",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "乡",
+          "start": 14.35,
+          "end": 14.7
+        }
       ]
     },
     {
@@ -25355,6 +60158,227 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/归园田居-其三.mp3",
+      "audioHash": "a91707047bcf9c35",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "归",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "园",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "田",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "居",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "其",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "三",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "东",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 2,
+          "char": "晋",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "陶",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "渊",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 7,
+          "char": "明",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "种",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "豆",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "南",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "山",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "下",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "草",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "盛",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "豆",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "苗",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "稀",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "晨",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "兴",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "理",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "荒",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "秽",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "带",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "月",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "荷",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "锄",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "归",
+          "start": 10.5,
+          "end": 10.85
+        }
       ]
     },
     {
@@ -25496,6 +60520,255 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望海潮-东南形胜-节选.mp3",
+      "audioHash": "51875f38d310fafe",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "海",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "潮",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "东",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "南",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "形",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "胜",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "节",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "选",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "柳",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "永",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "烟",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "柳",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "画",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "桥",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "风",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "帘",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "翠",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "幕",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "参",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "差",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "十",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "万",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "人",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "家",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "有",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "三",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "秋",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "桂",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "子",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "十",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "里",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "荷",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "花",
+          "start": 11.9,
+          "end": 12.25
+        }
       ]
     },
     {
@@ -25653,6 +60926,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/水调歌头-明月几时有-节选.mp3",
+      "audioHash": "3e76fcb73cf01f2d",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "水",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "调",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "歌",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "头",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "明",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "月",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "几",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "时",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "有",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "节",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 12,
+          "char": "选",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "苏",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "轼",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "人",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "有",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "悲",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "欢",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "离",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "合",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "月",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "有",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "阴",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "晴",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "圆",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "缺",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "此",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "事",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "古",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "难",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "全",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "但",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "愿",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "人",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "长",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "久",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 0,
+          "char": "千",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 1,
+          "char": "里",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 2,
+          "char": "共",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 3,
+          "char": "婵",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 4,
+          "charIndex": 4,
+          "char": "娟",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -25807,6 +61371,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/晓出净慈寺外-山亭夏日.mp3",
+      "audioHash": "4e51ab044fcea8a1",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "晓",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "出",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "净",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "慈",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "寺",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "外",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "山",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "亭",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "夏",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "日",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "高",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "骈",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "绿",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "树",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "阴",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "浓",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "夏",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "日",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "长",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "楼",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "台",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "倒",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "影",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "入",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "池",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "塘",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "水",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "精",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "帘",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "动",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "微",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "风",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "起",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "满",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "架",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "蔷",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "薇",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "一",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "院",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "香",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -25929,6 +61784,227 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-江上往来人.mp3",
+      "audioHash": "c19296bc0520a3d6",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "江",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "上",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "往",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "来",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "人",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "范",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "仲",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "淹",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "江",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "上",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "往",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "来",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "人",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "但",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "爱",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "鲈",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "鱼",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "美",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "君",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "看",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "一",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "叶",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "舟",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "出",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "没",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "风",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "波",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "里",
+          "start": 10.5,
+          "end": 10.85
+        }
       ]
     },
     {
@@ -26013,6 +62089,150 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/咏煤炭.mp3",
+      "audioHash": "3d0de73185a54ebb",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "咏",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "煤",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "炭",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "明",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "于",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "谦",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "人",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "生",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "自",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "古",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "谁",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "无",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "死",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "留",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "取",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "丹",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "心",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "照",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "汗",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "青",
+          "start": 6.65,
+          "end": 7.0
+        }
       ]
     },
     {
@@ -26143,6 +62363,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/敕勒歌之外-登幽州台歌.mp3",
+      "audioHash": "04a689d50b6f079f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "敕",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "勒",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "歌",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "之",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "外",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "登",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "幽",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "州",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "台",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "歌",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "陈",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "子",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "昂",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "前",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "不",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "见",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "古",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "人",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "后",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "不",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "见",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "来",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "者",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "念",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "天",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "地",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "之",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "悠",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "悠",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "独",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "怆",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "然",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "而",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "涕",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "下",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -26266,6 +62742,220 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-一去二三里.mp3",
+      "audioHash": "3cdc33ec7d8d9019",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "一",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "去",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "二",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "三",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "里",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "邵",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "雍",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "一",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "去",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "二",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "三",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "里",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "烟",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "村",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "四",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "五",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "家",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "亭",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "台",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "六",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "七",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "座",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "八",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "九",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "十",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "枝",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "花",
+          "start": 10.15,
+          "end": 10.5
+        }
       ]
     },
     {
@@ -26420,6 +63110,269 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/春夜洛城闻笛.mp3",
+      "audioHash": "458a8af52409c57f",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "春",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "洛",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "城",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "闻",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "笛",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "李",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "白",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "谁",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "家",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "玉",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "笛",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "暗",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "飞",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "声",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "散",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "入",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "春",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "风",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "满",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "洛",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "城",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "此",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "夜",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "曲",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "中",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "闻",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "折",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "柳",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "何",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "人",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "不",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "起",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "故",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "园",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "情",
+          "start": 12.6,
+          "end": 12.95
+        }
       ]
     },
     {
@@ -26574,6 +63527,262 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/题都城南庄.mp3",
+      "audioHash": "da61da63bfaee929",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "题",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "都",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "城",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "南",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "庄",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "崔",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "护",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "去",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "年",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "今",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "日",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "此",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "门",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "中",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "人",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "面",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "桃",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "花",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "相",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "映",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "红",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "人",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "面",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "不",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "知",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "何",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "处",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "去",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "桃",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "花",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "依",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "然",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "笑",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "春",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "风",
+          "start": 12.25,
+          "end": 12.6
+        }
       ]
     },
     {
@@ -26728,6 +63937,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/望岳之外-清明即事-秋夕.mp3",
+      "audioHash": "49f1d1e779d4e1bd",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "望",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "岳",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "之",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "外",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "清",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "明",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "即",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "事",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "秋",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "夕",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杜",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "牧",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "银",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "烛",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "秋",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "光",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "冷",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "画",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "屏",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "轻",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "罗",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "小",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "扇",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "扑",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "流",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "萤",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "天",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "阶",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "夜",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "色",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "凉",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "如",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "水",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "卧",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "看",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "牵",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "牛",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "织",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "女",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "星",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -26882,6 +64382,311 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/池上之外-悯农之外-画眉鸟.mp3",
+      "audioHash": "867dcb678fbf7992",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "池",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "上",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 2,
+          "char": "之",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "外",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "悯",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "农",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "之",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "外",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "画",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "眉",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 12,
+          "char": "鸟",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "欧",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "阳",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "修",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "百",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "啭",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "千",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "声",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "随",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "意",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "移",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "山",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "花",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "红",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "紫",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "树",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "高",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "低",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "始",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "知",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "锁",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "向",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "金",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "笼",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "听",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "不",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "及",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "林",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "间",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "自",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "在",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "啼",
+          "start": 14.7,
+          "end": 15.05
+        }
       ]
     },
     {
@@ -27036,6 +64841,297 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-梅子留酸软齿牙.mp3",
+      "audioHash": "8461c05eb2a45dc5",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "梅",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "子",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "留",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 6,
+          "char": "酸",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "软",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "齿",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "牙",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "宋",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "杨",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "万",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "里",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "梅",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "子",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "留",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "酸",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "软",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "齿",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "牙",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "芭",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "蕉",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "分",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "绿",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "与",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "窗",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "纱",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "日",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "长",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "睡",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "起",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "无",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "情",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "思",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "闲",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "看",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "儿",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "童",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "捉",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "柳",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "花",
+          "start": 14.0,
+          "end": 14.35
+        }
       ]
     },
     {
@@ -27190,6 +65286,318 @@ window.__POEMS_FALLBACK__ = {
             "isPunctuation": true
           }
         ]
+      ],
+      "audioFile": "assets/audio/poems/绝句-竹枝词-杨柳青青江水平.mp3",
+      "audioHash": "79ac28d9e2f5d9d5",
+      "timestamps": [
+        {
+          "lineIndex": -2,
+          "charIndex": 0,
+          "char": "绝",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 1,
+          "char": "句",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 3,
+          "char": "竹",
+          "start": 0.7,
+          "end": 1.05
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 4,
+          "char": "枝",
+          "start": 1.05,
+          "end": 1.4
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 5,
+          "char": "词",
+          "start": 1.4,
+          "end": 1.75
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 7,
+          "char": "杨",
+          "start": 1.75,
+          "end": 2.1
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 8,
+          "char": "柳",
+          "start": 2.1,
+          "end": 2.45
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 9,
+          "char": "青",
+          "start": 2.45,
+          "end": 2.8
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 10,
+          "char": "青",
+          "start": 2.8,
+          "end": 3.15
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 11,
+          "char": "江",
+          "start": 3.15,
+          "end": 3.5
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 12,
+          "char": "水",
+          "start": 3.5,
+          "end": 3.85
+        },
+        {
+          "lineIndex": -2,
+          "charIndex": 13,
+          "char": "平",
+          "start": 3.85,
+          "end": 4.2
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 1,
+          "char": "唐",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 4,
+          "char": "刘",
+          "start": 4.55,
+          "end": 4.9
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 5,
+          "char": "禹",
+          "start": 4.9,
+          "end": 5.25
+        },
+        {
+          "lineIndex": -1,
+          "charIndex": 6,
+          "char": "锡",
+          "start": 5.25,
+          "end": 5.6
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 0,
+          "char": "杨",
+          "start": 5.6,
+          "end": 5.95
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 1,
+          "char": "柳",
+          "start": 5.95,
+          "end": 6.3
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 2,
+          "char": "青",
+          "start": 6.3,
+          "end": 6.65
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 3,
+          "char": "青",
+          "start": 6.65,
+          "end": 7.0
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 4,
+          "char": "江",
+          "start": 7.0,
+          "end": 7.35
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 5,
+          "char": "水",
+          "start": 7.35,
+          "end": 7.7
+        },
+        {
+          "lineIndex": 0,
+          "charIndex": 6,
+          "char": "平",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 0,
+          "char": "闻",
+          "start": 8.05,
+          "end": 8.4
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 1,
+          "char": "郎",
+          "start": 8.4,
+          "end": 8.75
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 2,
+          "char": "江",
+          "start": 8.75,
+          "end": 9.1
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 3,
+          "char": "上",
+          "start": 9.1,
+          "end": 9.45
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 4,
+          "char": "踏",
+          "start": 9.45,
+          "end": 9.8
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 5,
+          "char": "歌",
+          "start": 9.8,
+          "end": 10.15
+        },
+        {
+          "lineIndex": 1,
+          "charIndex": 6,
+          "char": "声",
+          "start": 10.15,
+          "end": 10.5
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 0,
+          "char": "东",
+          "start": 10.5,
+          "end": 10.85
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 1,
+          "char": "边",
+          "start": 10.85,
+          "end": 11.2
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 2,
+          "char": "日",
+          "start": 11.2,
+          "end": 11.55
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 3,
+          "char": "出",
+          "start": 11.55,
+          "end": 11.9
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 4,
+          "char": "西",
+          "start": 11.9,
+          "end": 12.25
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 5,
+          "char": "边",
+          "start": 12.25,
+          "end": 12.6
+        },
+        {
+          "lineIndex": 2,
+          "charIndex": 6,
+          "char": "雨",
+          "start": 12.6,
+          "end": 12.95
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 0,
+          "char": "道",
+          "start": 12.95,
+          "end": 13.3
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 1,
+          "char": "是",
+          "start": 13.3,
+          "end": 13.65
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 2,
+          "char": "无",
+          "start": 13.65,
+          "end": 14.0
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 3,
+          "char": "晴",
+          "start": 14.0,
+          "end": 14.35
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 4,
+          "char": "却",
+          "start": 14.35,
+          "end": 14.7
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 5,
+          "char": "有",
+          "start": 14.7,
+          "end": 15.05
+        },
+        {
+          "lineIndex": 3,
+          "charIndex": 6,
+          "char": "晴",
+          "start": 15.05,
+          "end": 15.4
+        }
       ]
     }
   ]
