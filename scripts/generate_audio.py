@@ -87,7 +87,7 @@ def compute_poem_hash(poem: dict) -> str:
         "".join(tk["char"] for tk in line) for line in poem.get("lines", [])
     )
     payload = "|".join([
-        "v2-title-sync",
+        "v3-word-boundary",
         VOICE,
         RATE,
         poem.get("title", ""),
@@ -198,9 +198,14 @@ def align_boundaries_to_targets(
 
 
 async def synthesize_with_boundaries(text: str, out_mp3: Path) -> list[dict]:
-    """调用 edge-tts 生成 MP3 并收集 WordBoundary 事件。"""
+    """调用 edge-tts 生成 MP3 并收集 WordBoundary 事件（兼容 edge-tts 7.x）。"""
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
-    communicate = edge_tts.Communicate(text=text, voice=VOICE, rate=RATE)
+    try:
+        communicate = edge_tts.Communicate(
+            text=text, voice=VOICE, rate=RATE, boundary="WordBoundary"
+        )
+    except TypeError:
+        communicate = edge_tts.Communicate(text=text, voice=VOICE, rate=RATE)
     boundaries: list[dict] = []
 
     with out_mp3.open("wb") as f:
@@ -214,6 +219,8 @@ async def synthesize_with_boundaries(text: str, out_mp3: Path) -> list[dict]:
                     "duration": chunk.get("duration", 0),
                     "text": chunk.get("text", ""),
                 })
+    if not boundaries and len(text) > 3:
+        print("  [警告] 未收到 WordBoundary 事件，请检查 edge-tts 版本！", file=sys.stderr)
     return boundaries
 
 
